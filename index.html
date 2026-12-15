@@ -1,1 +1,1289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>DA Học Nghề – Data Analyst từ 0 đến chuyên sâu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<!-- Chart.js: vẽ biểu đồ cho Mô-đun 1 & 4 -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"></script>
+<style>
+:root{
+  --bg:#0b1020; --bg2:#0f1529; --card:#151c33; --card2:#1b2440; --line:rgba(255,255,255,.08);
+  --text:#e6eaf5; --muted:#94a0bf; --dim:#6b7694;
+  --m1:#2dd4bf; --m2:#22c55e; --m3:#38bdf8; --m4:#f59e0b;
+  --acc:var(--m1); --ok:#22c55e; --bad:#f43f5e; --warn:#f59e0b;
+  --r:16px;
+  --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px);
+  --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px);
+  --nav-h:64px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text)}
+body{font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;
+  min-height:100dvh;overscroll-behavior-y:contain}
+button{font:inherit;color:inherit;cursor:pointer}
+code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+a{color:var(--acc)}
 
+/* ---------- Header ---------- */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(11,16,32,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);padding:calc(10px + var(--sat)) calc(16px + var(--sar)) 10px calc(16px + var(--sal))}
+.topbar-row{display:flex;align-items:center;gap:10px;max-width:720px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.2px;flex:1;min-width:0}
+.brand .logo{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(135deg,var(--m1),#6366f1);color:#05141a;font-weight:800;font-size:14px}
+.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);line-height:1.2}
+.brand .t{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iconbtn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;flex:none}
+.prog{max-width:720px;margin:8px auto 0;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
+.bar{flex:1;height:6px;border-radius:99px;background:var(--card2);overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--m1),#6366f1);border-radius:99px;transition:width .5s}
+
+/* ---------- Layout ---------- */
+main{max-width:720px;margin:0 auto;padding:16px calc(16px + var(--sar)) calc(var(--nav-h) + var(--sab) + 28px) calc(16px + var(--sal))}
+body.in-lesson main{padding-bottom:calc(84px + var(--sab) + 20px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:0 0 14px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#17213f,#111831);}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--acc) 35%,transparent),transparent 70%)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:24px;line-height:1.25;margin:6px 0 8px;letter-spacing:-.3px}
+h2{font-size:19px;line-height:1.35;margin:0 0 10px}
+h3{font-size:16px;margin:16px 0 6px}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--card2);color:var(--muted);border:1px solid var(--line)}
+.pill.ok{color:#bbf7d0;background:rgba(34,197,94,.14);border-color:rgba(34,197,94,.35)}
+.pill.acc{color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent);border-color:color-mix(in srgb,var(--acc) 40%,transparent)}
+
+/* ---------- Lesson list ---------- */
+.lesson-item{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:14px;margin:0 0 10px;transition:transform .15s,border-color .2s}
+.lesson-item:active{transform:scale(.985)}
+.lesson-item .num{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;font-weight:800;
+  background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent)}
+.lesson-item.done .num{background:var(--ok);color:#052e12;border-color:var(--ok)}
+.lesson-item .meta{flex:1;min-width:0}
+.lesson-item .meta b{display:block;font-size:15.5px;line-height:1.35}
+.lesson-item .meta span{font-size:12.5px;color:var(--muted)}
+.chev{color:var(--dim);font-size:20px;flex:none}
+
+/* ---------- Lesson content ---------- */
+.lesson-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.back{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;font-size:14px;font-weight:600}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin:0 -16px 6px;padding-left:16px;padding-right:16px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--muted);padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.sec h2{display:flex;gap:10px;align-items:flex-start}
+.sec h2 .ic{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:15px;background:var(--card2)}
+.sec ul,.sec ol{margin:0 0 10px;padding-left:22px}
+.sec li{margin:0 0 6px}
+.note{border-left:3px solid var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent);padding:10px 12px;border-radius:0 12px 12px 0;margin:10px 0;font-size:15px}
+.note.warn{border-color:var(--warn);background:rgba(245,158,11,.08)}
+.formula{font-family:"JetBrains Mono",monospace;font-size:14px;background:#0a0f1f;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;overflow-x:auto;white-space:nowrap;color:#a5f3fc}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps li{counter-increment:s;position:relative;padding:10px 12px 10px 48px;background:var(--card2);border-radius:12px;margin-bottom:8px!important}
+.steps li:before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:8px;background:var(--acc);color:#04211d;font-weight:800;display:grid;place-items:center;font-size:13px}
+.tbl-wrap{overflow-x:auto;margin:10px -4px;border-radius:12px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:100%}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--card2);font-weight:700;color:#cbd5f5;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.hl-bad{color:#fda4af;font-weight:700}
+.chart-box{position:relative;height:260px;margin:8px 0 4px}
+.chart-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{background:var(--card2);border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:20px;color:var(--acc);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.inp{width:100%;background:#0a0f1f;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:16px}
+.inp:focus{outline:2px solid color-mix(in srgb,var(--acc) 60%,transparent);outline-offset:1px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+
+/* ---------- Quiz ---------- */
+.case{background:linear-gradient(160deg,#1a2342,#151c33);border-color:color-mix(in srgb,var(--acc) 30%,transparent)}
+#scoreCard,#quiz,.sec{scroll-margin-top:110px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px;scroll-margin-top:120px}
+.q.miss{border-color:var(--warn);box-shadow:0 0 0 2px rgba(245,158,11,.25)}
+.q .qn{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px;display:flex;justify-content:space-between;gap:8px}
+.q .qt{font-weight:600;margin-bottom:10px;line-height:1.5}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--card2);border:1.5px solid transparent;border-radius:12px;padding:11px 12px;margin:0 0 8px;font-size:15px;line-height:1.45;min-height:48px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-weight:700;font-size:13px;background:rgba(255,255,255,.06);color:var(--muted)}
+.opt.sel{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--card2))}
+.opt.sel .k{background:var(--acc);color:#04211d}
+.opt.right{border-color:var(--ok);background:rgba(34,197,94,.13)}
+.opt.right .k{background:var(--ok);color:#052e12}
+.opt.wrong{border-color:var(--bad);background:rgba(244,63,94,.12)}
+.opt.wrong .k{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.exp{display:none;margin-top:6px;padding:10px 12px;border-radius:12px;background:#0a0f1f;border:1px solid var(--line);font-size:14.5px}
+.q.graded .exp{display:block}
+.exp b.okt{color:var(--ok)} .exp b.badt{color:var(--bad)}
+.score{text-align:center}
+.score .big{font-size:44px;font-weight:800;line-height:1;margin:8px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 18px;font-weight:700;font-size:15.5px;min-height:48px;background:var(--acc);color:#04211d}
+.btn.ghost{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45}
+
+/* ---------- Bottom nav / action bar ---------- */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(13,19,38,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);padding:6px calc(6px + var(--sar)) calc(6px + var(--sab)) calc(6px + var(--sal))}
+.nav-in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.nav button{background:none;border:0;border-radius:12px;padding:6px 2px;min-height:52px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--dim);position:relative}
+.nav .ni{font-size:20px;line-height:1.1}
+.nav .nl{font-size:11px;font-weight:600;line-height:1.2;text-align:center}
+.nav button.on{color:var(--text);background:rgba(255,255,255,.05)}
+.nav button.on .nl{color:var(--c)}
+.nav .lock{position:absolute;top:3px;right:calc(50% - 22px);font-size:10px}
+body.in-lesson .nav{display:none}
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:rgba(13,19,38,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);padding:10px calc(14px + var(--sar)) calc(10px + var(--sab)) calc(14px + var(--sal))}
+body.in-lesson .actionbar{display:block}
+.actionbar .in{max-width:720px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.actionbar .info{flex:1;font-size:13px;color:var(--muted);line-height:1.3}
+.actionbar .info b{color:var(--text);font-size:15px}
+
+/* ---------- Locked ---------- */
+.locked-ic{font-size:44px;line-height:1}
+.road li{margin-bottom:6px}
+
+/* ---------- SQL Playground ---------- */
+.sql-editor{width:100%;min-height:130px;resize:vertical;background:#070b17;color:#e2e8f0;border:1px solid var(--line);border-radius:12px;padding:12px;
+  font-family:"JetBrains Mono",monospace;font-size:15px;line-height:1.5}
+.sql-editor:focus{outline:2px solid rgba(56,189,248,.5)}
+.kbd{display:flex;gap:6px;overflow-x:auto;padding:8px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.kbd::-webkit-scrollbar{display:none}
+.kbd button{flex:none;min-width:44px;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2);
+  font-family:"JetBrains Mono",monospace;font-size:13.5px;font-weight:600;color:#bae6fd;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.kbd button.sym{color:#fde68a;min-width:40px}
+.kbd button.ctl{color:#fca5a5}
+.kbd button:active{background:#25315a}
+.kbd-rows{background:#0a0f1f;border:1px solid var(--line);border-radius:12px;padding:0 6px;margin:8px 0}
+.res{margin-top:10px}
+.err{color:#fda4af;background:rgba(244,63,94,.1);border:1px solid rgba(244,63,94,.3);padding:10px;border-radius:12px;font-family:"JetBrains Mono",monospace;font-size:13px;white-space:pre-wrap}
+
+.toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:calc(100px + var(--sab));z-index:60;background:#1f2a4d;color:var(--text);
+  border:1px solid var(--line);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.fade{animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (min-width:600px){h1{font-size:28px}.chart-box{height:300px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-row">
+    <div class="brand"><div class="logo">DA</div><div class="t">DA Học Nghề<small id="subtitle">Data Analyst từ 0 đến chuyên sâu</small></div></div>
+    <button class="iconbtn" id="btnMenu" aria-label="Tuỳ chọn">⚙️</button>
+  </div>
+  <div class="prog"><div class="bar"><i id="progBar"></i></div><span id="progText">0%</span></div>
+</header>
+
+<main id="app"></main>
+
+<div class="actionbar" id="actionbar"><div class="in">
+  <div class="info" id="abInfo"></div>
+  <button class="btn" id="abBtn">Nộp bài</button>
+</div></div>
+
+<nav class="nav" id="nav"><div class="nav-in" id="navIn"></div></nav>
+<div class="toast" id="toast"></div>
+<script>
+/* =========================================================
+   NỘI DUNG HỌC – Mô-đun 1: Tư duy phân tích & Thống kê cơ bản
+   Mỗi bài: sections (lý thuyết), chart (minh hoạ), caseStudy, questions (20 câu)
+   q: câu hỏi | o: 4 lựa chọn | a: vị trí đáp án đúng (0-3) | e: giải thích
+   ========================================================= */
+const MODULES = [
+  {id:'m1', name:'Tư duy & Thống kê', short:'Thống kê', icon:'🧠', color:'#2dd4bf', locked:false,
+   desc:'Nền móng của mọi Data Analyst: biết đặt đúng câu hỏi, hiểu dữ liệu và đọc vị các con số bằng thống kê.'},
+  {id:'m2', name:'Excel / Google Sheets', short:'Excel/Sheets', icon:'📊', color:'#22c55e', locked:true,
+   desc:'Làm sạch dữ liệu, hàm tra cứu, PivotTable và dashboard trên bảng tính.',
+   road:['Làm sạch dữ liệu: TRIM, PROPER, Remove duplicates','Hàm điều kiện: IF, COUNTIFS, SUMIFS, AVERAGEIFS','Tra cứu: XLOOKUP, INDEX–MATCH','PivotTable & Slicer','Dashboard KPI một trang']},
+  {id:'m3', name:'SQL thực chiến', short:'SQL', icon:'🗄️', color:'#38bdf8', locked:true,
+   desc:'Truy vấn cơ sở dữ liệu thật ngay trên điện thoại với sql.js.',
+   road:['SELECT, WHERE, ORDER BY, LIMIT','GROUP BY, HAVING & hàm tổng hợp','JOIN nhiều bảng','Subquery & CTE (WITH)','Window functions: ROW_NUMBER, LAG, SUM OVER']},
+  {id:'m4', name:'Trực quan hoá dữ liệu', short:'Biểu đồ', icon:'📈', color:'#f59e0b', locked:true,
+   desc:'Chọn đúng biểu đồ, kể chuyện bằng dữ liệu và thiết kế dashboard.',
+   road:['Chọn biểu đồ đúng mục đích','Màu sắc, nhấn mạnh & loại bỏ nhiễu','Kể chuyện bằng dữ liệu (Data Storytelling)','Thiết kế dashboard','Dự án cuối khoá']}
+];
+
+const LESSONS = [
+/* ============================ BÀI 1 ============================ */
+{
+id:'m1l1', module:'m1', no:1,
+title:'Tư duy phân tích & quy trình 6 bước',
+summary:'Đặt câu hỏi đúng, phân rã vấn đề, quy trình làm việc của một DA.',
+time:'15 phút',
+sections:[
+{ic:'🎯', h:'Data Analyst thực sự làm gì?', html:`
+<p>Data Analyst (DA) <b>biến dữ liệu thành quyết định</b>. Sếp không cần một bảng 10.000 dòng, họ cần câu trả lời: <i>"Chuyện gì đang xảy ra, vì sao, và nên làm gì?"</i></p>
+<p>4 cấp độ phân tích, từ dễ đến khó:</p>
+<ul>
+<li><b>Mô tả (Descriptive):</b> Chuyện gì đã xảy ra? <span class="muted">– Doanh thu tháng 3 giảm 15%.</span></li>
+<li><b>Chẩn đoán (Diagnostic):</b> Vì sao xảy ra? <span class="muted">– Do chi nhánh C mất khách.</span></li>
+<li><b>Dự đoán (Predictive):</b> Sắp tới sẽ ra sao? <span class="muted">– Tháng 4 có thể giảm tiếp 5%.</span></li>
+<li><b>Đề xuất (Prescriptive):</b> Nên làm gì? <span class="muted">– Đẩy giao hàng tận nơi cho chi nhánh C.</span></li>
+</ul>`},
+{ic:'🔁', h:'Quy trình 6 bước', html:`
+<ol class="steps">
+<li><b>Hỏi (Ask):</b> Làm rõ vấn đề, mục tiêu, ai ra quyết định, thành công trông như thế nào.</li>
+<li><b>Chuẩn bị (Prepare):</b> Xác định cần dữ liệu gì, lấy ở đâu, có đáng tin không.</li>
+<li><b>Xử lý (Process):</b> Làm sạch: xoá trùng, sửa sai định dạng, xử lý ô trống.</li>
+<li><b>Phân tích (Analyze):</b> Tính toán, so sánh, tìm xu hướng, kiểm chứng giả thuyết.</li>
+<li><b>Chia sẻ (Share):</b> Trình bày kết luận bằng biểu đồ và câu chuyện dễ hiểu.</li>
+<li><b>Hành động (Act):</b> Đưa ra đề xuất cụ thể và theo dõi kết quả.</li>
+</ol>
+<div class="note">💡 Thực tế, DA dành khoảng <b>60–80% thời gian</b> cho bước Chuẩn bị và Xử lý dữ liệu. Đừng nản khi thấy việc "dọn dữ liệu" mất nhiều công!</div>`},
+{ic:'❓', h:'Câu hỏi SMART', html:`
+<p>Một câu hỏi phân tích tốt cần <b>SMART</b>:</p>
+<ul>
+<li><b>S</b>pecific – Cụ thể (nói rõ đối tượng nào)</li>
+<li><b>M</b>easurable – Đo được bằng con số</li>
+<li><b>A</b>ction-oriented – Dẫn tới hành động</li>
+<li><b>R</b>elevant – Liên quan đến mục tiêu kinh doanh</li>
+<li><b>T</b>ime-bound – Có mốc thời gian</li>
+</ul>
+<p>❌ <i>"Làm sao bán được nhiều hơn?"</i><br>✅ <i>"Vì sao số đơn chi nhánh C tháng 3 giảm so với tháng 2, và cần làm gì để đạt lại 3.500 đơn/tháng trước 31/5?"</i></p>`},
+{ic:'🧩', h:'Chỉ số, chiều & phân rã vấn đề', html:`
+<p><b>Chỉ số (Metric)</b> là thứ đo được, cộng trừ được: doanh thu, số đơn, tỉ lệ chuyển đổi. Chỉ số quan trọng nhất gắn với mục tiêu gọi là <b>KPI</b>.</p>
+<p><b>Chiều (Dimension)</b> là "góc nhìn" để chia nhỏ chỉ số: theo chi nhánh, theo tháng, theo kênh bán.</p>
+<p>Kỹ thuật mạnh nhất của DA là <b>phân rã chỉ số</b> thành các thành phần nhỏ:</p>
+<div class="formula">Doanh thu = Số đơn × Giá trị đơn trung bình (AOV)<br>Số đơn = Lượt khách × Tỉ lệ mua hàng</div>
+<p>Khi doanh thu giảm, bạn lần lượt hỏi: giảm vì ít đơn hay vì đơn nhỏ đi? Ít đơn vì ít khách hay vì khách ít mua? Rồi chia theo từng chiều (chi nhánh, ngày…) để khoanh vùng.</p>
+<div class="note warn">⚠️ <b>Thiên kiến xác nhận:</b> chỉ đi tìm dữ liệu ủng hộ điều mình đã tin. Hãy luôn tìm cả bằng chứng <b>phản bác</b> giả thuyết của chính mình.</div>`},
+{ic:'📊', h:'Ví dụ minh hoạ: khoanh vùng nguyên nhân', chart:'l1', html:`
+<p>Chuỗi trà sữa có 3 chi nhánh. Doanh thu tháng 3 giảm 15%. Chỉ cần chia số đơn theo chiều <b>chi nhánh</b>, nguyên nhân hiện ra ngay:</p>`, after:`<p class="chart-cap">Số đơn theo chi nhánh: tháng 2 và tháng 3</p>`}
+],
+caseStudy:`
+<p><b>Tình huống:</b> Bạn là DA của chuỗi <b>"Trà Sữa Nhà Làm"</b>. Giám đốc nhắn: <i>"Doanh thu tháng 3 tụt mạnh, em xem giúp anh!"</i>. Bạn lấy được bảng dữ liệu sau:</p>
+<div class="tbl-wrap"><table>
+<tr><th>Chi nhánh</th><th class="num">Đơn T2</th><th class="num">Đơn T3</th><th class="num">AOV T2</th><th class="num">AOV T3</th></tr>
+<tr><td>A – Quận 1</td><td class="num">4.000</td><td class="num">4.000</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
+<tr><td>B – Quận 3</td><td class="num">4.000</td><td class="num">3.900</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
+<tr><td>C – Thủ Đức</td><td class="num">4.000</td><td class="num hl-bad">2.300</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
+<tr><th>Tổng</th><th class="num">12.000</th><th class="num">10.200</th><th class="num">50.000đ</th><th class="num">50.000đ</th></tr>
+</table></div>
+<p class="small muted">Ghi chú thêm: từ ngày 5/3, đoạn đường trước cửa chi nhánh C bị rào lại để sửa chữa.</p>`,
+questions:[
+{q:'Giám đốc nói "doanh thu tụt mạnh, xem giúp anh". Việc ĐẦU TIÊN bạn nên làm là gì?',
+ o:['Mở ngay file dữ liệu và vẽ thật nhiều biểu đồ','Hỏi lại để làm rõ: giảm so với kỳ nào, mức nào, anh cần quyết định gì từ kết quả','Đề xuất giảm giá 20% để kéo khách','Gửi báo cáo doanh thu 12 tháng gần nhất'],
+ a:1, e:'Bước 1 của quy trình là <b>Hỏi (Ask)</b>: làm rõ vấn đề và mục tiêu trước khi đụng vào dữ liệu. Nhảy vào vẽ biểu đồ hay đề xuất giảm giá khi chưa hiểu vấn đề rất dễ tốn công sai hướng.'},
+{q:'Câu hỏi phân tích nào dưới đây đạt chuẩn SMART nhất?',
+ o:['Làm sao để bán được nhiều trà sữa hơn?','Khách hàng có thích trà sữa của mình không?','Vì sao số đơn chi nhánh C tháng 3 giảm so với tháng 2, và cần làm gì để đạt lại 3.500 đơn/tháng trước 31/5?','Chi nhánh nào tốt nhất?'],
+ a:2, e:'Câu này <b>cụ thể</b> (chi nhánh C), <b>đo được</b> (số đơn, 3.500 đơn), <b>hướng hành động</b> (cần làm gì), <b>liên quan</b> mục tiêu doanh thu và <b>có thời hạn</b> (trước 31/5). Các câu khác quá chung chung.'},
+{q:'Doanh thu toàn chuỗi tháng 2 là bao nhiêu?',
+ o:['500 triệu đồng','600 triệu đồng','510 triệu đồng','650 triệu đồng'],
+ a:1, e:'Doanh thu = Số đơn × AOV = 12.000 × 50.000đ = <b>600.000.000đ (600 triệu)</b>.'},
+{q:'Doanh thu tháng 3 giảm bao nhiêu phần trăm so với tháng 2?',
+ o:['10%','18%','12%','15%'],
+ a:3, e:'Tháng 3: 10.200 × 50.000đ = 510 triệu. Mức giảm = (600 − 510) / 600 = 90/600 = <b>15%</b>.'},
+{q:'Dựa vào công thức Doanh thu = Số đơn × AOV, nguyên nhân doanh thu giảm nằm ở đâu?',
+ o:['Ở số đơn, vì AOV không đổi','Ở AOV, vì khách mua ít món hơn','Ở cả hai thành phần như nhau','Không thể biết từ dữ liệu này'],
+ a:0, e:'AOV giữ nguyên 50.000đ ở cả hai tháng, nên toàn bộ mức giảm đến từ <b>số đơn</b> (12.000 → 10.200). Đây chính là sức mạnh của việc phân rã chỉ số.'},
+{q:'Tổng số đơn của chuỗi giảm bao nhiêu đơn?',
+ o:['1.700 đơn','1.200 đơn','1.800 đơn','2.300 đơn'],
+ a:2, e:'12.000 − 10.200 = <b>1.800 đơn</b>.'},
+{q:'Chi nhánh C đóng góp khoảng bao nhiêu phần trăm vào mức giảm số đơn của cả chuỗi?',
+ o:['33%','94%','57%','75%'],
+ a:1, e:'Chi nhánh C giảm 4.000 − 2.300 = 1.700 đơn. Tỉ trọng = 1.700 / 1.800 ≈ <b>94%</b>. Gần như toàn bộ vấn đề nằm ở C, nên đây là nơi cần tập trung điều tra.'},
+{q:'Trong bảng dữ liệu, cột "Chi nhánh" đóng vai trò gì?',
+ o:['Chỉ số (Metric)','KPI','Chiều (Dimension)','Giả thuyết'],
+ a:2, e:'"Chi nhánh" là <b>chiều (dimension)</b>: một góc nhìn để chia nhỏ dữ liệu. Ta không cộng trừ được "chi nhánh", mà dùng nó để nhóm các chỉ số.'},
+{q:'"Số đơn" trong bảng được gọi là gì?',
+ o:['Chiều (Dimension)','Chỉ số (Metric)','Khoá chính','Biến định danh'],
+ a:1, e:'"Số đơn" là <b>chỉ số (metric)</b>: đo được và tính toán được (cộng, trung bình, so sánh %).'},
+{q:'Sau khi biết chi nhánh C giảm mạnh nhất, bước tiếp theo hợp lý nhất là gì?',
+ o:['Kết luận ngay quản lý chi nhánh C làm việc kém','Đóng cửa chi nhánh C','Đặt các giả thuyết (sửa đường, đối thủ mới, nhân sự, chất lượng…) rồi dùng dữ liệu chi tiết theo ngày để kiểm chứng','Tăng giá ở chi nhánh A và B để bù'],
+ a:2, e:'Phân tích chẩn đoán cần <b>đặt nhiều giả thuyết rồi kiểm chứng bằng dữ liệu</b>. Kết luận vội hay hành động khi chưa rõ nguyên nhân đều rủi ro.'},
+{q:'Dữ liệu theo ngày cho thấy số đơn của C bắt đầu giảm từ 5/3, đúng ngày rào đường. Kết luận nào chuẩn xác nhất?',
+ o:['Chắc chắn 100% do sửa đường, không cần kiểm tra thêm','Sửa đường nhiều khả năng là nguyên nhân chính, nhưng nên kiểm chứng thêm (ví dụ đơn mua tại quán giảm mạnh còn đơn giao hàng ổn định)','Sửa đường không liên quan vì chỉ là trùng hợp','Không thể rút ra kết luận gì'],
+ a:1, e:'Trùng thời điểm là <b>bằng chứng mạnh nhưng chưa phải chứng minh nhân quả</b>. Một kiểm chứng hay: nếu do rào đường thì khách đến quán giảm mạnh, còn đơn giao qua app ít bị ảnh hưởng.'},
+{q:'Công việc nào thuộc bước "Xử lý (Process)"?',
+ o:['Phỏng vấn giám đốc về mục tiêu','Xoá dòng trùng, sửa sai định dạng ngày, xử lý ô trống','Thuyết trình kết quả cho ban lãnh đạo','Chọn chi nhánh để chạy khuyến mãi'],
+ a:1, e:'Bước <b>Process</b> là làm sạch và chuẩn hoá dữ liệu để đảm bảo phân tích chính xác.'},
+{q:'Giả sử bạn phát hiện 150 đơn ở chi nhánh A tháng 3 bị ghi trùng. Sau khi làm sạch, số đơn thực của A tháng 3 là bao nhiêu?',
+ o:['4.150 đơn','3.850 đơn','4.000 đơn','3.700 đơn'],
+ a:1, e:'4.000 − 150 = <b>3.850 đơn</b>. Bài học: dữ liệu bẩn có thể che giấu vấn đề, ở đây A cũng giảm nhẹ chứ không đứng yên.'},
+{q:'KPI phù hợp nhất để theo dõi việc khôi phục chi nhánh C hằng tuần là gì?',
+ o:['Số lượng nhân viên của chi nhánh C','Số đơn trung bình mỗi ngày của chi nhánh C','Tổng doanh thu cả năm của chuỗi','Số món trong menu'],
+ a:1, e:'KPI phải gắn trực tiếp với mục tiêu (khôi phục số đơn ở C) và cập nhật được thường xuyên. <b>Số đơn/ngày của C</b> đáp ứng cả hai.'},
+{q:'Khi trình bày cho Giám đốc (bước Chia sẻ), cách nào hiệu quả nhất?',
+ o:['Gửi toàn bộ file Excel thô để anh tự xem','Kể theo trình tự thời gian mọi việc bạn đã làm','Mở đầu bằng kết luận chính và đề xuất, kèm 1 biểu đồ rõ ràng; chi tiết đưa vào phụ lục','Dùng càng nhiều thuật ngữ thống kê càng tốt'],
+ a:2, e:'Người ra quyết định bận rộn: hãy <b>nói kết luận trước</b> ("Doanh thu giảm 15%, 94% do chi nhánh C bị rào đường"), rồi đề xuất, rồi mới đến bằng chứng.'},
+{q:'"Thiên kiến xác nhận" trong phân tích là gì?',
+ o:['Xác nhận lại dữ liệu với phòng IT','Chỉ tìm và tin vào dữ liệu ủng hộ giả thuyết mình đã có sẵn','Dùng mẫu quá nhỏ','Làm tròn số liệu'],
+ a:1, e:'Ví dụ: bạn tin "do sửa đường" nên chỉ nhìn số liệu sau ngày 5/3 mà bỏ qua việc kiểm tra đối thủ mới mở. Cách chống: <b>chủ động tìm bằng chứng phản bác</b>.'},
+{q:'Biết Số đơn = Lượt khách × Tỉ lệ mua. Tháng 3, chi nhánh C có tỉ lệ mua 50%. Vậy lượt khách vào quán tháng 3 là bao nhiêu?',
+ o:['1.150 lượt','4.600 lượt','2.300 lượt','8.000 lượt'],
+ a:1, e:'Lượt khách = Số đơn / Tỉ lệ mua = 2.300 / 0,5 = <b>4.600 lượt</b>.'},
+{q:'Đề xuất hành động (Act) nào hợp lý nhất cho chi nhánh C?',
+ o:['Sa thải quản lý chi nhánh C','Đẩy mạnh giao hàng qua app + biển chỉ đường lối vào trong thời gian sửa đường, theo dõi số đơn/ngày mỗi tuần','Giảm giá toàn chuỗi 30%','Không làm gì, chờ hết sửa đường'],
+ a:1, e:'Đề xuất tốt <b>nhắm đúng nguyên nhân</b> (khách khó đến quán), <b>khả thi</b>, và <b>đo lường được</b> bằng KPI đã chọn.'},
+{q:'Câu hỏi "Vì sao doanh thu tháng 3 giảm?" thuộc loại phân tích nào?',
+ o:['Mô tả (Descriptive)','Chẩn đoán (Diagnostic)','Dự đoán (Predictive)','Đề xuất (Prescriptive)'],
+ a:1, e:'Trả lời câu hỏi <b>"Vì sao?"</b> là phân tích <b>chẩn đoán</b>.'},
+{q:'"Ước tính số đơn tháng 4 của chi nhánh C nếu đường sửa xong vào ngày 15/4" thuộc loại phân tích nào?',
+ o:['Mô tả','Chẩn đoán','Dự đoán','Không phải phân tích dữ liệu'],
+ a:2, e:'Ước tính điều <b>sẽ xảy ra</b> trong tương lai là phân tích <b>dự đoán (predictive)</b>.'}
+]},
+
+/* ============================ BÀI 2 ============================ */
+{
+id:'m1l2', module:'m1', no:2,
+title:'Hiểu dữ liệu: loại biến & chất lượng dữ liệu',
+summary:'Định tính, định lượng, thang đo, mẫu – tổng thể và 5 lỗi dữ liệu bẩn.',
+time:'15 phút',
+sections:[
+{ic:'🧱', h:'Cấu trúc một bảng dữ liệu', html:`
+<p>Hầu hết dữ liệu DA làm việc ở dạng <b>bảng</b>:</p>
+<ul>
+<li><b>Mỗi hàng</b> = một <b>quan sát / bản ghi</b> (một khách hàng, một đơn hàng…)</li>
+<li><b>Mỗi cột</b> = một <b>biến / trường</b> (tuổi, thành phố, chi tiêu…)</li>
+<li><b>Khoá chính</b> = cột định danh duy nhất mỗi hàng (Mã KH, Mã đơn)</li>
+</ul>`},
+{ic:'🏷️', h:'Các loại biến', html:`
+<div class="tbl-wrap"><table>
+<tr><th>Nhóm</th><th>Loại</th><th>Ví dụ</th></tr>
+<tr><td rowspan="2">Định tính<br><span class="muted small">(phân loại)</span></td><td>Danh nghĩa</td><td>Thành phố, giới tính, màu</td></tr>
+<tr><td>Thứ bậc</td><td>Hạng thành viên, mức hài lòng 1–5</td></tr>
+<tr><td rowspan="2">Định lượng<br><span class="muted small">(con số)</span></td><td>Rời rạc</td><td>Số đơn, số con (đếm được)</td></tr>
+<tr><td>Liên tục</td><td>Chi tiêu, cân nặng, thời gian</td></tr>
+</table></div>
+<p><b>4 thang đo (NOIR):</b></p>
+<ul>
+<li><b>Định danh (Nominal):</b> chỉ là nhãn, không có thứ tự.</li>
+<li><b>Thứ bậc (Ordinal):</b> có thứ tự nhưng khoảng cách giữa các mức không chắc bằng nhau.</li>
+<li><b>Khoảng (Interval):</b> khoảng cách đều, nhưng <b>không có số 0 tuyệt đối</b> (nhiệt độ °C: 20°C không "nóng gấp đôi" 10°C).</li>
+<li><b>Tỉ lệ (Ratio):</b> có số 0 thật, nhân chia có nghĩa (doanh thu 0đ là không có doanh thu; 200k gấp đôi 100k).</li>
+</ul>
+<div class="note">💡 Loại biến quyết định phép tính được dùng: biến danh nghĩa chỉ <b>đếm tần suất</b> và tìm <b>mode</b>, không tính trung bình được.</div>`},
+{ic:'👥', h:'Tổng thể, mẫu & nguồn dữ liệu', html:`
+<ul>
+<li><b>Tổng thể:</b> toàn bộ đối tượng cần nghiên cứu (10.000 khách hàng).</li>
+<li><b>Mẫu:</b> một phần được chọn ra để khảo sát (200 khách). Mẫu tốt phải <b>ngẫu nhiên và đại diện</b>.</li>
+<li><b>Dữ liệu sơ cấp:</b> tự mình thu thập (khảo sát, phỏng vấn). <b>Thứ cấp:</b> lấy từ nguồn có sẵn (báo cáo ngành, Tổng cục Thống kê).</li>
+<li><b>Có cấu trúc:</b> bảng hàng – cột rõ ràng. <b>Phi cấu trúc:</b> văn bản bình luận, ảnh, video.</li>
+</ul>`},
+{ic:'🧹', h:'5 lỗi "dữ liệu bẩn" thường gặp', html:`
+<ol>
+<li><b>Trùng lặp:</b> một bản ghi xuất hiện nhiều lần → thổi phồng số liệu.</li>
+<li><b>Thiếu giá trị:</b> ô trống → cần quyết định loại bỏ, đánh dấu hay điền (trung vị…) và <b>ghi rõ giả định</b>.</li>
+<li><b>Không nhất quán:</b> "Hà Nội", "hà nội", "HN" → máy hiểu là 3 thành phố khác nhau.</li>
+<li><b>Giá trị bất hợp lý:</b> tuổi 250, giá âm → thường do nhập sai.</li>
+<li><b>Sai kiểu dữ liệu:</b> số lưu dạng chữ, ngày tháng lẫn định dạng dd/mm và mm/dd.</li>
+</ol>
+<div class="note warn">⚠️ "Rác vào, rác ra" (Garbage in, garbage out): phân tích hay đến đâu mà dữ liệu bẩn thì kết luận vẫn sai.</div>`},
+{ic:'📊', h:'Ví dụ: biến định tính thì đếm tần suất', chart:'l2', html:`
+<p>Với biến thứ bậc "Hạng thành viên", ta không tính trung bình mà <b>đếm số khách mỗi hạng</b> (sau khi đã làm sạch dữ liệu ở case study bên dưới):</p>`, after:`<p class="chart-cap">Số khách hàng theo hạng thành viên (7 khách sau làm sạch)</p>`}
+],
+caseStudy:`
+<p><b>Tình huống:</b> Shop thời trang online <b>"Áo Đẹp"</b> gửi bạn bảng khách hàng xuất từ phần mềm bán hàng. Nhiệm vụ: kiểm tra chất lượng và hiểu dữ liệu trước khi phân tích.</p>
+<div class="tbl-wrap"><table>
+<tr><th>Mã KH</th><th>Giới tính</th><th class="num">Tuổi</th><th>Thành phố</th><th>Hạng</th><th class="num">Số đơn</th><th class="num">Chi tiêu (nghìn đ)</th><th class="num">Hài lòng (1–5)</th></tr>
+<tr><td>KH01</td><td>Nữ</td><td class="num">25</td><td>Hà Nội</td><td>Vàng</td><td class="num">5</td><td class="num">1.200</td><td class="num">4</td></tr>
+<tr><td>KH02</td><td>Nam</td><td class="num">31</td><td>TP.HCM</td><td>Bạc</td><td class="num">2</td><td class="num">450</td><td class="num">3</td></tr>
+<tr><td>KH03</td><td>Nữ</td><td class="num">22</td><td class="hl-bad">hà nội</td><td>Đồng</td><td class="num">1</td><td class="num">150</td><td class="num">5</td></tr>
+<tr><td>KH04</td><td>Nữ</td><td class="num">28</td><td>Đà Nẵng</td><td>Vàng</td><td class="num">6</td><td class="num">1.500</td><td class="num">4</td></tr>
+<tr><td>KH05</td><td>Nam</td><td class="num hl-bad">(trống)</td><td>TP.HCM</td><td>Bạc</td><td class="num">3</td><td class="num">600</td><td class="num">2</td></tr>
+<tr><td>KH06</td><td>Nữ</td><td class="num hl-bad">250</td><td>Hà Nội</td><td>Đồng</td><td class="num">1</td><td class="num">200</td><td class="num">4</td></tr>
+<tr><td class="hl-bad">KH04</td><td>Nữ</td><td class="num">28</td><td>Đà Nẵng</td><td>Vàng</td><td class="num">6</td><td class="num">1.500</td><td class="num">4</td></tr>
+<tr><td>KH08</td><td>Nam</td><td class="num">35</td><td class="hl-bad">Tp HCM</td><td>Kim cương</td><td class="num">12</td><td class="num">4.800</td><td class="num">5</td></tr>
+</table></div>
+<p class="small muted">Thứ tự hạng: Đồng &lt; Bạc &lt; Vàng &lt; Kim cương. Các ô tô đỏ là chỗ nghi có vấn đề.</p>`,
+questions:[
+{q:'Trong bảng, mỗi HÀNG đại diện cho điều gì?',
+ o:['Một biến','Một quan sát (một khách hàng)','Một thành phố','Một chỉ số tổng hợp'],
+ a:1, e:'Mỗi hàng là <b>một quan sát / bản ghi</b>, ở đây là một khách hàng. Mỗi cột mới là một biến.'},
+{q:'Cột "Thành phố" thuộc loại biến nào?',
+ o:['Định lượng liên tục','Định tính thứ bậc','Định tính danh nghĩa','Định lượng rời rạc'],
+ a:2, e:'Thành phố chỉ là nhãn phân loại, <b>không có thứ tự</b> (Hà Nội không "lớn hơn" Đà Nẵng) → <b>định tính danh nghĩa</b>.'},
+{q:'Cột "Hạng" (Đồng, Bạc, Vàng, Kim cương) thuộc loại biến nào?',
+ o:['Định tính thứ bậc','Định tính danh nghĩa','Định lượng liên tục','Thang khoảng'],
+ a:0, e:'Các hạng <b>có thứ tự rõ ràng</b> nhưng không phải con số đo được → <b>định tính thứ bậc (ordinal)</b>.'},
+{q:'Cột "Số đơn" thuộc loại biến nào?',
+ o:['Định lượng liên tục','Định lượng rời rạc','Định tính danh nghĩa','Định tính thứ bậc'],
+ a:1, e:'Số đơn là con số <b>đếm được</b> (1, 2, 3… không có 2,5 đơn) → <b>định lượng rời rạc</b>.'},
+{q:'Cột "Chi tiêu" thuộc loại biến và thang đo nào?',
+ o:['Định tính, thang định danh','Định lượng, thang khoảng','Định lượng liên tục, thang tỉ lệ','Định tính, thang thứ bậc'],
+ a:2, e:'Chi tiêu là số đo được, có <b>số 0 tuyệt đối</b> (0đ = không chi), và "1.200 gấp đôi 600" có nghĩa → <b>định lượng, thang tỉ lệ</b>.'},
+{q:'"Hài lòng (1–5)" nên được xếp vào thang đo nào cho chính xác nhất?',
+ o:['Thang tỉ lệ','Thang thứ bậc','Thang định danh','Biến liên tục'],
+ a:1, e:'Dù ghi bằng số, mức 1–5 chỉ thể hiện <b>thứ tự</b>; khoảng cách từ "2" lên "3" chưa chắc bằng từ "4" lên "5" → <b>thứ bậc</b>. (Trong thực tế vẫn hay tính điểm trung bình, nhưng cần hiểu đó là một giả định.)'},
+{q:'Nhiệt độ đo bằng °C thuộc thang đo nào?',
+ o:['Định danh','Thứ bậc','Khoảng','Tỉ lệ'],
+ a:2, e:'Khoảng cách giữa các độ đều nhau nhưng 0°C <b>không phải "không có nhiệt"</b>, nên 20°C không nóng gấp đôi 10°C → <b>thang khoảng</b>.'},
+{q:'Tuổi "250" của KH06 là lỗi gì?',
+ o:['Dữ liệu trùng lặp','Giá trị bất hợp lý (nhiều khả năng nhập sai)','Không nhất quán định dạng','Dữ liệu phi cấu trúc'],
+ a:1, e:'Không ai 250 tuổi → <b>giá trị bất hợp lý</b>. Có thể là gõ thừa số 0 (25). Cần xác minh lại thay vì tự sửa theo cảm tính.'},
+{q:'"hà nội" (KH03) và "Tp HCM" (KH08) là loại lỗi gì?',
+ o:['Thiếu giá trị','Ngoại lai','Không nhất quán / chưa chuẩn hoá','Sai khoá chính'],
+ a:2, e:'Cùng một thành phố nhưng viết khác nhau → máy sẽ đếm thành nhiều nhóm riêng. Cần <b>chuẩn hoá</b> về "Hà Nội", "TP.HCM".'},
+{q:'Mã KH04 xuất hiện 2 lần với dữ liệu giống hệt nhau. Xử lý thế nào?',
+ o:['Giữ cả hai vì khách mua 2 lần','Xoá một dòng vì là bản ghi trùng lặp','Cộng dồn chi tiêu thành 3.000','Xoá cả hai dòng'],
+ a:1, e:'Mã KH là <b>khoá chính</b>, phải duy nhất. Hai dòng giống hệt là <b>trùng lặp</b> → giữ lại 1 dòng.'},
+{q:'Sau khi xoá dòng trùng, bảng còn bao nhiêu khách hàng?',
+ o:['8','6','7','5'],
+ a:2, e:'8 dòng − 1 dòng trùng = <b>7 khách hàng</b>.'},
+{q:'Tuổi của KH05 bị trống. Cách xử lý chuyên nghiệp nhất là gì?',
+ o:['Tự điền 30 tuổi cho tròn','Xoá cả khách KH05 khỏi mọi phân tích','Đánh dấu là thiếu: loại khỏi các phép tính về tuổi (hoặc điền trung vị) và ghi rõ giả định trong báo cáo','Điền 0'],
+ a:2, e:'Không bịa số và không xoá vội cả bản ghi (chi tiêu của KH05 vẫn có ích). Hãy <b>xử lý có chủ đích và ghi rõ giả định</b>. Điền 0 là sai vì sẽ kéo tuổi trung bình xuống.'},
+{q:'Sau khi xoá dòng trùng, tổng chi tiêu của 7 khách hàng là bao nhiêu (nghìn đồng)?',
+ o:['10.400','8.900','8.700','9.100'],
+ a:1, e:'1.200 + 450 + 150 + 1.500 + 600 + 200 + 4.800 = <b>8.900 nghìn đồng</b>. Nếu quên xoá trùng, bạn sẽ báo sai thành 10.400.'},
+{q:'Chi tiêu trung bình mỗi khách (sau làm sạch) xấp xỉ bao nhiêu?',
+ o:['1.113 nghìn đ','1.300 nghìn đ','1.271 nghìn đ','1.483 nghìn đ'],
+ a:2, e:'8.900 / 7 ≈ <b>1.271 nghìn đồng</b>. (1.300 là kết quả sai nếu dùng 10.400 / 8 do quên xoá trùng.)'},
+{q:'Với cột "Thành phố", phép tính nào có ý nghĩa?',
+ o:['Tính trung bình cộng','Đếm số khách mỗi thành phố và tìm thành phố xuất hiện nhiều nhất (mode)','Tính độ lệch chuẩn','Cộng tổng'],
+ a:1, e:'Biến danh nghĩa chỉ có thể <b>đếm tần suất, tính tỉ lệ %</b> và tìm <b>mode</b>.'},
+{q:'Sau khi chuẩn hoá tên thành phố, có bao nhiêu khách ở Hà Nội?',
+ o:['2','3','4','1'],
+ a:1, e:'KH01 (Hà Nội), KH03 (hà nội → Hà Nội), KH06 (Hà Nội) = <b>3 khách</b>. Nếu chưa chuẩn hoá, bạn sẽ đếm nhầm là 2.'},
+{q:'Tỉ lệ khách nam trong 7 khách hàng (sau làm sạch) xấp xỉ bao nhiêu?',
+ o:['37,5%','50%','42,9%','33,3%'],
+ a:2, e:'Khách nam: KH02, KH05, KH08 = 3 người. 3/7 ≈ <b>42,9%</b>.'},
+{q:'Shop có 10.000 khách hàng và khảo sát ngẫu nhiên 200 người. Nhận định nào đúng?',
+ o:['10.000 khách là mẫu, 200 người là tổng thể','200 người là mẫu, 10.000 khách là tổng thể','Cả hai đều là tổng thể','Khảo sát 200 người là vô nghĩa'],
+ a:1, e:'<b>Tổng thể</b> là toàn bộ đối tượng (10.000). <b>Mẫu</b> là phần được chọn ra (200). Mẫu ngẫu nhiên giúp ước lượng tổng thể với chi phí thấp.'},
+{q:'Dữ liệu shop tự thu thập qua phiếu khảo sát khách hàng là loại dữ liệu gì?',
+ o:['Dữ liệu thứ cấp','Dữ liệu sơ cấp','Dữ liệu ngoại lai','Dữ liệu tổng thể'],
+ a:1, e:'Tự mình thu thập trực tiếp cho mục đích nghiên cứu → <b>sơ cấp</b>. Số liệu lấy từ báo cáo có sẵn của người khác là <b>thứ cấp</b>.'},
+{q:'Các bình luận đánh giá sản phẩm dạng văn bản tự do ("Áo đẹp, giao hơi chậm…") là loại dữ liệu gì?',
+ o:['Có cấu trúc, định lượng','Phi cấu trúc','Thang tỉ lệ','Khoá chính'],
+ a:1, e:'Văn bản tự do không có hàng – cột cố định → <b>dữ liệu phi cấu trúc</b>. Muốn phân tích phải xử lý thêm (gắn nhãn cảm xúc, tách từ khoá…).'}
+]},
+
+/* ============================ BÀI 3 ============================ */
+{
+id:'m1l3', module:'m1', no:3,
+title:'Thống kê mô tả: Trung bình, Trung vị, Mode',
+summary:'Đo "giá trị điển hình" và tránh bẫy số trung bình.',
+time:'20 phút',
+sections:[
+{ic:'📍', h:'3 thước đo xu hướng trung tâm', html:`
+<ul>
+<li><b>Trung bình (Mean):</b> tổng chia số lượng. <div class="formula">Mean = (x₁ + x₂ + … + xₙ) / n</div></li>
+<li><b>Trung vị (Median):</b> giá trị <b>đứng giữa</b> sau khi sắp xếp tăng dần. Nếu n chẵn, lấy trung bình 2 số giữa.</li>
+<li><b>Mode (Yếu vị):</b> giá trị <b>xuất hiện nhiều nhất</b>. Dùng được cả cho biến định tính (size áo, màu sắc).</li>
+</ul>
+<p><b>Ví dụ:</b> 2, 3, 3, 5, 12 → Mean = 25/5 = 5; Median = 3; Mode = 3.</p>`},
+{ic:'⚠️', h:'Bẫy số trung bình & ngoại lai', html:`
+<p>Trung bình rất <b>nhạy với ngoại lai</b> (giá trị quá lớn/nhỏ bất thường). Trung vị thì gần như không bị ảnh hưởng.</p>
+<ul>
+<li><b>Phân phối lệch phải</b> (đuôi dài bên phải, ví dụ thu nhập, giá nhà): Mean &gt; Median.</li>
+<li><b>Phân phối lệch trái</b>: Mean &lt; Median.</li>
+<li><b>Đối xứng</b>: Mean ≈ Median.</li>
+</ul>
+<div class="note">💡 Quy tắc thực chiến: dữ liệu có ngoại lai hoặc bị lệch (lương, giá nhà, thời gian giao hàng) → báo cáo <b>trung vị</b>, hoặc báo cả hai.</div>`},
+{ic:'⚖️', h:'Trung bình có trọng số', html:`
+<p>Khi các phần tử có "độ quan trọng" khác nhau, dùng <b>trung bình có trọng số</b>:</p>
+<div class="formula">Mean_w = Σ(giá trị × trọng số) / Σ(trọng số)</div>
+<p><b>Ví dụ:</b> Cửa hàng A có 100 đơn, giá trị TB 200k; cửa hàng B có 300 đơn, TB 100k. AOV chung <b>không phải</b> (200+100)/2 = 150k, mà là:</p>
+<div class="formula">(100×200 + 300×100) / 400 = 50.000 / 400 = 125k</div>
+<div class="note warn">⚠️ Lấy "trung bình của các trung bình" là lỗi rất phổ biến trong báo cáo!</div>`},
+{ic:'📊', h:'Biểu đồ minh hoạ: 1 ngoại lai kéo lệch trung bình', chart:'l3', html:`
+<p>Lương (triệu đồng/tháng) của 9 nhân viên một startup, trong đó có CEO. Đường cam là trung bình, đường xanh là trung vị:</p>`, after:`<p class="chart-cap">Chỉ 1 người lương 75 triệu đã kéo trung bình lên 18 triệu, trong khi 8/9 người nhận ≤ 15 triệu</p>`},
+{ic:'🧮', h:'Tự thực hành: máy tính thống kê', calc:true, html:`
+<p>Nhập dãy số cách nhau bởi dấu phẩy hoặc khoảng trắng. Thử thêm một số rất lớn để xem trung bình thay đổi ra sao!</p>`}
+],
+caseStudy:`
+<p><b>Tình huống:</b> Startup <b>"DataViet"</b> chuẩn bị đăng tin tuyển dụng. Phòng nhân sự đưa bạn bảng lương tháng (triệu đồng) của 9 nhân sự hiện tại để viết câu "mức lương tại công ty":</p>
+<div class="tbl-wrap"><table>
+<tr><th>Nhân sự</th><th>NV1</th><th>NV2</th><th>NV3</th><th>NV4</th><th>NV5</th><th>NV6</th><th>NV7</th><th>NV8</th><th>CEO</th></tr>
+<tr><td>Lương</td><td class="num">8</td><td class="num">9</td><td class="num">10</td><td class="num">10</td><td class="num">10</td><td class="num">12</td><td class="num">13</td><td class="num">15</td><td class="num hl-bad">75</td></tr>
+</table></div>
+<p class="small muted">Dữ liệu đã được sắp xếp tăng dần. Tổng quỹ lương = 162 triệu.</p>`,
+questions:[
+{q:'Lương trung bình (mean) của 9 người là bao nhiêu?',
+ o:['10 triệu','15 triệu','18 triệu','20 triệu'],
+ a:2, e:'Tổng = 8+9+10+10+10+12+13+15+75 = 162. Mean = 162 / 9 = <b>18 triệu</b>.'},
+{q:'Trung vị (median) của lương là bao nhiêu?',
+ o:['10 triệu','12 triệu','18 triệu','11 triệu'],
+ a:0, e:'9 giá trị đã sắp xếp → trung vị là giá trị thứ (9+1)/2 = <b>thứ 5</b>, tức <b>10 triệu</b>.'},
+{q:'Mode (giá trị xuất hiện nhiều nhất) là bao nhiêu?',
+ o:['8 triệu','10 triệu','75 triệu','Không có mode'],
+ a:1, e:'10 xuất hiện 3 lần, nhiều nhất → <b>Mode = 10 triệu</b>.'},
+{q:'Vì sao trung bình (18) cao hơn hẳn trung vị (10)?',
+ o:['Do tính toán sai','Do lương CEO 75 triệu là ngoại lai kéo trung bình lên; phân phối bị lệch phải','Do có quá nhiều người lương 10 triệu','Vì trung bình luôn lớn hơn trung vị'],
+ a:1, e:'Trung bình dùng mọi giá trị nên bị <b>ngoại lai 75</b> kéo mạnh. Đây là <b>phân phối lệch phải</b> (đuôi dài phía giá trị lớn) → Mean &gt; Median.'},
+{q:'Để mô tả "mức lương điển hình" cho ứng viên một cách trung thực, nên dùng chỉ số nào?',
+ o:['Trung bình 18 triệu','Lương cao nhất 75 triệu','Trung vị 10 triệu (có thể kèm khoảng 8–15 triệu)','Tổng quỹ lương 162 triệu'],
+ a:2, e:'8/9 người nhận ≤ 15 triệu, nên <b>trung vị</b> phản ánh "người điển hình" tốt hơn nhiều so với trung bình bị ngoại lai làm sai lệch.'},
+{q:'Nếu bỏ CEO ra (còn 8 nhân viên), lương trung bình là bao nhiêu?',
+ o:['10,875 triệu','10 triệu','11,5 triệu','12 triệu'],
+ a:0, e:'Tổng 8 người = 162 − 75 = 87. Mean = 87 / 8 = <b>10,875 triệu</b>. Bỏ 1 người thôi mà trung bình giảm hơn 7 triệu!'},
+{q:'Trung vị của 8 nhân viên (đã bỏ CEO) là bao nhiêu?',
+ o:['10 triệu','10,5 triệu','11 triệu','12 triệu'],
+ a:0, e:'8 giá trị: 8, 9, 10, <b>10, 10</b>, 12, 13, 15. n chẵn → trung bình 2 giá trị thứ 4 và 5 = (10+10)/2 = <b>10 triệu</b>. Trung vị gần như không đổi.'},
+{q:'Công ty tuyển thêm 1 người lương 11 triệu (tổng 10 người, có CEO). Trung vị mới là bao nhiêu?',
+ o:['10 triệu','11 triệu','10,5 triệu','12 triệu'],
+ a:2, e:'Dãy mới: 8, 9, 10, 10, <b>10, 11</b>, 12, 13, 15, 75. n = 10 → trung vị = (10 + 11)/2 = <b>10,5 triệu</b>.'},
+{q:'Với phân phối LỆCH PHẢI, quan hệ thường gặp là:',
+ o:['Mean < Median','Mean = Median','Mean > Median','Không xác định được'],
+ a:2, e:'Đuôi dài về phía giá trị lớn kéo trung bình lên cao → <b>Mean &gt; Median</b>.'},
+{q:'Một shop bán 6 áo với size: S, M, M, L, M, XL. Thước đo trung tâm nào dùng được?',
+ o:['Trung bình','Trung vị là "M,5"','Mode = M','Không thước đo nào dùng được'],
+ a:2, e:'Size là biến định tính → không tính trung bình. <b>Mode = M</b> (xuất hiện 3 lần) cho biết size bán chạy nhất để nhập hàng.'},
+{q:'Điểm giữa kỳ 7 (trọng số 40%), cuối kỳ 9 (trọng số 60%). Điểm tổng kết là bao nhiêu?',
+ o:['8,0','8,2','8,4','7,8'],
+ a:1, e:'Trung bình có trọng số = 7×0,4 + 9×0,6 = 2,8 + 5,4 = <b>8,2</b>.'},
+{q:'Cửa hàng A: 100 đơn, AOV 200k. Cửa hàng B: 300 đơn, AOV 100k. AOV chung của cả hai là bao nhiêu?',
+ o:['150k','125k','175k','100k'],
+ a:1, e:'Tổng doanh thu = 100×200k + 300×100k = 50.000k. Tổng đơn = 400. AOV = 50.000k/400 = <b>125k</b>. Đáp án 150k là bẫy "trung bình của các trung bình".'},
+{q:'Nếu MỌI nhân sự được tăng thêm 2 triệu, lương trung bình mới là bao nhiêu?',
+ o:['18 triệu','19,8 triệu','20 triệu','36 triệu'],
+ a:2, e:'Cộng cùng một hằng số vào mọi giá trị thì trung bình cũng tăng đúng hằng số đó: 18 + 2 = <b>20 triệu</b>. (Trung vị cũng tăng 2, thành 12.)'},
+{q:'Nếu MỌI nhân sự được tăng 10% lương, trung vị mới là bao nhiêu?',
+ o:['10 triệu','11 triệu','12 triệu','10,1 triệu'],
+ a:1, e:'Nhân mọi giá trị với 1,1 thì thứ tự không đổi, trung vị cũng nhân 1,1: 10 × 1,1 = <b>11 triệu</b>.'},
+{q:'Tin tuyển dụng ghi "Lương trung bình tại công ty: 18 triệu". Vấn đề là gì?',
+ o:['Không có vấn đề, số liệu tính đúng','Đúng về toán học nhưng gây hiểu lầm, vì 8/9 người nhận ít hơn 18 triệu','Sai vì phải ghi 75 triệu','Sai vì trung bình phải là 10 triệu'],
+ a:1, e:'Con số đúng nhưng <b>gây hiểu lầm</b>: ứng viên sẽ kỳ vọng sai. DA có trách nhiệm chọn thước đo trung thực, ở đây là trung vị hoặc khoảng lương.'},
+{q:'Thời gian giao 5 đơn (phút): 30, 35, 40, 45, 200. Trung vị là bao nhiêu?',
+ o:['40 phút','70 phút','35 phút','45 phút'],
+ a:0, e:'Đã sắp xếp, giá trị giữa (thứ 3) là <b>40 phút</b>.'},
+{q:'Cũng dữ liệu trên (30, 35, 40, 45, 200), thời gian giao trung bình là bao nhiêu?',
+ o:['40 phút','50 phút','70 phút','60 phút'],
+ a:2, e:'Tổng = 350, chia 5 = <b>70 phút</b>. Một đơn kẹt 200 phút làm trung bình gần gấp đôi trung vị.'},
+{q:'Dữ liệu chiều cao khách đến cửa hàng có HAI đỉnh rõ rệt (hai mode). Điều này thường gợi ý gì?',
+ o:['Dữ liệu bị lỗi chắc chắn','Có thể đang trộn hai nhóm khác nhau (ví dụ nam và nữ), nên tách nhóm để phân tích','Phân phối chuẩn','Trung bình luôn bằng mode'],
+ a:1, e:'Phân phối <b>hai đỉnh (bimodal)</b> thường là dấu hiệu có <b>hai nhóm con</b> trộn lẫn. Tách theo nhóm sẽ cho kết luận chính xác hơn.'},
+{q:'Một quán có doanh thu trung bình 12 triệu/ngày trong 30 ngày. Tổng doanh thu tháng là bao nhiêu?',
+ o:['42 triệu','360 triệu','400 triệu','12 triệu'],
+ a:1, e:'Tổng = Trung bình × Số lượng = 12 × 30 = <b>360 triệu</b>. Đây là cách "suy ngược" rất hay dùng để kiểm tra nhanh báo cáo.'},
+{q:'Nếu lương CEO tăng từ 75 lên 120 triệu (8 người còn lại giữ nguyên), điều gì xảy ra?',
+ o:['Trung bình tăng 5 triệu (lên 23), trung vị giữ nguyên 10','Cả trung bình và trung vị đều tăng 5','Trung vị tăng, trung bình giữ nguyên','Không chỉ số nào thay đổi'],
+ a:0, e:'Tổng tăng 45 → trung bình tăng 45/9 = 5 (lên <b>23</b>). Người đứng giữa vẫn là 10 → <b>trung vị không đổi</b>. Minh chứng rõ nhất cho việc trung vị "miễn nhiễm" với ngoại lai.'}
+]},
+
+/* ============================ BÀI 4 ============================ */
+{
+id:'m1l4', module:'m1', no:4,
+title:'Độ phân tán & Phân phối chuẩn',
+summary:'Khoảng biến thiên, IQR, độ lệch chuẩn, z-score, quy tắc 68-95-99,7 và ngoại lai.',
+time:'20 phút',
+sections:[
+{ic:'↔️', h:'Vì sao trung bình thôi là chưa đủ?', html:`
+<p>Hai hãng giao hàng cùng có thời gian giao <b>trung bình 30 phút</b>:</p>
+<ul>
+<li>Giao Nhanh: 28, 29, 30, 31, 32 phút</li>
+<li>Giao Rẻ: 10, 20, 30, 40, 50 phút</li>
+</ul>
+<p>Rõ ràng Giao Nhanh <b>ổn định</b> hơn nhiều. Thước đo <b>độ phân tán</b> cho biết dữ liệu "trải rộng" đến đâu quanh giá trị trung tâm.</p>`},
+{ic:'📏', h:'Các thước đo độ phân tán', html:`
+<ul>
+<li><b>Khoảng biến thiên (Range)</b> = Max − Min. Đơn giản nhưng nhạy với ngoại lai.</li>
+<li><b>Phương sai (Variance)</b> = trung bình bình phương độ lệch so với mean.
+<div class="formula">σ² = Σ(x − mean)² / n</div>
+<span class="small muted">(Khi tính trên mẫu, chia cho n − 1. Trong bài này ta chia cho n cho dễ tính.)</span></li>
+<li><b>Độ lệch chuẩn (SD, σ)</b> = √phương sai. Cùng đơn vị với dữ liệu nên dễ hiểu hơn phương sai (phương sai có đơn vị "phút²").</li>
+<li><b>Hệ số biến thiên (CV)</b> = SD / Mean. Dùng để so sánh độ biến động giữa các nhóm có quy mô khác nhau.</li>
+</ul>`},
+{ic:'📦', h:'Tứ phân vị, IQR & Box plot', html:`
+<p>Sắp xếp dữ liệu rồi chia làm 4 phần bằng nhau:</p>
+<ul>
+<li><b>Q1</b> (phân vị 25%): trung vị của nửa dưới</li>
+<li><b>Q2</b> = Trung vị</li>
+<li><b>Q3</b> (phân vị 75%): trung vị của nửa trên</li>
+<li><b>IQR = Q3 − Q1</b>: độ rộng của 50% dữ liệu ở giữa</li>
+</ul>
+<p><b>Quy tắc 1,5×IQR</b> để phát hiện ngoại lai:</p>
+<div class="formula">Ngưỡng dưới = Q1 − 1,5×IQR<br>Ngưỡng trên = Q3 + 1,5×IQR</div>
+<p><b>Box plot</b> vẽ hộp từ Q1 đến Q3, vạch giữa hộp là trung vị, "râu" kéo đến giá trị xa nhất còn trong ngưỡng; điểm nằm ngoài là ngoại lai.</p>
+<div class="note warn">⚠️ Gặp ngoại lai: <b>điều tra trước, xử lý sau</b>. Nó có thể là lỗi nhập liệu, nhưng cũng có thể là ngày siêu sale, một thông tin kinh doanh rất giá trị!</div>
+<p class="small muted">Lưu ý: Excel/Sheets có vài cách tính tứ phân vị hơi khác nhau, kết quả có thể lệch chút ít. Trong bài này ta dùng cách "trung vị của nửa dưới/nửa trên" (không tính trung vị chung).</p>`},
+{ic:'🔔', h:'Phân phối chuẩn & quy tắc 68-95-99,7', chart:'l4', html:`
+<p>Nhiều dữ liệu tự nhiên (chiều cao, sai số đo, điểm thi lớn) có dạng <b>hình chuông đối xứng</b>, gọi là phân phối chuẩn. Khi đó:</p>
+<ul>
+<li>≈ <b>68%</b> dữ liệu nằm trong mean ± 1 SD</li>
+<li>≈ <b>95%</b> nằm trong mean ± 2 SD</li>
+<li>≈ <b>99,7%</b> nằm trong mean ± 3 SD</li>
+</ul>
+<p>Kéo thanh trượt để xem SD thay đổi hình dạng chuông thế nào (mean = 168 cm):</p>
+<input type="range" id="sdSlider" min="3" max="12" step="1" value="6" aria-label="Độ lệch chuẩn">
+<p class="small muted" style="text-align:center">SD = <b id="sdVal">6</b> cm → 68% người cao từ <b id="sdRange">162–174</b> cm</p>`, after:`<p class="chart-cap">Chiều cao nam giới: phân phối chuẩn, mean 168 cm</p>`},
+{ic:'🎚️', h:'Điểm chuẩn hoá (z-score)', html:`
+<div class="formula">z = (x − mean) / SD</div>
+<p>z cho biết một giá trị cách trung bình <b>bao nhiêu lần độ lệch chuẩn</b>. z = 2 nghĩa là cao hơn trung bình 2 SD (thuộc nhóm ~2,5% cao nhất nếu phân phối chuẩn). z giúp <b>so sánh công bằng</b> giữa các thang đo khác nhau.</p>`}
+],
+caseStudy:`
+<p><b>Tình huống:</b> Bạn là DA của chuỗi bán lẻ <b>"Mart24"</b>, được giao 2 việc:</p>
+<p><b>Việc 1 – Chọn đối tác giao hàng.</b> Thời gian giao 5 đơn thử nghiệm (phút):</p>
+<div class="tbl-wrap"><table>
+<tr><th>Hãng</th><th class="num">Đơn 1</th><th class="num">Đơn 2</th><th class="num">Đơn 3</th><th class="num">Đơn 4</th><th class="num">Đơn 5</th></tr>
+<tr><td>Giao Nhanh</td><td class="num">28</td><td class="num">29</td><td class="num">30</td><td class="num">31</td><td class="num">32</td></tr>
+<tr><td>Giao Rẻ</td><td class="num">10</td><td class="num">20</td><td class="num">30</td><td class="num">40</td><td class="num">50</td></tr>
+</table></div>
+<p><b>Việc 2 – Soát doanh số.</b> Doanh số 9 ngày của một cửa hàng (triệu đồng, đã sắp xếp):</p>
+<div class="tbl-wrap"><table><tr><td class="num">12</td><td class="num">15</td><td class="num">17</td><td class="num">18</td><td class="num">20</td><td class="num">21</td><td class="num">23</td><td class="num">25</td><td class="num hl-bad">60</td></tr></table></div>
+<p class="small muted">Phương sai tính theo cách chia cho n. Tứ phân vị tính theo cách trung vị của nửa dưới/nửa trên.</p>`,
+questions:[
+{q:'Thời gian giao trung bình của hai hãng lần lượt là?',
+ o:['30 và 30 phút','30 và 35 phút','28 và 30 phút','32 và 50 phút'],
+ a:0, e:'Giao Nhanh: 150/5 = 30. Giao Rẻ: 150/5 = 30. <b>Bằng nhau</b>, nên phải nhìn vào độ phân tán mới thấy sự khác biệt.'},
+{q:'Khoảng biến thiên (Range) của Giao Rẻ là bao nhiêu?',
+ o:['4 phút','20 phút','40 phút','50 phút'],
+ a:2, e:'Range = Max − Min = 50 − 10 = <b>40 phút</b>. Giao Nhanh chỉ có range = 32 − 28 = 4 phút.'},
+{q:'Phương sai (chia cho n) của Giao Nhanh là bao nhiêu?',
+ o:['1','2','2,5','10'],
+ a:1, e:'Độ lệch so với 30: −2, −1, 0, 1, 2. Bình phương: 4, 1, 0, 1, 4 → tổng 10. Phương sai = 10/5 = <b>2</b> (phút²).'},
+{q:'Độ lệch chuẩn (chia cho n) của Giao Rẻ xấp xỉ bao nhiêu?',
+ o:['10 phút','14,1 phút','20 phút','200 phút'],
+ a:1, e:'Độ lệch: −20, −10, 0, 10, 20 → bình phương: 400, 100, 0, 100, 400 = 1.000. Phương sai = 1.000/5 = 200. SD = √200 ≈ <b>14,1 phút</b>.'},
+{q:'Mart24 cam kết "giao trong 35 phút". Nên chọn hãng nào và vì sao?',
+ o:['Giao Rẻ, vì có đơn chỉ 10 phút','Giao Nhanh, vì độ lệch chuẩn nhỏ, thời gian giao ổn định và luôn dưới 35 phút','Hai hãng như nhau vì cùng trung bình','Không đủ dữ liệu để chọn'],
+ a:1, e:'Cam kết dịch vụ cần <b>sự ổn định</b>. Giao Nhanh có SD ≈ 1,4 phút, mọi đơn ≤ 32 phút; Giao Rẻ có 2/5 đơn vượt 35 phút.'},
+{q:'Phương sai của thời gian giao hàng có đơn vị là gì?',
+ o:['phút','phút²','%','Không có đơn vị'],
+ a:1, e:'Phương sai là bình phương độ lệch → đơn vị <b>phút²</b>, rất khó hình dung. Vì thế ta lấy căn để có độ lệch chuẩn cùng đơn vị "phút".'},
+{q:'Độ lệch chuẩn bằng 0 có nghĩa là gì?',
+ o:['Dữ liệu bị lỗi','Mọi giá trị đều bằng nhau','Trung bình bằng 0','Dữ liệu có ngoại lai'],
+ a:1, e:'SD = 0 khi <b>không có giá trị nào lệch khỏi trung bình</b>, tức tất cả giá trị giống hệt nhau.'},
+{q:'Với doanh số 9 ngày, Q1 (tứ phân vị thứ nhất) là bao nhiêu?',
+ o:['15','16','17','18'],
+ a:1, e:'Trung vị là 20 (giá trị thứ 5). Nửa dưới: 12, 15, 17, 18 → Q1 = (15 + 17)/2 = <b>16</b>.'},
+{q:'IQR của doanh số 9 ngày là bao nhiêu?',
+ o:['8','4','48','12'],
+ a:0, e:'Nửa trên: 21, 23, 25, 60 → Q3 = (23 + 25)/2 = 24. IQR = Q3 − Q1 = 24 − 16 = <b>8</b>.'},
+{q:'Ngưỡng trên để xác định ngoại lai (theo quy tắc 1,5×IQR) là bao nhiêu?',
+ o:['32','36','40','48'],
+ a:1, e:'Ngưỡng trên = Q3 + 1,5 × IQR = 24 + 1,5 × 8 = 24 + 12 = <b>36</b>.'},
+{q:'Giá trị nào trong doanh số 9 ngày là ngoại lai?',
+ o:['12','25','60','Không có ngoại lai'],
+ a:2, e:'60 &gt; 36 → <b>60 là ngoại lai</b>. Ngưỡng dưới = 16 − 12 = 4, không giá trị nào nhỏ hơn 4.'},
+{q:'Phát hiện ngày doanh số 60 triệu là ngoại lai. Bạn nên làm gì?',
+ o:['Xoá ngay khỏi dữ liệu','Điều tra nguyên nhân trước: lỗi nhập liệu hay sự kiện thật (siêu sale, đơn sỉ lớn)','Thay bằng trung bình','Nhân đôi mọi ngày khác cho cân đối'],
+ a:1, e:'Ngoại lai có thể là lỗi, nhưng cũng có thể là <b>tín hiệu kinh doanh quý giá</b> (vì sao hôm đó bán gấp 3?). Luôn <b>điều tra trước khi xử lý</b>.'},
+{q:'Trên biểu đồ hộp (box plot), vạch kẻ bên trong hộp biểu diễn gì?',
+ o:['Trung bình','Trung vị','Mode','Giá trị lớn nhất'],
+ a:1, e:'Vạch giữa hộp là <b>trung vị</b>; hai cạnh hộp là Q1 và Q3.'},
+{q:'Chiều cao nam giới phân phối chuẩn với mean 168 cm, SD 6 cm. Khoảng 68% nam giới cao trong khoảng nào?',
+ o:['156–180 cm','162–174 cm','165–171 cm','150–186 cm'],
+ a:1, e:'68% nằm trong mean ± 1 SD = 168 ± 6 → <b>162–174 cm</b>.'},
+{q:'Cũng phân phối trên, khoảng 95% nam giới cao trong khoảng nào?',
+ o:['162–174 cm','156–180 cm','150–186 cm','160–176 cm'],
+ a:1, e:'95% nằm trong mean ± 2 SD = 168 ± 12 → <b>156–180 cm</b>.'},
+{q:'z-score của một người cao 180 cm (mean 168, SD 6) là bao nhiêu?',
+ o:['1','1,5','2','12'],
+ a:2, e:'z = (180 − 168)/6 = 12/6 = <b>2</b>. Người này cao hơn trung bình 2 độ lệch chuẩn.'},
+{q:'Một giá trị có z = −1,5 nghĩa là gì?',
+ o:['Thấp hơn trung bình 1,5 đơn vị','Thấp hơn trung bình 1,5 lần độ lệch chuẩn','Là giá trị âm','Là ngoại lai chắc chắn'],
+ a:1, e:'z đo khoảng cách theo <b>đơn vị độ lệch chuẩn</b>. Dấu âm nghĩa là <b>nhỏ hơn</b> trung bình.'},
+{q:'An thi đề X (mean 70, SD 10) được 85. Bình thi đề Y (mean 60, SD 5) được 70. Xét theo z-score, ai làm bài tốt hơn so với mặt bằng chung?',
+ o:['An, vì 85 > 70','Bình, vì z của Bình = 2 > z của An = 1,5','Bằng nhau','Không so sánh được'],
+ a:1, e:'z(An) = (85 − 70)/10 = 1,5. z(Bình) = (70 − 60)/5 = <b>2</b>. So với mặt bằng đề của mình, <b>Bình nổi trội hơn</b>.'},
+{q:'Sản phẩm A bán TB 200 cái/ngày, SD 20. Sản phẩm B bán TB 50 cái/ngày, SD 10. Sản phẩm nào biến động TƯƠNG ĐỐI nhiều hơn?',
+ o:['A, vì SD lớn hơn','B, vì hệ số biến thiên CV = 20% so với 10% của A','Như nhau','Không thể so sánh'],
+ a:1, e:'CV(A) = 20/200 = 10%. CV(B) = 10/50 = <b>20%</b>. Khi quy mô khác nhau, dùng <b>CV</b> để so sánh độ biến động tương đối.'},
+{q:'Thời gian giao hàng tuân theo phân phối chuẩn. Khoảng bao nhiêu % đơn giao CHẬM hơn mean + 2 SD?',
+ o:['5%','2,5%','16%','0,3%'],
+ a:1, e:'95% nằm trong ± 2 SD → 5% nằm ngoài, chia đều 2 đuôi → mỗi đuôi ≈ <b>2,5%</b>. Phía chậm hơn chỉ là đuôi phải.'}
+]},
+
+/* ============================ BÀI 5 ============================ */
+{
+id:'m1l5', module:'m1', no:5,
+title:'Tương quan, Xác suất & A/B Testing',
+summary:'Đọc biểu đồ phân tán, tương quan ≠ nhân quả, tỉ lệ chuyển đổi và kiểm định A/B.',
+time:'25 phút',
+sections:[
+{ic:'🔗', h:'Tương quan (Correlation)', html:`
+<p><b>Hệ số tương quan r</b> đo mức độ hai biến định lượng <b>cùng biến đổi theo đường thẳng</b>, nằm trong khoảng −1 đến +1:</p>
+<ul>
+<li><b>r ≈ +1:</b> tương quan dương mạnh (cái này tăng, cái kia tăng)</li>
+<li><b>r ≈ −1:</b> tương quan âm mạnh (cái này tăng, cái kia giảm)</li>
+<li><b>r ≈ 0:</b> không có quan hệ tuyến tính</li>
+</ul>
+<p>Mức tham khảo: |r| &lt; 0,3 yếu; 0,3–0,7 trung bình; &gt; 0,7 mạnh. Công cụ trực quan là <b>biểu đồ phân tán (scatter plot)</b>.</p>`},
+{ic:'🚫', h:'Tương quan KHÔNG phải nhân quả', html:`
+<p>Doanh số kem và số vụ đuối nước tăng cùng nhau vào mùa hè. Kem không gây đuối nước! Cả hai cùng bị một <b>biến gây nhiễu</b> tác động: <b>thời tiết nóng</b>.</p>
+<p>Muốn chứng minh <b>nhân quả</b>, cách đáng tin nhất là <b>thí nghiệm có đối chứng ngẫu nhiên</b>, trong kinh doanh gọi là <b>A/B testing</b>.</p>
+<div class="note warn">⚠️ Cẩn thận khi <b>ngoại suy</b>: đường xu hướng chỉ đáng tin trong phạm vi dữ liệu đã quan sát.</div>`},
+{ic:'📈', h:'Biểu đồ minh hoạ: chi phí quảng cáo và doanh thu', chart:'l5', html:`
+<p>Dữ liệu 8 tuần của một shop online. Mỗi chấm là một tuần; đường cam là xu hướng <span class="mono">y = 3,5x + 25</span>:</p>`, after:`<p class="chart-cap">Trục ngang: chi phí quảng cáo (triệu đ). Trục dọc: doanh thu (triệu đ)</p>`},
+{ic:'🎲', h:'Xác suất & tỉ lệ chuyển đổi', html:`
+<ul>
+<li><b>Xác suất</b> = số trường hợp thuận lợi / tổng số trường hợp (0 đến 1, hay 0–100%).</li>
+<li><b>Tỉ lệ chuyển đổi (CR)</b> = số người mua / số lượt truy cập.</li>
+<li>Hai bước nối tiếp thì <b>nhân</b> xác suất: 30% mở email × 10% trong số đó mua = 3% tổng số người nhận mua.</li>
+<li>Phân biệt: tăng từ 4% lên 5% là tăng <b>1 điểm phần trăm</b> (tuyệt đối), nhưng tăng <b>25%</b> (tương đối).</li>
+</ul>`},
+{ic:'🧪', h:'A/B Testing từng bước', html:`
+<ol class="steps">
+<li>Đặt giả thuyết: "Nút cam sẽ tăng tỉ lệ mua so với nút xanh".</li>
+<li>Chia khách <b>ngẫu nhiên</b> thành nhóm A (đối chứng, giữ nguyên) và B (thử nghiệm). Chỉ thay đổi <b>một yếu tố</b>.</li>
+<li>Xác định trước cỡ mẫu và thời gian chạy; không "nhìn trộm" rồi dừng sớm.</li>
+<li>So sánh kết quả và kiểm tra <b>ý nghĩa thống kê</b> (p-value).</li>
+</ol>
+<p><b>p-value</b>: nếu thực ra hai phiên bản <i>không khác gì nhau</i>, thì xác suất ta vẫn thấy chênh lệch lớn như vậy (hoặc hơn) chỉ do ngẫu nhiên là bao nhiêu. Quy ước phổ biến: <b>p &lt; 0,05</b> → khác biệt có ý nghĩa thống kê.</p>
+<div class="note">💡 p-value <b>không phải</b> "xác suất giả thuyết đúng". Và "có ý nghĩa thống kê" chưa chắc đã "đáng giá về kinh doanh": hãy tính thêm lợi ích bằng tiền.</div>`}
+],
+caseStudy:`
+<p><b>Tình huống:</b> Shop online <b>"Nhà Xinh"</b> muốn biết (1) quảng cáo có hiệu quả không và (2) nên đổi nút "Mua ngay" từ màu xanh sang màu cam không.</p>
+<p><b>Dữ liệu 1 – Quảng cáo 8 tuần (triệu đồng):</b></p>
+<div class="tbl-wrap"><table>
+<tr><th>Tuần</th><th class="num">1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th><th class="num">6</th><th class="num">7</th><th class="num">8</th></tr>
+<tr><td>Chi QC</td><td class="num">5</td><td class="num">8</td><td class="num">10</td><td class="num">12</td><td class="num">15</td><td class="num">18</td><td class="num">20</td><td class="num">25</td></tr>
+<tr><td>Doanh thu</td><td class="num">40</td><td class="num">52</td><td class="num">60</td><td class="num">66</td><td class="num">80</td><td class="num">88</td><td class="num">95</td><td class="num">110</td></tr>
+</table></div>
+<p class="small muted">Đường xu hướng ước lượng: Doanh thu ≈ 3,5 × Chi QC + 25</p>
+<p><b>Dữ liệu 2 – A/B test nút "Mua ngay" (chia ngẫu nhiên, chạy 14 ngày):</b></p>
+<div class="tbl-wrap"><table>
+<tr><th>Nhóm</th><th class="num">Lượt truy cập</th><th class="num">Số đơn</th></tr>
+<tr><td>A – Nút xanh (cũ)</td><td class="num">5.000</td><td class="num">200</td></tr>
+<tr><td>B – Nút cam (mới)</td><td class="num">5.000</td><td class="num">250</td></tr>
+</table></div>
+<p class="small muted">Kiểm định cho kết quả p-value ≈ 0,016. Giá trị đơn trung bình (AOV) = 300.000đ.</p>`,
+questions:[
+{q:'Nhìn dữ liệu quảng cáo 8 tuần, mối quan hệ giữa chi phí QC và doanh thu là gì?',
+ o:['Tương quan âm mạnh','Không có tương quan','Tương quan dương mạnh','Tương quan dương yếu'],
+ a:2, e:'Chi QC tăng thì doanh thu tăng đều đặn, các điểm gần như nằm trên một đường thẳng đi lên → <b>tương quan dương mạnh</b>.'},
+{q:'Hệ số tương quan r của dữ liệu này gần với giá trị nào nhất?',
+ o:['−0,9','0','0,3','0,99'],
+ a:3, e:'Các điểm bám rất sát đường thẳng đi lên → r rất gần +1, khoảng <b>0,99</b>.'},
+{q:'Hệ số tương quan r = −0,8 giữa "giá bán" và "số lượng bán" có nghĩa là gì?',
+ o:['Giá tăng thì số lượng bán có xu hướng giảm, quan hệ khá mạnh','Giá không ảnh hưởng số lượng','Giá tăng 1% thì số lượng giảm 0,8%','Dữ liệu bị lỗi vì r âm'],
+ a:0, e:'r âm = <b>ngược chiều</b>, |r| = 0,8 là <b>mạnh</b>. Lưu ý r không cho biết "giảm bao nhiêu %", đó là việc của hệ số hồi quy/độ co giãn.'},
+{q:'Doanh số kem và số vụ đuối nước có tương quan dương. Giải thích hợp lý nhất?',
+ o:['Ăn kem gây đuối nước','Đuối nước làm người ta ăn kem','Cả hai cùng tăng do một biến gây nhiễu: thời tiết nóng (mùa hè)','Đây là trùng hợp hoàn toàn'],
+ a:2, e:'Đây là ví dụ kinh điển của <b>biến gây nhiễu (confounder)</b>. Tương quan ≠ nhân quả.'},
+{q:'Theo đường xu hướng (Doanh thu ≈ 3,5 × Chi QC + 25), nếu chi 30 triệu thì doanh thu dự kiến là bao nhiêu?',
+ o:['105 triệu','130 triệu','115 triệu','135 triệu'],
+ a:1, e:'3,5 × 30 + 25 = 105 + 25 = <b>130 triệu</b>. Lưu ý 30 hơi vượt phạm vi dữ liệu (5–25), nên chỉ coi là ước tính tham khảo.'},
+{q:'Sếp hỏi: "Vậy chi 100 triệu sẽ thu 375 triệu đúng không?". Câu trả lời đúng nhất?',
+ o:['Đúng, cứ thế nhân lên','Chưa chắc: 100 triệu nằm xa ngoài phạm vi dữ liệu (5–25 triệu); hiệu quả quảng cáo thường bão hoà, nên cần thử tăng dần và đo lại','Sai, doanh thu sẽ giảm','Không thể dự đoán gì từ dữ liệu'],
+ a:1, e:'<b>Ngoại suy</b> quá xa phạm vi dữ liệu rất rủi ro. Thực tế, mỗi đồng quảng cáo thêm thường mang lại ít hơn (lợi ích cận biên giảm dần).'},
+{q:'Tỉ lệ chuyển đổi (CR) của nhóm A là bao nhiêu?',
+ o:['2%','4%','5%','40%'],
+ a:1, e:'CR = Số đơn / Lượt truy cập = 200 / 5.000 = <b>4%</b>.'},
+{q:'Tỉ lệ chuyển đổi của nhóm B là bao nhiêu?',
+ o:['5%','4,5%','25%','2,5%'],
+ a:0, e:'250 / 5.000 = <b>5%</b>.'},
+{q:'Nút cam (B) tăng tỉ lệ chuyển đổi TƯƠNG ĐỐI bao nhiêu % so với nút xanh (A)?',
+ o:['1%','5%','20%','25%'],
+ a:3, e:'Mức tăng tương đối = (5% − 4%) / 4% = <b>25%</b>.'},
+{q:'Mức tăng TUYỆT ĐỐI của tỉ lệ chuyển đổi là bao nhiêu?',
+ o:['1 điểm phần trăm','25 điểm phần trăm','5 điểm phần trăm','0,25 điểm phần trăm'],
+ a:0, e:'5% − 4% = <b>1 điểm phần trăm</b>. Báo cáo cần nói rõ "tuyệt đối" hay "tương đối" để tránh hiểu lầm.'},
+{q:'Vì sao phải chia khách vào nhóm A và B một cách NGẪU NHIÊN?',
+ o:['Để tiết kiệm chi phí','Để hai nhóm tương đồng về mọi mặt, nhờ đó khác biệt kết quả là do màu nút chứ không do đặc điểm khách','Để nhóm B có nhiều khách VIP hơn','Không cần thiết'],
+ a:1, e:'Ngẫu nhiên hoá loại bỏ các biến gây nhiễu (khách cũ/mới, thiết bị, thời gian…). Đây là lý do A/B test chứng minh được <b>nhân quả</b>.'},
+{q:'Nhóm A (giữ nguyên nút xanh) được gọi là gì?',
+ o:['Nhóm thử nghiệm','Nhóm đối chứng (control)','Nhóm ngoại lai','Tổng thể'],
+ a:1, e:'Nhóm giữ nguyên hiện trạng để so sánh gọi là <b>nhóm đối chứng (control)</b>; nhóm B là <b>nhóm thử nghiệm (treatment)</b>.'},
+{q:'p-value ≈ 0,016, ngưỡng ý nghĩa 0,05. Kết luận đúng là gì?',
+ o:['Khác biệt có ý nghĩa thống kê; nhiều khả năng nút cam thực sự hiệu quả hơn','Không có khác biệt','Nút cam chắc chắn tốt hơn 100%','Cần p-value lớn hơn 0,05 mới kết luận được'],
+ a:0, e:'p = 0,016 &lt; 0,05 → bác bỏ giả thuyết "không khác biệt". Kết quả <b>có ý nghĩa thống kê</b>, nhưng thống kê không bao giờ cho sự chắc chắn 100%.'},
+{q:'Cách hiểu nào về p-value = 0,016 là ĐÚNG?',
+ o:['Có 1,6% khả năng nút cam tốt hơn','Có 98,4% khả năng nút cam tốt hơn','Nếu thực sự hai nút như nhau, chỉ có khoảng 1,6% khả năng thấy chênh lệch lớn như vậy (hoặc hơn) do ngẫu nhiên','Nút cam tăng 1,6% doanh thu'],
+ a:2, e:'p-value là xác suất quan sát được kết quả "cực đoan" như vậy <b>với giả định không có khác biệt</b>. Nó không phải xác suất giả thuyết đúng/sai.'},
+{q:'Giả sử mỗi nhóm chỉ có 50 lượt truy cập: A có 2 đơn, B có 3 đơn. Kết luận thế nào?',
+ o:['B tốt hơn A 50%, đổi ngay','Mẫu quá nhỏ, chênh lệch 1 đơn có thể hoàn toàn do ngẫu nhiên; chưa đủ bằng chứng','A tốt hơn B','Dừng test vì vô ích'],
+ a:1, e:'Với mẫu nhỏ, chỉ 1 đơn chênh lệch đã tạo ra "+50%" ảo. <b>Cỡ mẫu</b> quyết định độ tin cậy của kết luận.'},
+{q:'Nếu áp dụng nút cam cho 20.000 lượt truy cập/tháng, shop có thêm khoảng bao nhiêu đơn so với nút xanh?',
+ o:['100 đơn','200 đơn','250 đơn','1.000 đơn'],
+ a:1, e:'Nút xanh: 20.000 × 4% = 800 đơn. Nút cam: 20.000 × 5% = 1.000 đơn. Chênh lệch = <b>200 đơn/tháng</b>.'},
+{q:'Với AOV 300.000đ, doanh thu tăng thêm mỗi tháng nhờ nút cam là bao nhiêu?',
+ o:['6 triệu','30 triệu','60 triệu','300 triệu'],
+ a:2, e:'200 đơn × 300.000đ = <b>60 triệu đồng/tháng</b>. Quy ra tiền giúp sếp thấy rõ giá trị kinh doanh của kết quả thống kê.'},
+{q:'Chiến dịch email: 30% người nhận mở email, và 10% người mở email bấm mua. Tỉ lệ mua trên TỔNG số người nhận là bao nhiêu?',
+ o:['40%','10%','3%','20%'],
+ a:2, e:'Hai bước nối tiếp → nhân xác suất: 30% × 10% = 0,3 × 0,1 = <b>3%</b>.'},
+{q:'Ngày đầu tiên của test, B dẫn trước rõ rệt. Đồng nghiệp đề nghị dừng test luôn và áp dụng B. Vấn đề là gì?',
+ o:['Không có vấn đề, càng sớm càng tốt','"Nhìn trộm" và dừng sớm khiến kết quả dễ sai do dao động ngẫu nhiên và khác biệt giữa các ngày trong tuần; nên chạy đủ thời gian/cỡ mẫu đã định','Nên chạy thêm 1 giờ là đủ','Phải đổi sang test C'],
+ a:1, e:'Dữ liệu sớm dao động mạnh, và hành vi khách khác nhau theo ngày trong tuần. Dừng sớm khi thấy kết quả "đẹp" làm tăng mạnh khả năng <b>kết luận sai</b>.'},
+{q:'Nếu nhóm B vừa đổi màu nút, vừa GIẢM GIÁ 10% so với nhóm A, vấn đề là gì?',
+ o:['Không sao, càng nhiều thay đổi càng nhanh có kết quả','Không thể biết hiệu quả đến từ màu nút hay từ việc giảm giá','Test sẽ cho p-value âm','Nhóm A sẽ bị thiệt'],
+ a:1, e:'A/B test chuẩn chỉ thay đổi <b>một yếu tố</b> mỗi lần. Thay hai thứ cùng lúc thì hiệu ứng bị <b>trộn lẫn</b>, không tách được nguyên nhân.'}
+]}
+];
+</script>
+<script>
+/* =========================================================
+   ỨNG DỤNG: điều hướng, lưu tiến độ, chấm điểm, biểu đồ, SQL
+   ========================================================= */
+(function(){
+'use strict';
+const STORE_KEY = 'daHocNghe.v1';
+const PASS = 14;            // Đạt từ 14/20 (70%) trở lên => hoàn thành bài
+const SQLJS_VER = '1.13.0';
+const $ = (s, r=document) => r.querySelector(s);
+const app = $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- Lưu trữ ---------- */
+let S = load();
+function load(){
+  try { const d = JSON.parse(localStorage.getItem(STORE_KEY)); if (d && d.lessons) return d; } catch(e){}
+  return {lessons:{}};
+}
+function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch(e){} }
+function ls(id){
+  const L = LESSONS.find(x => x.id === id);
+  if (!S.lessons[id]) S.lessons[id] = {ans: Array(L.questions.length).fill(null), sub:false, best:0, done:false, score:0};
+  return S.lessons[id];
+}
+
+/* ---------- Tiện ích ---------- */
+let toastT;
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(()=>t.classList.remove('show'), 2400); }
+function setAccent(color){ document.documentElement.style.setProperty('--acc', color); }
+function updateHeader(){
+  const all = LESSONS.length, done = LESSONS.filter(l => S.lessons[l.id] && S.lessons[l.id].done).length;
+  const pct = Math.round(done / all * 100);
+  $('#progBar').style.width = pct + '%';
+  $('#progText').textContent = `${done}/${all} bài · ${pct}%`;
+}
+
+/* ---------- Thanh điều hướng 4 mô-đun ---------- */
+function renderNav(active){
+  $('#navIn').innerHTML = MODULES.map(m => `
+    <button data-go="#/${m.id}" class="${m.id===active?'on':''}" style="--c:${m.color}" aria-label="${esc(m.name)}">
+      <span class="ni">${m.icon}</span><span class="nl">${esc(m.short)}</span>
+      ${m.locked ? '<span class="lock">🔒</span>' : ''}
+    </button>`).join('');
+}
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-go]');
+  if (g){ e.preventDefault(); location.hash = g.dataset.go; }
+});
+
+/* ---------- Router ---------- */
+let charts = [];
+function destroyCharts(){ charts.forEach(c => { try{c.destroy()}catch(e){} }); charts = []; }
+function route(){
+  destroyCharts();
+  const parts = (location.hash || '#/m1').replace(/^#\//,'').split('/');
+  const mod = MODULES.find(m => m.id === parts[0]) || MODULES[0];
+  setAccent(mod.color);
+  renderNav(mod.id);
+  document.body.classList.remove('in-lesson');
+  if (parts[1]){
+    const L = LESSONS.find(l => l.id === parts[1]);
+    if (L){ renderLesson(L); window.scrollTo(0,0); updateHeader(); return; }
+  }
+  if (mod.locked) renderLocked(mod); else renderModule(mod);
+  window.scrollTo(0,0);
+  updateHeader();
+}
+window.addEventListener('hashchange', route);
+
+/* ---------- Trang mô-đun ---------- */
+function renderModule(m){
+  const list = LESSONS.filter(l => l.module === m.id);
+  const done = list.filter(l => ls(l.id).done).length;
+  $('#subtitle').textContent = 'Mô-đun 1 · ' + m.name;
+  app.innerHTML = `
+  <section class="card hero fade">
+    <div class="kicker">Mô-đun 1 · Nền tảng</div>
+    <h1>Tư duy phân tích &amp; Thống kê cơ bản</h1>
+    <p class="muted">${esc(m.desc)}</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+      <span class="pill acc">📚 ${list.length} bài học</span>
+      <span class="pill">📝 ${list.length*20} câu tình huống</span>
+      <span class="pill ${done===list.length?'ok':''}">✅ Hoàn thành ${done}/${list.length}</span>
+    </div>
+  </section>
+  ${list.map(l => {
+    const st = ls(l.id);
+    const status = st.done ? `✓ Đã hoàn thành · Điểm cao nhất ${st.best}/20`
+                 : st.sub ? `Điểm cao nhất ${st.best}/20 · cần ${PASS}/20 để đạt`
+                 : st.ans.some(a => a!==null) ? `Đang làm · ${st.ans.filter(a=>a!==null).length}/20 câu`
+                 : `${l.time} · 20 câu tình huống`;
+    return `<button class="lesson-item fade ${st.done?'done':''}" data-go="#/${m.id}/${l.id}">
+      <div class="num">${st.done ? '✓' : l.no}</div>
+      <div class="meta"><b>${esc(l.title)}</b><span>${status}</span></div>
+      <div class="chev">›</div></button>`;
+  }).join('')}
+  <div class="card small muted fade">💡 <b>Cách học hiệu quả:</b> đọc lý thuyết → xem biểu đồ minh hoạ → làm 20 câu tình huống → đọc kỹ giải thích ở cả câu sai lẫn câu đúng. Đạt từ ${PASS}/20 câu là hoàn thành bài. Tiến độ được tự động lưu trên máy.</div>`;
+}
+
+/* ---------- Trang mô-đun khoá ---------- */
+function renderLocked(m){
+  $('#subtitle').textContent = m.name + ' · Sắp mở khóa';
+  app.innerHTML = `
+  <section class="card hero fade" style="text-align:center">
+    <div class="locked-ic">🔒</div>
+    <div class="kicker" style="margin-top:8px">Sắp mở khóa</div>
+    <h1>${m.icon} ${esc(m.name)}</h1>
+    <p class="muted">${esc(m.desc)}</p>
+  </section>
+  <section class="card fade">
+    <h2>🗺️ Lộ trình dự kiến</h2>
+    <ol class="road">${m.road.map(r => `<li>${esc(r)}</li>`).join('')}</ol>
+    <p class="small muted">Nội dung mô-đun này sẽ được nạp ở các bước tiếp theo.</p>
+  </section>
+  ${m.id==='m3' ? sqlPlaygroundHTML() : ''}
+  ${m.id==='m4' ? `<section class="card fade"><h2>📈 Thư viện biểu đồ đã sẵn sàng</h2>
+     <p class="muted small">Chart.js đã được tích hợp. Ví dụ nhanh: doanh thu theo tháng.</p>
+     <div class="chart-box"><canvas id="cv-m4"></canvas></div></section>` : ''}`;
+  if (m.id==='m3') initSqlPlayground();
+  if (m.id==='m4') drawM4Demo();
+}
+
+/* ---------- Trang bài học ---------- */
+function renderLesson(L){
+  const st = ls(L.id);
+  const mod = MODULES.find(m => m.id === L.module);
+  document.body.classList.add('in-lesson');
+  $('#subtitle').textContent = `Bài ${L.no} · ${mod.name}`;
+  const secs = L.sections.map((s,i) => `
+    <section class="card sec fade" id="s${i}">
+      <h2><span class="ic">${s.ic}</span><span>${esc(s.h)}</span></h2>
+      ${s.html}
+      ${s.chart ? `<div class="chart-box"><canvas id="cv-${s.chart}"></canvas></div>${s.after||''}` : ''}
+      ${s.calc ? calcHTML() : ''}
+    </section>`).join('');
+  const toc = L.sections.map((s,i) => `<a href="#" data-jump="s${i}">${s.ic} ${esc(s.h.split(':')[0])}</a>`).join('')
+            + `<a href="#" data-jump="quiz">📝 Bài tập</a>`;
+  const qs = L.questions.map((q,i) => `
+    <div class="q" id="q${i}" data-i="${i}">
+      <div class="qn"><span>Câu ${i+1}/${L.questions.length}</span><span class="qs"></span></div>
+      <div class="qt">${q.q}</div>
+      ${order(L.id,i,q.o.length).map((j,pos) => `<button class="opt" data-q="${i}" data-o="${j}"><span class="k">${'ABCD'[pos]}</span><span>${q.o[j]}</span></button>`).join('')}
+      <div class="exp"></div>
+    </div>`).join('');
+  const idx = LESSONS.indexOf(L), next = LESSONS[idx+1];
+  app.innerHTML = `
+    <div class="lesson-head"><button class="back" data-go="#/${L.module}">‹ Mô-đun</button>
+      <span class="pill">${L.time}</span>${st.done?'<span class="pill ok">✓ Đã đạt</span>':''}</div>
+    <section class="card hero fade">
+      <div class="kicker">Bài ${L.no}</div>
+      <h1>${esc(L.title)}</h1>
+      <p class="muted" style="margin:0">${esc(L.summary)}</p>
+    </section>
+    <nav class="toc">${toc}</nav>
+    ${secs}
+    <section id="quiz" class="fade">
+      <div class="card case">
+        <div class="kicker">📝 Case Study · 20 câu · chấm tự động</div>
+        <h2 style="margin-top:6px">Bài tập tình huống</h2>
+        ${L.caseStudy}
+      </div>
+      <div id="scoreCard"></div>
+      ${qs}
+      <div id="endCard"></div>
+    </section>`;
+  // nút mục lục
+  app.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); const el = document.getElementById(a.dataset.jump);
+    if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
+  }));
+  // chọn đáp án
+  app.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    if (st.sub) return;
+    const qi = +b.dataset.q, oi = +b.dataset.o;
+    st.ans[qi] = oi; save();
+    const box = document.getElementById('q'+qi);
+    box.classList.remove('miss');
+    box.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', +x.dataset.o === oi));
+    updateBar(L);
+  }));
+  // khôi phục lựa chọn đã lưu
+  st.ans.forEach((a,i) => { if (a!==null){ const b = app.querySelector(`.opt[data-q="${i}"][data-o="${a}"]`); if (b) b.classList.add('sel'); } });
+  if (st.sub) grade(L, false);
+  updateBar(L);
+  // biểu đồ & công cụ
+  L.sections.forEach(s => { if (s.chart && CHARTS[s.chart]) CHARTS[s.chart](); });
+  if (L.sections.some(s => s.calc)) initCalc();
+}
+
+function updateBar(L){
+  const st = ls(L.id), n = L.questions.length;
+  const answered = st.ans.filter(a => a!==null).length;
+  const btn = $('#abBtn'), info = $('#abInfo');
+  if (st.sub){
+    info.innerHTML = `<b>${st.score}/${n} điểm</b><br>${st.score>=PASS ? '🎉 Đạt yêu cầu' : `Cần ${PASS}/${n} để đạt`}`;
+    btn.textContent = '↺ Làm lại';
+    btn.onclick = () => retry(L);
+  } else {
+    info.innerHTML = `<b>${answered}/${n}</b> câu đã trả lời<br><span>Đạt từ ${PASS}/${n} câu</span>`;
+    btn.textContent = answered===0 ? 'Làm bài tập ↓' : 'Nộp bài ✓';
+    btn.onclick = () => answered===0 ? $('#quiz').scrollIntoView({behavior:'smooth'}) : submit(L);
+  }
+}
+
+function submit(L){
+  const st = ls(L.id);
+  const miss = st.ans.map((a,i) => a===null ? i : -1).filter(i => i>=0);
+  if (miss.length){
+    miss.forEach(i => document.getElementById('q'+i).classList.add('miss'));
+    toast(`Còn ${miss.length} câu chưa trả lời`);
+    document.getElementById('q'+miss[0]).scrollIntoView({behavior:'smooth', block:'center'});
+    return;
+  }
+  st.sub = true;
+  grade(L, true);
+}
+
+function grade(L, fresh){
+  const st = ls(L.id), n = L.questions.length;
+  let score = 0;
+  L.questions.forEach((q,i) => {
+    const box = document.getElementById('q'+i), ok = st.ans[i] === q.a;
+    if (ok) score++;
+    box.classList.add('graded');
+    box.querySelectorAll('.opt').forEach(b => {
+      const o = +b.dataset.o; b.disabled = true;
+      b.classList.remove('sel');
+      if (o === q.a) b.classList.add('right');
+      else if (o === st.ans[i]) b.classList.add('wrong');
+    });
+    box.querySelector('.qs').innerHTML = ok ? '<span style="color:var(--ok)">✓ Đúng</span>' : '<span style="color:var(--bad)">✗ Sai</span>';
+    box.querySelector('.exp').innerHTML = (ok ? '<b class="okt">Chính xác!</b> ' : `<b class="badt">Đáp án đúng: ${'ABCD'[order(L.id,i,q.o.length).indexOf(q.a)]}.</b> `) + q.e;
+  });
+  st.score = score;
+  if (fresh){
+    st.best = Math.max(st.best, score);
+    if (score >= PASS) st.done = true;
+    save();
+  }
+  const pct = Math.round(score/n*100);
+  const msg = score===n ? 'Xuất sắc! Bạn nắm bài rất chắc 🏆'
+            : score>=PASS ? 'Bạn đã đạt yêu cầu bài học 🎉'
+            : 'Chưa đạt, hãy đọc kỹ phần giải thích rồi làm lại nhé 💪';
+  const idx = LESSONS.indexOf(L), next = LESSONS[idx+1];
+  const actions = `<div class="grid2" style="margin-top:12px">
+      <button class="btn ghost" id="btnRetry">↺ Làm lại</button>
+      ${next ? `<button class="btn" data-go="#/${next.module}/${next.id}">Bài ${next.no} ›</button>`
+             : `<button class="btn" data-go="#/${L.module}">Về Mô-đun ›</button>`}
+    </div>`;
+  $('#scoreCard').innerHTML = `<div class="card score fade">
+      <div class="kicker">Kết quả</div>
+      <div class="big" style="color:${score>=PASS?'var(--ok)':'var(--warn)'}">${score}/${n}</div>
+      <div class="bar" style="margin:6px 0 10px"><i style="width:${pct}%;background:${score>=PASS?'var(--ok)':'var(--warn)'}"></i></div>
+      <p style="margin:0">${msg}</p>
+      <p class="small muted" style="margin:4px 0 0">Điểm cao nhất: ${st.best}/${n} · Kéo xuống để xem giải thích từng câu</p>
+      ${actions}</div>`;
+  $('#endCard').innerHTML = `<div class="card score">${actions}</div>`;
+  app.querySelectorAll('#btnRetry').forEach(b => b.onclick = () => retry(L));
+  updateBar(L); updateHeader();
+  if (fresh) $('#scoreCard').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function retry(L){
+  const st = ls(L.id);
+  st.ans = Array(L.questions.length).fill(null); st.sub = false; st.score = 0; save();
+  renderLesson(L);
+  setTimeout(() => $('#quiz').scrollIntoView({behavior:'smooth'}), 50);
+}
+
+/* Xáo trộn cố định thứ tự đáp án (để vị trí đáp án đúng phân bố đều, không đổi giữa các lần mở) */
+function order(lid, qi, n){
+  let h = 2166136261; const str = 's23' + lid + ':' + qi;
+  for (let k=0;k<str.length;k++){ h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); }
+  const a = [...Array(n).keys()];
+  for (let k=n-1;k>0;k--){ h = Math.imul(h ^ (h>>>15), 2246822507) >>> 0; const j = h % (k+1); [a[k],a[j]] = [a[j],a[k]]; }
+  return a;
+}
+
+/* ---------- Máy tính thống kê (Bài 3) ---------- */
+function calcHTML(){
+  return `<input class="inp mono" id="calcIn" inputmode="decimal" value="8, 9, 10, 10, 10, 12, 13, 15, 75" aria-label="Dãy số">
+  <div class="grid2" style="margin-top:10px" id="calcOut"></div>`;
+}
+function initCalc(){
+  const inp = $('#calcIn'), out = $('#calcOut');
+  const f = v => (Math.round(v*100)/100).toLocaleString('vi-VN');
+  const run = () => {
+    const xs = inp.value.split(/[\s,;]+/).map(s => s.replace(',', '.')).filter(Boolean).map(Number).filter(n => !isNaN(n));
+    if (!xs.length){ out.innerHTML = '<div class="stat" style="grid-column:1/-1"><span>Hãy nhập ít nhất 1 số</span></div>'; return; }
+    const s = [...xs].sort((a,b)=>a-b), n = s.length, sum = s.reduce((a,b)=>a+b,0), mean = sum/n;
+    const med = n%2 ? s[(n-1)/2] : (s[n/2-1]+s[n/2])/2;
+    const cnt = {}; s.forEach(x => cnt[x]=(cnt[x]||0)+1);
+    const mx = Math.max(...Object.values(cnt));
+    const modes = mx>1 ? Object.keys(cnt).filter(k => cnt[k]===mx).map(Number) : [];
+    const sd = Math.sqrt(s.reduce((a,x)=>a+(x-mean)**2,0)/n);
+    const items = [['Số lượng (n)', n],['Trung bình', f(mean)],['Trung vị', f(med)],['Mode', modes.length?modes.map(f).join('; '):'Không có'],
+                   ['Nhỏ nhất – Lớn nhất', f(s[0])+' – '+f(s[n-1])],['Độ lệch chuẩn', f(sd)]];
+    out.innerHTML = items.map(([k,v]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join('');
+  };
+  inp.addEventListener('input', run); run();
+}
+
+/* ---------- Biểu đồ (Chart.js) ---------- */
+function chartReady(){
+  if (typeof Chart === 'undefined') return false;
+  Chart.defaults.color = '#aab4d0';
+  Chart.defaults.borderColor = 'rgba(255,255,255,.07)';
+  Chart.defaults.font.family = '"Be Vietnam Pro", system-ui, sans-serif';
+  Chart.defaults.maintainAspectRatio = false;
+  Chart.defaults.plugins.legend.labels.boxWidth = 12;
+  return true;
+}
+function mk(id, cfg){
+  const cv = document.getElementById('cv-'+id); if (!cv) return null;
+  if (!chartReady()){ cv.parentElement.innerHTML = '<p class="muted small" style="text-align:center;padding-top:90px">⚠️ Không tải được Chart.js. Hãy kiểm tra kết nối mạng rồi tải lại trang.</p>'; return null; }
+  const c = new Chart(cv, cfg); charts.push(c); return c;
+}
+const fmt = n => n.toLocaleString('vi-VN');
+const CHARTS = {
+  l1(){ mk('l1', {type:'bar',
+    data:{labels:['A – Quận 1','B – Quận 3','C – Thủ Đức'], datasets:[
+      {label:'Tháng 2', data:[4000,4000,4000], backgroundColor:'rgba(148,160,191,.55)', borderRadius:6},
+      {label:'Tháng 3', data:[4000,3900,2300], backgroundColor:['#2dd4bf','#2dd4bf','#f43f5e'], borderRadius:6}]},
+    options:{plugins:{tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.raw)} đơn`}}},
+      scales:{y:{beginAtZero:true, ticks:{callback:v=>fmt(v)}}}}}); },
+  l2(){ mk('l2', {type:'bar',
+    data:{labels:['Đồng','Bạc','Vàng','Kim cương'], datasets:[{label:'Số khách', data:[2,2,2,1],
+      backgroundColor:['#b45309','#94a3b8','#eab308','#67e8f9'], borderRadius:6}]},
+    options:{indexAxis:'y', plugins:{legend:{display:false}}, scales:{x:{beginAtZero:true, ticks:{stepSize:1}}}}}); },
+  l3(){ const d=[8,9,10,10,10,12,13,15,75];
+    mk('l3', {data:{labels:['NV1','NV2','NV3','NV4','NV5','NV6','NV7','NV8','CEO'], datasets:[
+      {type:'bar', label:'Lương (triệu)', data:d, backgroundColor:d.map(v=>v>50?'#f43f5e':'rgba(45,212,191,.7)'), borderRadius:6, order:2},
+      {type:'line', label:'Trung bình = 18', data:Array(9).fill(18), borderColor:'#f59e0b', borderWidth:2, borderDash:[6,4], pointRadius:0, order:1},
+      {type:'line', label:'Trung vị = 10', data:Array(9).fill(10), borderColor:'#38bdf8', borderWidth:2, pointRadius:0, order:1}]},
+    options:{scales:{y:{beginAtZero:true}}}}); },
+  l4(){
+    const mean=168, X0=132, X1=204;
+    const pdf=(x,sd)=>Math.exp(-((x-mean)**2)/(2*sd*sd))/(sd*Math.sqrt(2*Math.PI));
+    const build = sd => {
+      const xs=[]; for(let x=X0;x<=X1;x+=0.5) xs.push(x);
+      const band = k => xs.map(x => ({x, y: Math.abs(x-mean)<=k*sd ? pdf(x,sd) : null}));
+      return [
+        {label:'Phân phối', data:xs.map(x=>({x,y:pdf(x,sd)})), borderColor:'#e6eaf5', borderWidth:2, pointRadius:0, fill:false, tension:.3},
+        {label:'±1 SD (68%)', data:band(1), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.45)', spanGaps:false},
+        {label:'±2 SD (95%)', data:band(2), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.18)', spanGaps:false}];
+    };
+    const c = mk('l4', {type:'line', data:{datasets:build(6)},
+      options:{animation:{duration:300}, plugins:{tooltip:{enabled:false}},
+        scales:{x:{type:'linear', min:X0, max:X1, ticks:{stepSize:12, callback:v=>v+' cm'}}, y:{display:false, beginAtZero:true, max:0.14}}}});
+    const sl = $('#sdSlider');
+    if (sl) sl.addEventListener('input', () => {
+      const sd = +sl.value; $('#sdVal').textContent = sd; $('#sdRange').textContent = `${mean-sd}–${mean+sd}`;
+      if (c){ c.data.datasets = build(sd); c.update(); }
+    });
+  },
+  l5(){ const x=[5,8,10,12,15,18,20,25], y=[40,52,60,66,80,88,95,110];
+    mk('l5', {type:'scatter', data:{datasets:[
+      {label:'Mỗi tuần', data:x.map((v,i)=>({x:v,y:y[i]})), backgroundColor:'#2dd4bf', pointRadius:6, pointHoverRadius:8},
+      {type:'line', label:'Xu hướng y = 3,5x + 25', data:[{x:4,y:39},{x:26,y:116}], borderColor:'#f59e0b', borderWidth:2, borderDash:[6,4], pointRadius:0}]},
+    options:{plugins:{tooltip:{callbacks:{label:c=>`QC ${c.raw.x} tr → DT ${c.raw.y} tr`}}},
+      scales:{x:{title:{display:true,text:'Chi phí QC (triệu đ)'}, min:0, max:30}, y:{title:{display:true,text:'Doanh thu (triệu đ)'}, min:0}}}}); }
+};
+function drawM4Demo(){
+  mk('m4', {type:'line', data:{labels:['T1','T2','T3','T4','T5','T6'], datasets:[
+    {label:'Doanh thu (triệu)', data:[420,480,600,510,560,640], borderColor:'#f59e0b', backgroundColor:'rgba(245,158,11,.15)', fill:true, tension:.35, pointRadius:4}]},
+    options:{scales:{y:{beginAtZero:true}}}});
+}
+
+/* ---------- SQL Playground (sql.js) + thanh phím tắt ---------- */
+const SQL_KEYS = [
+  ['SELECT','FROM','WHERE','AND','OR','NOT','GROUP BY','HAVING','ORDER BY','DESC','ASC','LIMIT','AS','DISTINCT','JOIN','LEFT JOIN','ON','IN','LIKE','BETWEEN','IS NULL','CASE WHEN','THEN','ELSE','END','WITH','UNION','INSERT INTO','VALUES','UPDATE','SET','DELETE','CREATE TABLE'],
+  ['COUNT()','SUM()','AVG()','MIN()','MAX()','ROUND()','*',',','(',')',';','=','<>','>','<','>=','<=',"''",'%','.','_','+','-','/']
+];
+const SQL_CTRL = [['◀','left'],['▶','right'],['⌫','bksp'],['↵','enter'],['⇥','tab'],['Xoá','clear']];
+function sqlPlaygroundHTML(){
+  const keyBtns = arr => arr.map(k => {
+    const sym = /^[^A-Z]/.test(k) || k.length<=2;
+    return `<button type="button" class="${sym?'sym':''}" data-k="${esc(k)}">${esc(k)}</button>`; }).join('');
+  return `<section class="card fade" id="sqlbox">
+    <h2>🧪 Chạy thử SQL ngay trên điện thoại</h2>
+    <p class="small muted">sql.js đã sẵn sàng cho Mô-đun 3. Bảng mẫu <span class="mono">don_hang</span> lấy từ case study Bài 1 (chi_nhanh, thang, so_don, aov).</p>
+    <textarea class="sql-editor" id="sqlIn" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off">SELECT chi_nhanh,
+       SUM(so_don * aov) AS doanh_thu
+FROM don_hang
+WHERE thang = 3
+GROUP BY chi_nhanh
+ORDER BY doanh_thu DESC;</textarea>
+    <div class="kbd-rows">
+      <div class="kbd">${keyBtns(SQL_KEYS[0])}</div>
+      <div class="kbd">${SQL_CTRL.map(([l,a]) => `<button type="button" class="ctl" data-c="${a}">${l}</button>`).join('')}${keyBtns(SQL_KEYS[1])}</div>
+    </div>
+    <div class="grid2"><button class="btn" id="sqlRun" style="background:var(--m3)">▶ Chạy</button><button class="btn ghost" id="sqlTables">Xem bảng</button></div>
+    <div class="res" id="sqlOut"><p class="small muted">Đang chuẩn bị sql.js…</p></div>
+  </section>`;
+}
+let sqlDbPromise = null;
+function loadSqlJs(){
+  if (sqlDbPromise) return sqlDbPromise;
+  const base = `https://cdn.jsdelivr.net/npm/sql.js@${SQLJS_VER}/dist/`;
+  sqlDbPromise = new Promise((res, rej) => {
+    if (window.initSqlJs) return res();
+    const s = document.createElement('script'); s.src = base + 'sql-wasm.js';
+    s.onload = res; s.onerror = () => rej(new Error('Không tải được sql.js (kiểm tra kết nối mạng).'));
+    document.head.appendChild(s);
+  }).then(() => initSqlJs({locateFile: f => base + f}))
+    .then(SQL => {
+      const db = new SQL.Database();
+      db.run(`CREATE TABLE don_hang(chi_nhanh TEXT, thang INTEGER, so_don INTEGER, aov INTEGER);
+        INSERT INTO don_hang VALUES ('A - Quận 1',2,4000,50000),('B - Quận 3',2,4000,50000),('C - Thủ Đức',2,4000,50000),
+        ('A - Quận 1',3,4000,50000),('B - Quận 3',3,3900,50000),('C - Thủ Đức',3,2300,50000);`);
+      return db;
+    })
+    .catch(e => { sqlDbPromise = null; throw e; });
+  return sqlDbPromise;
+}
+function renderResult(res){
+  if (!res.length) return '<p class="small muted">✓ Câu lệnh chạy thành công (không có dữ liệu trả về).</p>';
+  const r = res[res.length-1];
+  const fmtCell = v => v===null ? '<span class="muted">NULL</span>' : (typeof v==='number' ? fmt(v) : esc(v));
+  return `<p class="small muted" style="margin:0 0 4px">${r.values.length} dòng</p><div class="tbl-wrap"><table>
+    <tr>${r.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>
+    ${r.values.map(row=>`<tr>${row.map(v=>`<td class="${typeof v==='number'?'num':''}">${fmtCell(v)}</td>`).join('')}</tr>`).join('')}
+  </table></div>`;
+}
+function initSqlPlayground(){
+  const ta = $('#sqlIn'), out = $('#sqlOut');
+  loadSqlJs().then(() => { out.innerHTML = '<p class="small" style="color:var(--ok)">✓ sql.js đã sẵn sàng. Bấm ▶ Chạy để thử.</p>'; })
+             .catch(e => { out.innerHTML = `<div class="err">${esc(e.message)}</div>`; });
+  const run = sql => loadSqlJs().then(db => { out.innerHTML = renderResult(db.exec(sql)); })
+                     .catch(e => { out.innerHTML = `<div class="err">Lỗi: ${esc(e.message)}</div>`; });
+  $('#sqlRun').onclick = () => run(ta.value);
+  $('#sqlTables').onclick = () => run(`SELECT * FROM don_hang;`);
+  // Giữ bàn phím ảo không bị đóng khi bấm phím tắt
+  $('#sqlbox').querySelectorAll('.kbd button').forEach(b => {
+    b.addEventListener('pointerdown', e => e.preventDefault());
+    b.addEventListener('mousedown', e => e.preventDefault());
+    b.addEventListener('click', () => b.dataset.c ? ctrl(ta, b.dataset.c) : insertKey(ta, b.dataset.k));
+  });
+}
+function insertKey(ta, k){
+  const st = ta.selectionStart, en = ta.selectionEnd, v = ta.value;
+  let text = k, back = 0;
+  const isWord = /^[A-Z][A-Z ]*$/.test(k);
+  const isFn = /^[A-Z]+\(\)$/.test(k);
+  if (isFn){ back = 1; }
+  else if (k === "''"){ back = 1; }
+  if (isWord || isFn){
+    const prev = v.slice(0, st).slice(-1);
+    if (prev && !/[\s(]/.test(prev)) text = ' ' + text;
+    if (isWord) text += ' ';
+  } else if (k === ','){ text = ', '; }
+  ta.value = v.slice(0, st) + text + v.slice(en);
+  const pos = st + text.length - back;
+  ta.focus(); ta.setSelectionRange(pos, pos);
+}
+function ctrl(ta, c){
+  const st = ta.selectionStart, en = ta.selectionEnd, v = ta.value;
+  ta.focus();
+  if (c==='left') ta.setSelectionRange(Math.max(0,st-1), Math.max(0,st-1));
+  else if (c==='right') ta.setSelectionRange(Math.min(v.length,en+1), Math.min(v.length,en+1));
+  else if (c==='bksp'){ if (st!==en){ ta.value=v.slice(0,st)+v.slice(en); ta.setSelectionRange(st,st);} else if (st>0){ ta.value=v.slice(0,st-1)+v.slice(st); ta.setSelectionRange(st-1,st-1);} }
+  else if (c==='enter'){ ta.value=v.slice(0,st)+'\n'+v.slice(en); ta.setSelectionRange(st+1,st+1); }
+  else if (c==='tab'){ ta.value=v.slice(0,st)+'  '+v.slice(en); ta.setSelectionRange(st+2,st+2); }
+  else if (c==='clear'){ ta.value=''; }
+}
+
+/* ---------- Cài đặt ---------- */
+$('#btnMenu').addEventListener('click', () => {
+  if (confirm('Xoá toàn bộ tiến độ học (điểm và câu trả lời đã lưu)?')){
+    S = {lessons:{}}; save(); toast('Đã xoá tiến độ'); route();
+  }
+});
+
+route();
+})();
+</script>
+</body>
+</html>
