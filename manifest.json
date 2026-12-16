@@ -1,0 +1,16 @@
+{
+  "name": "Học Nghề Từ số 0",
+  "short_name": "Học Nghề",
+  "start_url": "/Selflearn/",
+  "scope": "/Selflearn/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
