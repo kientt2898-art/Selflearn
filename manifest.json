@@ -1,16 +1,27 @@
 {
-  "name": "Học Nghề Từ số 0",
+  "id": "/Selflearn/",
+  "name": "Học Nghề - Data Analyst & Quality Management",
   "short_name": "Học Nghề",
+  "description": "Nền tảng học kỹ năng Data Analyst và Quality & Process Management qua bài tập tình huống thực chiến, biểu đồ dữ liệu và thực hành SQL.",
   "start_url": "/Selflearn/",
   "scope": "/Selflearn/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0b0f19",
   "theme_color": "#0b0f19",
+  "categories": ["education", "productivity"],
   "icons": [
     {
       "src": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
