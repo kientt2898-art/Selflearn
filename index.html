@@ -1221,9 +1221,7 @@ body[data-theme="liquid-glass"] .stats { justify-content: flex-start; overflow-x
 @media (min-width: 40rem) { body[data-theme="liquid-glass"] .stats { justify-content: center; } }
 @media (max-width: 460px) { body[data-theme="liquid-glass"] .stats { gap: 4px; } body[data-theme="liquid-glass"] .stat { padding: 0 8px; gap: 3px; min-height: 36px; font-size: 15px; } body[data-theme="liquid-glass"] .stat svg.i { width: 18px; height: 18px; } }
 /* the bar stays clear, but what scrolls under it softens and fades, as in the reference */
-body[data-theme="liquid-glass"] .topbar::before { content: ""; position: absolute; inset: 0 0 -18px; z-index: -1; pointer-events: none;
-  -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2);
-  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }
+body[data-theme="liquid-glass"] .topbar::before { content: ""; position: absolute; inset: 0 0 -18px; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, oklch(12% 0.008 260 / 0.85), oklch(12% 0.008 260 / 0.55) 70%, transparent); }
 
 /* high-end palette: graphite and champagne. Skill glows are muted steel and champagne, primary action is pearl */
 body[data-theme="liquid-glass"] { --sk-g1: oklch(48% 0.05 235); --sk-g2: oklch(62% 0.07 80); }
@@ -1236,8 +1234,7 @@ body[data-theme="liquid-glass"] { --c-gold: oklch(90% 0.07 85); --c-amber: oklch
 body[data-theme="liquid-glass"][data-skill="da"], body[data-theme="liquid-glass"] .sk-da { --sk1: oklch(85% 0.06 200); --sk1-d: oklch(58% 0.06 205); --sk2: oklch(80% 0.05 165); --sk2-d: oklch(52% 0.05 165); }
 body[data-theme="liquid-glass"][data-skill="qa"], body[data-theme="liquid-glass"] .sk-qa { --sk1: oklch(82% 0.06 300); --sk1-d: oklch(54% 0.07 300); --sk2: oklch(85% 0.08 82); --sk2-d: oklch(58% 0.07 75); }
 /* the lesson's sticky contents strip blurs what scrolls under it, like the top bar */
-body[data-theme="liquid-glass"] nav.toc { background: linear-gradient(to bottom, oklch(12% 0.008 260 / 0.55), oklch(12% 0.008 260 / 0.25));
-  -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); }
+body[data-theme="liquid-glass"] nav.toc { background: linear-gradient(to bottom, oklch(12% 0.008 260 / 0.9), oklch(12% 0.008 260 / 0.7)); -webkit-backdrop-filter: none; backdrop-filter: none; }
 /* thư viện, hồ sơ, nút chọn khóa: cùng chất kính */
 
 body[data-theme="liquid-glass"] .qrole { color: oklch(16% 0.01 260); }
@@ -1264,7 +1261,7 @@ body[data-theme="liquid-glass"][data-skill="ai-quality"], body[data-theme="liqui
 body[data-theme="liquid-glass"] .glass { border-color: transparent; }
 /* 120 khung hình/giây: nền đứng yên. Nền chuyển động bắt mọi tấm kính phải nhòe lại từng khung hình */
 body[data-theme="liquid-glass"]::before, body[data-theme="liquid-glass"]::after, body[data-theme="liquid-glass"] .aurora::before { animation: none !important; }
-body[data-theme="liquid-glass"] .gl-tools { background: transparent; -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+body[data-theme="liquid-glass"] .gl-tools { background: linear-gradient(to bottom, oklch(12% 0.008 260 / 0.92), oklch(12% 0.008 260 / 0.75)); -webkit-backdrop-filter: none; backdrop-filter: none;
   -webkit-mask-image: linear-gradient(to bottom, #000 85%, transparent); mask-image: linear-gradient(to bottom, #000 85%, transparent); }
 .glass-page.lg-neon { display: none; }
 /* bảng thao tác khi nhấn giữ (dùng .glass-scrim + .glass.glass-sheet nguyên văn), đặt trong một lớp riêng nằm trên thanh điều hướng */
@@ -1284,6 +1281,7 @@ body[data-theme="liquid-glass"] .gl-tools { background: transparent; -webkit-bac
 .gs-act { border-radius: 999px; }
 body[data-theme="liquid-glass"] :is(.seg-b.on, .chip.on) { color: oklch(15% 0.01 260); }
 body[data-theme="liquid-glass"] .pn-bubble.glass { color: oklch(15% 0.01 260); }
+
 
 }
 </style>
@@ -1382,6 +1380,8 @@ body[data-theme="liquid-glass"] .glass.opt.wrong { --surface: rgba(255, 70, 90, 
 #dlg > .dlg-box { z-index: 51; }
 body:not([data-theme="liquid-glass"]) #dlg > .glass-scrim { display: none; }
 .pn-bubble.glass::before { content: ""; position: absolute; left: 50%; bottom: -6px; width: 12px; height: 12px; background: rgba(255, 255, 255, 0.36); transform: translateX(-50%) rotate(45deg); z-index: -1; }
+/* Chế độ mượt (tùy chọn trong Cài đặt): thẻ cuộn theo trang bỏ nhòe phía sau, phủ đậm hơn một chút cho dễ đọc */
+body.lg-smooth .glass:not(.nav-in):not(.stat):not(.glass--round):not(.dlg-box):not(.glass-sheet):not(.in) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; --surface: rgba(0, 0, 0, 0.42); }
 </style>
 </head>
 <body>
@@ -3039,6 +3039,7 @@ function newThemes(){
   return fresh;
 }
 function applyTheme(){
+  document.body.classList.toggle('lg-smooth', !!(S.g && S.g.smooth));
   const t = THEMES.find(x => x.id === S.g.theme);
   document.body.dataset.theme = t && themeOpen(t) ? t.id : 'liquid-glass';
   try { Chart && chartReady(); } catch(e){}
@@ -3183,7 +3184,25 @@ function glassInit(){
    (thanh điều hướng, ô điểm số, nút tròn, bong bóng Bắt đầu, hộp thoại). Các thẻ cuộn theo trang dùng kính nhòe
    thường của chính CSS kính (lớp không có .glass--lens): phía sau thẻ chỉ là nền chuyển màu mượt, nên mép bẻ cong gần như
    không nhìn thấy, nhưng bộ lọc thấu kính phải tính lại ở mọi khung hình khi cuộn. */
-const LENS_KEEP = '.nav-in, .stat, .glass--round, .pn-bubble, .dlg-box, .glass-sheet';
+const LENS_KEEP = '.nav-in, .stat, .glass--round, .dlg-box, .glass-sheet';
+/* Trong lúc cuộn, phía sau các tấm kính nổi đổi liên tục nên thấu kính phải tính lại ở mọi khung hình.
+   Vì vậy khi đang cuộn, các tấm này dùng tạm kính nhòe thường (có sẵn trong CSS kính), dừng cuộn 160ms thì thấu kính trở lại. */
+let lensT = 0, lensOff = null;
+function lensPause(){
+  if (!lensOff){
+    lensOff = [];
+
+    document.querySelectorAll('.glass--lens').forEach(el => { const v = el.style.backdropFilter; if (v){ lensOff.push([el, v]); el.style.backdropFilter = ''; el.style.webkitBackdropFilter = ''; } });
+  }
+  clearTimeout(lensT); lensT = setTimeout(lensResume, 160);
+}
+function lensResume(){
+  const list = lensOff || []; lensOff = null;
+
+  list.forEach(([el, v]) => { if (el.isConnected && el.classList.contains('glass') && !el.style.backdropFilter){ el.style.backdropFilter = v; el.style.webkitBackdropFilter = v; } });
+}
+addEventListener('scroll', lensPause, {passive: true, capture: true});
+addEventListener('touchmove', lensPause, {passive: true});
 function glassWatch(){
   document.querySelectorAll('.glass--lens').forEach(el => {
     if (el.matches(LENS_KEEP)) return;
@@ -3818,6 +3837,7 @@ function renderSettings(){
     <label class="sw"><span>Âm thanh phản hồi</span><input type="checkbox" id="setSound" ${soundOn ? 'checked' : ''}><i></i></label>
     <label class="sw"><span>Rung khi chạm và khi trả lời</span><input type="checkbox" id="setHaptic" ${g.haptics !== false ? 'checked' : ''}><i></i></label>
     ${lgOK ? `<label class="sw"><span>Khúc xạ ở mép kính (Kính lỏng). Tắt nếu máy chạy chậm</span><input type="checkbox" id="setRefract" ${g.refract !== false ? 'checked' : ''}><i></i></label>` : ''}
+    <label class="sw"><span>Chế độ mượt (Kính lỏng): các thẻ cuộn theo trang không làm nhòe phía sau, thanh và nút nổi vẫn là kính. Bật nếu máy còn giật</span><input type="checkbox" id="setSmooth" ${g.smooth ? 'checked' : ''}><i></i></label>
     <p class="small muted">Rung chỉ có trên điện thoại hỗ trợ. Một số trình duyệt không cho trang web rung.</p>
   </section>
   <section class="card set">
@@ -3843,6 +3863,7 @@ function bindSettings(){
   $('#buyHearts').onclick = () => { if (S.g.gems < REFILL_COST) return; S.g.gems -= REFILL_COST; S.g.hearts = HEART_MAX; S.g.heartAt = Date.now(); save(); updateHeader(); sfx('ok'); toast('Đã hồi đầy 5 tim'); renderSettings(); };
   $('#setSound').onchange = e => { if (e.target.checked !== soundOn) toggleSound(); };
   $('#setHaptic').onchange = e => { S.g.haptics = e.target.checked; save(); if (e.target.checked) buzz(30); };
+  const sm = $('#setSmooth'); sm && (sm.onchange = e => { S.g.smooth = e.target.checked; save(); document.body.classList.toggle('lg-smooth', !!S.g.smooth); });
   const rf = $('#setRefract'); rf && (rf.onchange = e => { S.g.refract = e.target.checked; save(); document.querySelectorAll('[style*="backdrop-filter"]').forEach(el => { el.__lg = 0; lgRO && lgRO.unobserve(el); lgSet(el, ''); }); lgScan(); });
   $('#mExport').onclick = async () => {
     const code = exportCode(), out = $('#mExportOut');
