@@ -1,11 +1,17 @@
-const CACHE_NAME = 'hoc-nghe-v1.2';
+const CACHE_NAME = 'hoc-nghe-v5';
 const ASSETS_TO_CACHE = [
   '/Selflearn/',
   '/Selflearn/index.html',
   '/Selflearn/da.js',
   '/Selflearn/qa.js',
+  '/Selflearn/excel.js',
+  '/Selflearn/tester.js',
+  '/Selflearn/ai-literacy.js',
+  '/Selflearn/ai-automation.js',
+  '/Selflearn/ai-quality.js',
   '/Selflearn/glossary.js',
-  '/Selflearn/manifest.json'
+  '/Selflearn/manifest.json',
+  '/Selflearn/icon.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -26,12 +32,6 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   event.respondWith(
-    fetch(event.request)
-      .then((response) => {
-        const resClone = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, resClone));
-        return response;
-      })
-      .catch(() => caches.match(event.request))
+    caches.match(event.request).then((cached) => cached || fetch(event.request))
   );
 });
