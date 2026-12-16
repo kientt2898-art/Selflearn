@@ -15,6 +15,8 @@
 <!-- Chart.js: vẽ biểu đồ cho Mô-đun 1 & 4 -->
 
 <style>
+@layer app {
+:where(.glass > *) { position: relative; z-index: 2; }
 /* Hallmark · shape: app screen · genre: atmospheric · theme: custom · idea: "every lesson is a glowing level on a path, every answer a pressable tile you feel" · vibe: "gamified, tactile, glassy, luminous, deep obsidian" · redesign: full
  * nav: kept (top bar + bottom module bar) · signature: the winding lesson path, round 3D nodes with a breathing halo on the current level · states: loading (sql.js, Chart.js), empty (glossary search), error (data files, SQL, Chart.js), full
  * paper: obsidian oklch(15% 0.02 265) · accent: per skill, DA cyan 205 solid with an aqua 166 to emerald 160 ramp, QPM violet 295 + amber 75 · faces: Baloo 2 (display), Be Vietnam Pro (body, the project's own), JetBrains Mono (code, the project's own)
@@ -1102,107 +1104,99 @@ html { min-height: 100%; }
 body { min-height: 100dvh; min-height: 100lvh; }
 .aurora { top: 0; right: 0; bottom: auto; left: 0; height: max(100lvh, 100%); }
 body::before { top: calc(-22vmax - var(--sat)); }
-
+/* 3 khóa AI */
+body[data-skill="ai-literacy"], .sk-ai-literacy { --sk1: oklch(72% 0.15 255); --sk1-d: oklch(50% 0.15 260); --sk2: var(--c-cyan); --sk2-d: var(--c-cyan-d); --sk-wash: var(--c-cyan-wash); --sk-g1: oklch(72% 0.15 255); --sk-g2: var(--c-cyan); --sk-gd: oklch(50% 0.15 260); }
+body[data-skill="ai-automation"], .sk-ai-automation { --sk1: oklch(72% 0.18 350); --sk1-d: oklch(52% 0.18 350); --sk2: var(--c-amber); --sk2-d: var(--c-amber-d); --sk-wash: var(--c-violet-wash); --sk-g1: oklch(72% 0.18 350); --sk-g2: var(--c-amber); --sk-gd: oklch(52% 0.18 350); }
+body[data-skill="ai-quality"], .sk-ai-quality { --sk1: oklch(76% 0.12 180); --sk1-d: oklch(54% 0.11 180); --sk2: var(--c-emerald); --sk2-d: var(--c-emerald-d); --sk-wash: var(--c-emerald-wash); --sk-g1: oklch(76% 0.12 180); --sk-g2: var(--c-emerald); --sk-gd: oklch(54% 0.11 180); }
 /* =========================================================
-   KÍNH LỎNG (giao diện mặc định)
-   clear glass, bright refractive rim, very round, blurred-poster backdrop,
-   orange selection, dark solid segment, floating pill nav with logo
+   KÍNH LỎNG (giao diện mặc định), theo thông số app Ilovefilm của Kiên.
+   Chất kính nằm trong khối CSS .glass dán nguyên văn (kien-glass.css, ngoài lớp @layer app).
+   Ở đây chỉ còn: màu nền, màu chữ, màu nhấn neon, bố cục thanh điều hướng.
    ========================================================= */
 body[data-theme="liquid-glass"] {
   --dk: 0;
-  --lg-acc: oklch(85% 0.095 82); --lg-acc-d: oklch(70% 0.09 78);
-  --lg-tint: oklch(14% 0.01 260 / 0.30);
-  --lg-tint-2: oklch(13% 0.01 260 / 0.46);
-  --lg-rim: linear-gradient(135deg, oklch(100% 0 0 / 0.75), oklch(100% 0 0 / 0.18) 22%, oklch(100% 0 0 / 0.06) 50%, oklch(100% 0 0 / 0.16) 78%, oklch(100% 0 0 / 0.55));
-  --lg-rainbow: conic-gradient(from 210deg, oklch(100% 0 0 / 0.9), oklch(88% 0.05 230 / 0.75), oklch(70% 0.01 260 / 0.35), oklch(90% 0.07 85 / 0.85), oklch(100% 0 0 / 0.9), oklch(80% 0.03 300 / 0.45), oklch(100% 0 0 / 0.9));
-  --lg-inner: inset 0 1px 14px oklch(100% 0 0 / 0.10), inset 0 -10px 24px oklch(0% 0 0 / 0.10);
-  --lg-blur: blur(7px) saturate(170%) brightness(1.04);
-  --color-paper: oklch(12% 0.008 260);
-  --color-paper-2: oklch(20% 0.01 260 / 0.6); --color-paper-3: oklch(100% 0 0 / 0.12);
-  --color-glass: var(--lg-tint); --color-glass-2: oklch(100% 0 0 / 0.08); --color-glass-solid: var(--lg-tint-2); --color-glass-bar: transparent;
-  --color-edge: oklch(100% 0 0 / 0.22); --color-edge-2: oklch(100% 0 0 / 0.34); --color-hi: oklch(100% 0 0 / 0.5);
-  --color-muted: oklch(74% 0.015 260); --color-ink-2: oklch(94% 0.012 85);
-  --color-shade: oklch(0% 0 0 / 0.25); --color-shadow: oklch(3% 0.01 260 / 0.6);
-  --color-scrim: oklch(6% 0.01 260 / 0.55);
-  --blur: var(--lg-blur);
-  --radius-sm: 18px; --radius: 26px; --radius-lg: 36px;
+  --lg-acc: var(--neon-cyan);
+  --color-paper: var(--night-bg);
+  --color-paper-2: var(--night-surface); --color-paper-3: rgba(255, 255, 255, 0.10);
+  --color-glass: rgba(0, 0, 0, 0.30); --color-glass-2: rgba(255, 255, 255, 0.08); --color-glass-solid: var(--night-surface); --color-glass-bar: transparent;
+  --color-edge: transparent; --color-edge-2: rgba(255, 255, 255, 0.22); --color-hi: rgba(255, 255, 255, 0.5);
+  --color-ink: var(--night-text); --color-muted: var(--night-muted); --color-ink-2: var(--night-muted);
+  --color-shade: rgba(0, 0, 0, 0.25); --color-shadow: rgba(0, 0, 0, 0.6);
+  --color-scrim: transparent;
+  --radius-sm: 18px; --radius: 30px; --radius-lg: 30px;
   --font-display: "Be Vietnam Pro", ui-sans-serif, sans-serif;
+  --c-gold: var(--neon-gold); --c-amber: var(--neon-gold); --c-flame: var(--neon-pink); --c-aqua: var(--neon-cyan);
+  --sk-g1: var(--sk1); --sk-g2: var(--sk2);
+  background: transparent; color: var(--night-text);
 }
-/* blurred-poster backdrop: warm photo-like light, tinted by the current skill, drifting slowly */
-body[data-theme="liquid-glass"] .aurora {
-  background:
-    radial-gradient(45% 35% at 12% 12%, oklch(72% 0.07 80 / 0.55), transparent 70%),
-    radial-gradient(55% 45% at 100% 40%, oklch(42% 0.05 235 / 0.8), transparent 72%),
-    radial-gradient(65% 50% at 25% 95%, oklch(34% 0.05 60 / 0.85), transparent 70%),
-    radial-gradient(40% 30% at 75% 8%, oklch(55% 0.03 260 / 0.6), transparent 70%),
-    linear-gradient(165deg, oklch(22% 0.01 260), oklch(14% 0.008 260) 55%, oklch(9% 0.006 260)); }
-body[data-theme="liquid-glass"]::before { opacity: 0.75; filter: blur(40px); width: 70vmax; height: 70vmax; }
-body[data-theme="liquid-glass"]::after { opacity: 0.6; filter: blur(40px); }
-body[data-theme="liquid-glass"] .aurora::before { background: radial-gradient(circle, oklch(78% 0.08 82), transparent 62%); opacity: 0.35; filter: blur(60px); }
-body[data-theme="liquid-glass"] .aurora::after { background: radial-gradient(140% 100% at 50% 20%, transparent 50%, oklch(5% 0.005 260 / 0.7) 100%); }
+/* nền phía sau kính: vòng tròn neon nhòe trên #1b1530 (thay lớp nền cũ) */
+.glass-page.lg-neon { display: none; }
+body[data-theme="liquid-glass"] .glass-page.lg-neon { display: block; }
+body[data-theme="liquid-glass"] .lg-neon > i { position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.85; animation: neon-drift 26s ease-in-out infinite alternate; }
+.lg-neon > .n1 { width: 46vmax; height: 46vmax; left: -12vmax; top: -10vmax; background: var(--neon-pink); }
+.lg-neon > .n2 { width: 40vmax; height: 40vmax; right: -14vmax; top: 18vh; background: var(--neon-cyan); animation-delay: -8s; }
+.lg-neon > .n3 { width: 50vmax; height: 50vmax; left: 4vmax; bottom: -22vmax; background: var(--neon-violet); animation-delay: -15s; }
+.lg-neon > .n4 { width: 24vmax; height: 24vmax; right: 6vmax; bottom: 14vh; background: var(--neon-gold); opacity: 0.6 !important; animation-delay: -4s; }
+.lg-neon > .n5 { width: 18vmax; height: 18vmax; left: 38vw; top: 34vh; background: var(--neon-violet); opacity: 0.55 !important; animation-delay: -20s; }
+@keyframes neon-drift { to { transform: translate3d(4vmax, 3vmax, 0) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .lg-neon > i { animation: none !important; } }
+body[data-theme="liquid-glass"] .aurora, body[data-theme="liquid-glass"]::before, body[data-theme="liquid-glass"]::after { display: none; }
 body[data-theme="liquid-glass"] h1, body[data-theme="liquid-glass"] h2, body[data-theme="liquid-glass"] h3 { font-weight: 600; letter-spacing: -0.015em; }
 
-/* the glass recipe: clear tint, light blur, bright rim (top-left and bottom-right), inner light */
-body[data-theme="liquid-glass"] :is(.card, .pin, .actionbar .in, .dlg-box, .tip, .gl-search, .toast, .bubble, .unit-h, .skt, .pick, .th, .shop-i, .opt, .rowlink, dl.figs > div, .stat, .chip, .seg, .iconbtn, .swbtn, .back, .qz-x, .nav-in, details.rv-case, .rv-viz, .code-in, .sheet-in, .gl-item, .fc-face) {
-  border: 1.5px solid transparent !important;
-  background: linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box, var(--lg-rim) border-box !important;
-  -webkit-backdrop-filter: var(--lg-blur); backdrop-filter: var(--lg-blur);
-  box-shadow: var(--lg-inner), 0 20px 40px -24px var(--color-shadow) !important; }
-body[data-theme="liquid-glass"] :is(.card, .unit-h, .dlg-box, .pin) { border-radius: var(--radius-lg); }
-body[data-theme="liquid-glass"] .unit-h { background: linear-gradient(125deg, color-mix(in oklch, var(--c) 30%, transparent), var(--lg-tint) 70%) padding-box, var(--lg-rim) border-box !important; }
-body[data-theme="liquid-glass"] :is(.bubble, .dlg-box, .sheet-in, .code-in, .fc-face) { background: linear-gradient(var(--lg-tint-2), var(--lg-tint-2)) padding-box, var(--lg-rim) border-box !important; }
-body[data-theme="liquid-glass"] .bubble::before { background: oklch(18% 0.01 260 / 0.7); border-color: oklch(100% 0 0 / 0.3); }
-body[data-theme="liquid-glass"] .card .card, body[data-theme="liquid-glass"] .th, body[data-theme="liquid-glass"] .shop-i, body[data-theme="liquid-glass"] .opt { border-radius: var(--radius); }
+/* kính không dùng viền thật: viền sáng là ::before của .glass */
+body[data-theme="liquid-glass"] .glass { border-color: transparent; }
 
-/* pill controls carry the rainbow refractive rim */
-body[data-theme="liquid-glass"] :is(.back, .qz-x, .iconbtn, .swbtn, .stat, .chip, .btn.ghost) {
-  background: linear-gradient(oklch(100% 0 0 / 0.12), oklch(100% 0 0 / 0.03)), var(--lg-tint) !important;
-  border-color: transparent !important; position: relative; isolation: isolate;
-  border-radius: var(--radius-pill) !important; color: var(--color-ink) !important; }
-/* the rim alone is rainbow: a masked ring, so the clear fill stays clear */
-body[data-theme="liquid-glass"] :is(.back, .qz-x, .iconbtn, .swbtn, .stat, .chip, .btn.ghost)::after {
-  content: ""; position: absolute; inset: -1.5px; border-radius: inherit; padding: 1.5px; pointer-events: none;
-  background: var(--lg-rainbow);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
-body[data-theme="liquid-glass"] :is(.back, .qz-x, .iconbtn, .swbtn, .stat, .chip, .btn.ghost):active { transform: scale(0.95); }
-body[data-theme="liquid-glass"] .qz-x, body[data-theme="liquid-glass"] .iconbtn { border-radius: 50% !important; }
-body[data-theme="liquid-glass"] .back { min-height: 48px; padding: 0 var(--space-lg) 0 var(--space-sm); font-size: var(--text-md); font-weight: 600; }
-
-/* primary buttons: tinted liquid with a bright rim */
-body[data-theme="liquid-glass"] .btn:not(.ghost) { border: 1.5px solid transparent;
-  background: linear-gradient(180deg, color-mix(in oklch, var(--face) 92%, white), color-mix(in oklch, var(--face) 80%, transparent)) padding-box, var(--lg-rim) border-box;
-  border-radius: var(--radius-pill); box-shadow: inset 0 1px 10px oklch(100% 0 0 / 0.35), 0 14px 30px -14px var(--face); }
+/* nút chính, thanh tiến độ, biểu tượng: màu nhấn neon. Chữ dài giữ màu sáng thường */
+body[data-theme="liquid-glass"] .btn:not(.ghost):not(:disabled) { --face: var(--neon-pink); --edge: var(--neon-pink); --ink: var(--night-bg);
+  background: var(--neon-pink); color: var(--night-bg); border: 0; border-radius: 999px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 10px 28px -10px var(--neon-pink); }
 body[data-theme="liquid-glass"] .btn:not(.ghost):active { transform: scale(0.97); }
-body[data-theme="liquid-glass"] .btn.ghost { border: 1.5px solid transparent; }
-body[data-theme="liquid-glass"] .btn:disabled { background: linear-gradient(oklch(100% 0 0 / 0.08), oklch(100% 0 0 / 0.08)) padding-box, var(--lg-rim) border-box; color: var(--color-muted); box-shadow: none; opacity: 0.7; }
+body[data-theme="liquid-glass"] .btn:disabled { background: rgba(255, 255, 255, 0.08); color: var(--night-muted); box-shadow: none; border: 0; border-radius: 999px; }
+body[data-theme="liquid-glass"] .btn.ghost { border-color: transparent; border-radius: 999px; }
+body[data-theme="liquid-glass"] .qz-bar > i { background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink)); }
+body[data-theme="liquid-glass"] :is(.glass, .card, .unit-h, .stat) svg.i { color: var(--sk1); }
+body[data-theme="liquid-glass"] .st-streak svg.i { color: var(--neon-gold); }
+body[data-theme="liquid-glass"] .st-gems svg.i { color: var(--neon-cyan); }
+body[data-theme="liquid-glass"] .st-xp svg.i { color: var(--neon-violet); }
+body[data-theme="liquid-glass"] .st-hearts svg.i { color: var(--neon-pink); }
 
-/* selection = orange rim + round orange tick */
-body[data-theme="liquid-glass"] :is(.opt.sel, .pick.on, .th.on, .skt.on) { background: var(--lg-tint-2) !important; border: 2.5px solid var(--lg-acc) !important; box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.22), 0 0 0 1px oklch(85% 0.095 82 / 0.22), 0 0 24px -6px oklch(85% 0.095 82 / 0.35), 0 12px 30px -16px oklch(0% 0 0 / 0.5) !important; }
-body[data-theme="liquid-glass"] .opt.sel .k, body[data-theme="liquid-glass"] .pick.on .pk-ok, body[data-theme="liquid-glass"] .tick-on { background: var(--lg-acc); border-color: var(--lg-acc); color: oklch(16% 0.01 260); }
-body[data-theme="liquid-glass"] .opt.right { background: linear-gradient(var(--lg-tint-2), var(--lg-tint-2)) padding-box, linear-gradient(var(--color-ok), var(--color-ok)) border-box !important; border-width: 2.5px !important; }
-body[data-theme="liquid-glass"] .opt.wrong { background: linear-gradient(var(--lg-tint-2), var(--lg-tint-2)) padding-box, linear-gradient(var(--color-bad), var(--color-bad)) border-box !important; border-width: 2.5px !important; }
-body[data-theme="liquid-glass"] .opt .k { background: transparent; border: 2px solid oklch(100% 0 0 / 0.5); border-radius: 50%; }
-body[data-theme="liquid-glass"] .opt.right .k { background: var(--color-ok); border-color: var(--color-ok); } body[data-theme="liquid-glass"] .opt.wrong .k { background: var(--color-bad); border-color: var(--color-bad); }
+/* lựa chọn đang chọn: viền neon xanh */
+body[data-theme="liquid-glass"] :is(.opt, .pick, .th, .skt, .cat-card) { border: 2px solid transparent; }
+body[data-theme="liquid-glass"] :is(.opt.sel, .pick.on, .th.on, .skt.on, .cat-card.on) { border-color: var(--neon-cyan); }
+body[data-theme="liquid-glass"] .opt.right { border-color: var(--color-ok); }
+body[data-theme="liquid-glass"] .opt.wrong { border-color: var(--color-bad); }
+body[data-theme="liquid-glass"] .opt .k { background: transparent; border: 2px solid rgba(255, 255, 255, 0.5); border-radius: 50%; }
+body[data-theme="liquid-glass"] :is(.opt.sel .k, .pick.on .pk-ok, .tick-on) { background: var(--neon-cyan); border-color: var(--neon-cyan); color: var(--night-bg); }
+body[data-theme="liquid-glass"] .opt.right .k { background: var(--color-ok); border-color: var(--color-ok); }
+body[data-theme="liquid-glass"] .opt.wrong .k { background: var(--color-bad); border-color: var(--color-bad); }
 
-/* segmented control: dark solid chosen segment */
-body[data-theme="liquid-glass"] .seg { padding: 6px; border-radius: var(--radius) !important; }
-body[data-theme="liquid-glass"] .seg-b { border-radius: calc(var(--radius) - 8px); min-height: 46px; color: var(--color-ink); font-weight: 500; font-size: var(--text-md); }
-body[data-theme="liquid-glass"] .seg-b.on { background: oklch(96% 0.01 85); color: oklch(15% 0.01 260); box-shadow: 0 6px 14px -8px oklch(0% 0 0 / 0.6); }
+/* ô chọn kiểu phân đoạn: đoạn đang chọn là kính sáng chữ tối */
+body[data-theme="liquid-glass"] .seg { padding: 6px; }
+body[data-theme="liquid-glass"] .seg-b { border-radius: 24px; min-height: 46px; color: var(--night-text); font-weight: 500; font-size: var(--text-md); background: transparent; box-shadow: none; }
+body[data-theme="liquid-glass"] .set > h2 { font: 600 var(--text-md)/1.2 var(--font-body); color: var(--night-text); margin-bottom: var(--space-sm); }
+body[data-theme="liquid-glass"] .set > h2 svg.i { color: var(--neon-cyan); }
 
-/* section labels in settings */
-body[data-theme="liquid-glass"] .set > h2 { font: 600 var(--text-sm)/1.2 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-2); margin-bottom: var(--space-sm); }
-body[data-theme="liquid-glass"] .set > h2 svg.i { display: none; }
-
-/* top bar: no bar, just floating glass pills */
+/* thanh trên: không có nền, chỉ các viên kính nổi; nội dung cuộn bên dưới nhòe dần */
 body[data-theme="liquid-glass"] .topbar { background: transparent; border-bottom: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
 body[data-theme="liquid-glass"] .topbar::after { display: none; }
-body[data-theme="liquid-glass"] .stats { gap: 6px; }
-body[data-theme="liquid-glass"] .stat { padding: 0 10px; }
+body[data-theme="liquid-glass"] .topbar::before { content: ""; position: absolute; inset: 0 0 -18px; z-index: -1; pointer-events: none;
+  -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2);
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }
+body[data-theme="liquid-glass"] .stats { gap: 6px; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding: 2px; }
+@media (min-width: 40rem) { body[data-theme="liquid-glass"] .stats { justify-content: center; } }
+body[data-theme="liquid-glass"] .stat { padding: 0 10px; border-color: transparent; }
+@media (max-width: 460px) { body[data-theme="liquid-glass"] .topbar .brand { display: none; } body[data-theme="liquid-glass"] .stats { gap: 4px; } body[data-theme="liquid-glass"] .stat { padding: 0 8px; gap: 3px; min-height: 36px; font-size: 15px; } body[data-theme="liquid-glass"] .stat svg.i { width: 18px; height: 18px; } }
+body[data-theme="liquid-glass"] nav.toc { background: transparent;
+  -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); }
+body[data-theme="liquid-glass"] .back { min-height: 48px; padding: 0 var(--space-lg) 0 var(--space-sm); font-size: var(--text-md); font-weight: 600; }
+body[data-theme="liquid-glass"] .sheet { background: transparent; border: 0; }
+body[data-theme="liquid-glass"] .qrole { color: var(--night-bg); }
 
+/* thanh tìm kiếm dính trên cùng (Thư viện, Từ điển): không nền đặc, chỉ nhòe phần cuộn bên dưới */
+body[data-theme="liquid-glass"] .gl-tools { background: transparent; -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-mask-image: linear-gradient(to bottom, #000 85%, transparent); mask-image: linear-gradient(to bottom, #000 85%, transparent); }
 /* floating pill nav, logo in the middle, active tab inside a glass circle with orange label */
-body[data-theme="liquid-glass"] .nav-in { border-radius: var(--radius-pill) !important; padding: 6px 8px; max-width: 480px; display: flex !important; align-items: center; gap: 2px;
-  background: linear-gradient(oklch(12% 0.01 260 / 0.42), oklch(12% 0.01 260 / 0.42)) padding-box, var(--lg-rim) border-box !important; }
+body[data-theme="liquid-glass"] .nav-in { padding: 6px 8px; max-width: 480px; display: flex !important; align-items: center; gap: 2px; border-color: transparent; }
 body[data-theme="liquid-glass"] .nav-in { position: relative; isolation: isolate; }
 body[data-theme="liquid-glass"] .nav button { position: relative; z-index: 1; flex: 1 1 0; min-width: 0; min-height: 66px; aspect-ratio: auto; border-radius: var(--radius-pill); color: var(--color-ink); border: 0; background: transparent !important; box-shadow: none !important; transition: color var(--dur-short) var(--ease-out); }
 body[data-theme="liquid-glass"] .nav button:active { transform: none; }
@@ -1216,71 +1210,235 @@ body[data-theme="liquid-glass"] .nav-drop {
   background: radial-gradient(120% 90% at 30% 18%, oklch(100% 0 0 / 0.30), transparent 55%), radial-gradient(90% 70% at 70% 100%, oklch(100% 0 0 / 0.10), transparent 60%), oklch(16% 0.01 260 / 0.35);
   box-shadow: inset 0 1.5px 1px oklch(100% 0 0 / 0.55), inset 0 -6px 14px oklch(0% 0 0 / 0.25), inset 0 0 18px oklch(100% 0 0 / 0.10), 0 10px 22px -10px oklch(0% 0 0 / 0.7);
   -webkit-backdrop-filter: blur(2px) saturate(1.6) brightness(1.15); backdrop-filter: blur(2px) saturate(1.6) brightness(1.15); }
-body[data-theme="liquid-glass"] .nav-drop::after { content: ""; position: absolute; inset: -1.5px; border-radius: inherit; padding: 2px; background: var(--lg-rainbow);
+body[data-theme="liquid-glass"] .nav-drop::after { content: ""; position: absolute; inset: -1.5px; border-radius: inherit; padding: 2px; background: conic-gradient(from 210deg, rgba(111,231,255,0.9), rgba(255,255,255,0.7), rgba(255,111,216,0.85), rgba(255,255,255,0.5), rgba(111,231,255,0.9));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
 body[data-theme="liquid-glass"] .nav-tail { background: radial-gradient(circle at 35% 30%, oklch(100% 0 0 / 0.35), oklch(100% 0 0 / 0.06) 70%); box-shadow: inset 0 1px 1px oklch(100% 0 0 / 0.5); opacity: 0; }
 
 body[data-theme="liquid-glass"] .nav .nl { font-weight: 500; font-size: 12px; }
 .nav-logo { display: none; }
-body[data-theme="liquid-glass"] .nav-logo { display: flex; align-items: center; gap: 4px; flex: none; padding: 0 6px; color: var(--color-ink); font: 800 var(--text-md)/1 var(--font-body); letter-spacing: 0.02em; white-space: nowrap; }
-body[data-theme="liquid-glass"] .nav-logo .mascot { width: 34px; }
-@media (max-width: 460px) { body[data-theme="liquid-glass"] .nav-logo span { display: none; } }
-@media (min-width: 88rem) { body[data-theme="liquid-glass"] .nav-in { flex-direction: column; border-radius: 48px !important; } body[data-theme="liquid-glass"] .nav-logo { display: none; } body[data-theme="liquid-glass"] .nav button { flex: none; width: 76px; } }
+body[data-theme="liquid-glass"] .nav button .ni .nav-av { width: 34px; }
+@media (min-width: 88rem) { body[data-theme="liquid-glass"] .nav-in { flex-direction: column; } body[data-theme="liquid-glass"] .nav button { flex: none; width: 76px; } }
 
-/* round orange tick used for the active theme */
+/* dấu tick tròn cho mục đang dùng */
 .tick-on { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--sk1); color: var(--c-ink-dark); flex: none; }
 .tick-on svg.i { width: 18px; height: 18px; stroke-width: 3; }
 
-/* refraction: edges bend what is behind them (Chromium supports SVG filters in backdrop-filter) */
-/* (bộ lọc riêng cho từng kích thước được gắn bằng JS: xem LG trong engine) */
-body[data-theme="liquid-glass"] .sheet { background: transparent; border: 0; }
-@media (max-width: 460px) { body[data-theme="liquid-glass"] .topbar .brand { display: none; } }
+/* màu từng khóa: các cặp neon hồng, xanh, tím, vàng */
+body[data-theme="liquid-glass"][data-skill="da"], body[data-theme="liquid-glass"] .sk-da { --sk1: var(--neon-cyan); --sk1-d: #009fb3; --sk2: var(--neon-gold); --sk2-d: #b38a2e; }
+body[data-theme="liquid-glass"][data-skill="excel"], body[data-theme="liquid-glass"] .sk-excel { --sk1: var(--neon-gold); --sk1-d: #b38a2e; --sk2: var(--neon-cyan); --sk2-d: #009fb3; }
+body[data-theme="liquid-glass"][data-skill="qa"], body[data-theme="liquid-glass"] .sk-qa { --sk1: var(--neon-violet); --sk1-d: #6a2fb3; --sk2: var(--neon-pink); --sk2-d: #b3206a; }
+body[data-theme="liquid-glass"][data-skill="tester"], body[data-theme="liquid-glass"] .sk-tester { --sk1: var(--neon-pink); --sk1-d: #b3206a; --sk2: var(--neon-violet); --sk2-d: #6a2fb3; }
+body[data-theme="liquid-glass"][data-skill="ai-literacy"], body[data-theme="liquid-glass"] .sk-ai-literacy { --sk1: var(--neon-cyan); --sk1-d: #009fb3; --sk2: var(--neon-violet); --sk2-d: #6a2fb3; }
+body[data-theme="liquid-glass"][data-skill="ai-automation"], body[data-theme="liquid-glass"] .sk-ai-automation { --sk1: var(--neon-pink); --sk1-d: #b3206a; --sk2: var(--neon-gold); --sk2-d: #b38a2e; }
+body[data-theme="liquid-glass"][data-skill="ai-quality"], body[data-theme="liquid-glass"] .sk-ai-quality { --sk1: var(--neon-violet); --sk1-d: #6a2fb3; --sk2: var(--neon-cyan); --sk2-d: #009fb3; }
 
-body[data-theme="liquid-glass"] .stats { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding: 2px; }
-@media (min-width: 40rem) { body[data-theme="liquid-glass"] .stats { justify-content: center; } }
-@media (max-width: 460px) { body[data-theme="liquid-glass"] .stats { gap: 4px; } body[data-theme="liquid-glass"] .stat { padding: 0 8px; gap: 3px; min-height: 36px; font-size: 15px; } body[data-theme="liquid-glass"] .stat svg.i { width: 18px; height: 18px; } }
-/* the bar stays clear, but what scrolls under it softens and fades, as in the reference */
-body[data-theme="liquid-glass"] .topbar::before { content: ""; position: absolute; inset: 0 0 -18px; z-index: -1; pointer-events: none;
-  -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2);
-  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }
+/* bảng thao tác khi nhấn giữ (dùng .glass-scrim + .glass.glass-sheet nguyên văn), đặt trong một lớp riêng nằm trên thanh điều hướng */
+.sheet-host { position: fixed; inset: 0; z-index: 450; display: none; }
+.sheet-host.show { display: block; }
+.sheet-host .glass-sheet { max-width: 560px; margin: 0 auto; padding-bottom: calc(32px + var(--sab, 0px)); color: var(--night-text); }
+.gs-h { display: grid; gap: 2px; margin: 8px 4px 16px; }
+.gs-h b { font-size: var(--text-lg); line-height: 1.25; }
+.gs-acts { display: grid; gap: 8px; }
+.gs-act { --glass-radius: 30px; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 18px; font: 600 var(--text-md)/1.2 var(--font-body); text-align: left; cursor: pointer; border: 0; }
+.gs-act svg.i { color: var(--neon-cyan); flex: none; }
+.gs-act:focus-visible { outline: 2px solid var(--neon-cyan); outline-offset: 2px; }
+.gs-act[disabled] { opacity: 0.5; cursor: default; }
 
-/* high-end palette: graphite and champagne. Skill glows are muted steel and champagne, primary action is pearl */
-body[data-theme="liquid-glass"] { --sk-g1: oklch(48% 0.05 235); --sk-g2: oklch(62% 0.07 80); }
-body[data-theme="liquid-glass"]::before, body[data-theme="liquid-glass"]::after { opacity: 0.32; }
-body[data-theme="liquid-glass"] .btn:not(.ghost):not(:disabled) { --face: oklch(95% 0.02 85); color: oklch(15% 0.01 260);
-  background: linear-gradient(180deg, oklch(99% 0.008 85), oklch(88% 0.035 82)) padding-box, var(--lg-rim) border-box;
-  box-shadow: inset 0 1px 0 oklch(100% 0 0), inset 0 -8px 16px oklch(70% 0.05 80 / 0.25), 0 16px 34px -16px oklch(85% 0.095 82 / 0.55); }
-/* skill colours and badges quieted to the same palette: ice and sage for Data, lilac and champagne for Quality, gold medals in champagne */
-body[data-theme="liquid-glass"] { --c-gold: oklch(90% 0.07 85); --c-amber: oklch(76% 0.09 75); --c-amber-d: oklch(52% 0.07 70); --c-flame: oklch(85% 0.095 82); }
-body[data-theme="liquid-glass"][data-skill="da"], body[data-theme="liquid-glass"] .sk-da { --sk1: oklch(85% 0.06 200); --sk1-d: oklch(58% 0.06 205); --sk2: oklch(80% 0.05 165); --sk2-d: oklch(52% 0.05 165); }
-body[data-theme="liquid-glass"][data-skill="qa"], body[data-theme="liquid-glass"] .sk-qa { --sk1: oklch(82% 0.06 300); --sk1-d: oklch(54% 0.07 300); --sk2: oklch(85% 0.08 82); --sk2-d: oklch(58% 0.07 75); }
-/* the lesson's sticky contents strip blurs what scrolls under it, like the top bar */
-body[data-theme="liquid-glass"] nav.toc { background: linear-gradient(to bottom, oklch(12% 0.008 260 / 0.55), oklch(12% 0.008 260 / 0.25));
-  -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); }
-/* thư viện, hồ sơ, nút chọn khóa: cùng chất kính */
-body[data-theme="liquid-glass"] :is(.sk-sel, .cat-card, .pf-sk) { border: 1.5px solid transparent !important; background: linear-gradient(var(--lg-tint), var(--lg-tint)) padding-box, var(--lg-rim) border-box !important; -webkit-backdrop-filter: var(--lg-blur); backdrop-filter: var(--lg-blur); border-radius: var(--radius) !important; box-shadow: var(--lg-inner), 0 20px 40px -24px var(--color-shadow) !important; }
-body[data-theme="liquid-glass"] .cat-card.on { background: var(--lg-tint-2) !important; border: 2.5px solid var(--lg-acc) !important; }
-body[data-theme="liquid-glass"] .qrole { color: oklch(16% 0.01 260); }
-body[data-theme="liquid-glass"] .nav button .ni .nav-av { width: 34px; }
-/* chi tiết ánh sáng phía sau (đốm sáng nhỏ, vệt sáng mảnh) để mép kính có thứ để bẻ cong, như tấm poster phía sau kính */
-body[data-theme="liquid-glass"] .aurora > .bokeh { position: absolute; inset: 0; pointer-events: none; opacity: 0.9;
+}
+</style>
+<style id="kinh-long">
+/*
+ * Kính lỏng (liquid glass) — chép đúng thông số của app Ilovefilm, bản cho web / app viết bằng HTML.
+ * Cách dùng: thêm class "glass" (kính tối, chữ trắng) hoặc "glass glass--light" (kính sáng, chữ tối)
+ * vào bất kỳ thẻ, khung, menu, thanh nào. Phía sau tấm kính nên có ảnh hoặc màu để kính "bắt sáng".
+ */
+
+:root {
+  /* Bảng màu neon của Ilovefilm */
+  --neon-pink: #FF2E97;
+  --neon-cyan: #00E5FF;
+  --neon-violet: #9D4DFF;
+  --neon-gold: #FFC94D;
+
+  /* Nền tối */
+  --night-bg: #07060D;
+  --night-surface: #14111F;
+  --night-text: #F4F1FF;
+  --night-muted: #A9A3C2;
+
+  /* Nền sáng */
+  --day-bg: #FBF8FF;
+  --day-text: #15111F;
+  --day-muted: #5E5872;
+
+  /* Kính */
+  --glass-radius: 30px;
+  --glass-blur: 7px;            /* kính lỏng: trong, chỉ nhòe nhẹ */
+  --glass-rim: 1.6px;           /* độ dày viền sáng */
+}
+
+.glass {
+  --ink: #FFFFFF;
+  --ink-2: rgba(255, 255, 255, 0.68);
+  --surface: rgba(0, 0, 0, 0.30);
+  --sheen: 0.10;
+  --cyan-edge: rgba(111, 231, 255, 0.35);
+  --pink-edge: rgba(255, 111, 216, 0.30);
+
+  position: relative;
+  isolation: isolate;
+  color: var(--ink);
+  border-radius: var(--glass-radius);
+  /* Lớp màu phủ + vệt bóng phía trên (mạnh ở trên, tắt dần tới 35% chiều cao) */
   background:
-    radial-gradient(circle at 12% 18%, oklch(92% 0.06 85 / 0.55) 0 5px, transparent 7px),
-    radial-gradient(circle at 78% 9%, oklch(95% 0.03 240 / 0.45) 0 3px, transparent 5px),
-    radial-gradient(circle at 64% 31%, oklch(90% 0.07 80 / 0.35) 0 9px, transparent 12px),
-    radial-gradient(circle at 27% 47%, oklch(95% 0.02 240 / 0.30) 0 4px, transparent 6px),
-    radial-gradient(circle at 88% 58%, oklch(90% 0.07 85 / 0.40) 0 6px, transparent 9px),
-    radial-gradient(circle at 8% 72%, oklch(92% 0.04 240 / 0.35) 0 8px, transparent 11px),
-    radial-gradient(circle at 52% 83%, oklch(92% 0.07 80 / 0.45) 0 4px, transparent 6px),
-    radial-gradient(circle at 34% 94%, oklch(95% 0.03 240 / 0.40) 0 6px, transparent 9px),
-    radial-gradient(circle at 72% 96%, oklch(90% 0.07 85 / 0.35) 0 10px, transparent 14px),
-    repeating-linear-gradient(115deg, transparent 0 46px, oklch(100% 0 0 / 0.035) 46px 48px, transparent 48px 110px); }
-@media (prefers-reduced-transparency: reduce) { body[data-theme="liquid-glass"] .aurora > .bokeh { display: none; } }
+    linear-gradient(180deg, rgba(255, 255, 255, 0.16), transparent 35%),
+    linear-gradient(180deg, rgba(255, 255, 255, var(--sheen)), rgba(255, 255, 255, 0.02)),
+    var(--surface);
+  /* Nhòe nhẹ + tăng độ rực màu phía sau (giống "vibrancy") */
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.6);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.6);
+  box-shadow:
+    /* viền cầu vồng: xanh lệch lên trái, hồng lệch xuống phải — ánh sáng tách màu ở mép kính */
+    inset 0.8px 0.8px 0 0.2px var(--cyan-edge),
+    inset -0.8px -0.8px 0 0.2px var(--pink-edge),
+    /* quầng sáng mờ dần vào trong (mặt kính dày) */
+    inset 0 0 3px rgba(255, 255, 255, 0.10),
+    inset 0 0 10px rgba(255, 255, 255, 0.05),
+    /* bóng đổ mềm bên ngoài */
+    0 6px 18px rgba(0, 0, 0, 0.18);
+}
 
+/* Viền sáng chính: đậm ở góc trên-trái và dưới-phải, mờ ở giữa */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: var(--glass-rim);
+  background: linear-gradient(135deg,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(255, 255, 255, 0.12) 30%,
+    rgba(255, 255, 255, 0.06) 70%,
+    rgba(255, 255, 255, 0.70) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Kính sáng, chữ tối */
+.glass--light {
+  --ink: #15121D;
+  --ink-2: rgba(21, 18, 29, 0.66);
+  --surface: rgba(255, 255, 255, 0.36);
+  --sheen: 0.16;
+  --cyan-edge: rgba(111, 231, 255, 0.45);
+  --pink-edge: rgba(255, 111, 216, 0.40);
+}
+
+.glass .muted { color: var(--ink-2); }
+
+/* Nút tròn bằng kính (ví dụ nút Back 44px) */
+.glass--round {
+  --glass-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+
+/* Thanh / nút nổi trên cùng: phủ đậm hơn một chút để chữ phía dưới không lẫn */
+.glass--bar {
+  --surface: rgba(0, 0, 0, 0.24);
+  --glass-blur: 6px;
+}
+
+/* ---------- Nền trang kiểu Ilovefilm: ảnh lớn nhòe + phủ tối trên/dưới ---------- */
+.glass-page {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--night-bg);
+}
+.glass-page img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.12);
+  filter: blur(16px);           /* Ilovefilm: 40dp x 0.4 khi bật kính lỏng */
+}
+.glass-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+    rgba(0, 0, 0, 0.50) 0%,
+    rgba(0, 0, 0, 0.14) 40%,
+    rgba(0, 0, 0, 0.62) 100%);
+}
+
+/* ---------- Nhấn giữ: làm nhòe cả màn hình phía sau + bảng kính trượt lên ---------- */
+.glass-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.34);
+  -webkit-backdrop-filter: blur(26px);
+  backdrop-filter: blur(26px);
+  animation: glass-fade 240ms ease-out;
+}
+.glass-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 51;
+  padding: 26px 20px 32px;
+  --glass-radius: 30px 30px 0 0;
+  --surface: rgba(0, 0, 0, 0.45);
+  --glass-blur: 30px;
+  animation: glass-rise 420ms cubic-bezier(0.2, 0.9, 0.25, 1.05);
+}
+.glass-sheet::after {            /* thanh kéo nhỏ ở trên cùng */
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 38px;
+  height: 5px;
+  margin-left: -19px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.3);
+}
+@keyframes glass-fade { from { opacity: 0; } }
+@keyframes glass-rise { from { transform: translateY(100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-scrim, .glass-sheet { animation: none; }
+}
+
+/* Máy / trình duyệt không hỗ trợ nhòe: phủ đặc hơn để chữ vẫn đọc được */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { --surface: rgba(20, 17, 31, 0.88); }
+  .glass--light { --surface: rgba(255, 255, 255, 0.9); }
+}
+
+/* ---- Nối kính với app (ngoài @layer, sau khối kính): chỉ đổi biến --surface theo trạng thái, không đổi thông số kính ---- */
+body[data-theme="liquid-glass"] .glass.opt.sel, body[data-theme="liquid-glass"] .glass.pick.on, body[data-theme="liquid-glass"] .glass.cat-card.on { --surface: rgba(0, 229, 255, 0.14); }
+body[data-theme="liquid-glass"] .glass.opt.right { --surface: rgba(40, 200, 120, 0.22); }
+body[data-theme="liquid-glass"] .glass.opt.wrong { --surface: rgba(255, 70, 90, 0.22); }
+#dlg > .dlg-box { z-index: 51; }
+body:not([data-theme="liquid-glass"]) #dlg > .glass-scrim { display: none; }
+/* không có ảnh nền: vòng tròn neon nhòe trên #1b1530 */
+.glass-page.lg-neon { background: #1b1530; }
 </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"><div class="bokeh"></div></div>
+<div class="aurora" aria-hidden="true"></div>
+<div class="glass-page lg-neon" aria-hidden="true"><i class="n1"></i><i class="n2"></i><i class="n3"></i><i class="n4"></i><i class="n5"></i></div>
+<div class="sheet-host" id="sheetHost"></div>
 <header class="topbar">
   <div class="topbar-row">
     <div class="brand" data-go="#/" role="link" tabindex="0" aria-label="Học Nghề, về tab Học tập"><span class="bm"><svg class="mascot" viewBox="0 0 120 112" aria-hidden="true"><g class="m-body"><path class="m-band" d="M7 90 Q34 84 60 99 Q86 84 113 90 L113 97 Q86 91 60 106 Q34 91 7 97 Z"/><path class="m-pg1" d="M9 36 Q34 27 60 40 L60 98 Q34 85 9 91 Z"/><path class="m-pg2" d="M60 40 Q86 27 111 36 L111 91 Q86 85 60 98 Z"/><path class="m-tick-o" d="M40 21 L58 39 L88 5"/><path class="m-tick" d="M40 21 L58 39 L88 5"/><circle class="m-dot" cx="90" cy="5" r="6.5"/><circle class="m-dot-i" cx="90" cy="5" r="2.6"/><g class="m-eyes m-open"><ellipse cx="35" cy="60" rx="5.6" ry="7.4"/><ellipse cx="85" cy="60" rx="5.6" ry="7.4"/><circle class="m-glint" cx="37" cy="57" r="1.9"/><circle class="m-glint" cx="87" cy="57" r="1.9"/></g><path class="m-mouth m-smile" d="M50 77 Q60 87 70 77"/></g></svg></span><span class="t">Học Nghề</span><span id="subtitle" hidden></span></div>
@@ -2408,6 +2566,9 @@ else if (typeof exports === 'object'){
 <script src="qa.js?v=20261216d"></script>
 <script src="excel.js?v=20261216d"></script>
 <script src="tester.js?v=20261216d"></script>
+<script src="ai-literacy.js?v=20261216e"></script>
+<script src="ai-automation.js?v=20261216e"></script>
+<script src="ai-quality.js?v=20261216e"></script>
 <script>
 /* =========================================================
    ỨNG DỤNG: điều hướng, lưu tiến độ, thuật ngữ, làm bài kiểu trò chơi,
@@ -2435,6 +2596,8 @@ const ICON = {
   retry:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/>',
   copy:'<rect x="8" y="8" width="13" height="13" rx="1"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
   paste:'<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>',
+  spark:'<path d="M12 3l1.8 4.9L19 9.6l-5.2 1.8L12 16.4l-1.8-5L5 9.6l5.2-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
+  flow:'<rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h4a3 3 0 0 1 3 3v6"/><circle cx="6" cy="18" r="3"/><path d="M9 18h6"/>',
   grid:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/>',
   bug:'<rect x="7" y="7" width="10" height="13" rx="5"/><path d="M12 7V4M9 4l1.5 3M15 4l-1.5 3M3 12h4M17 12h4M4 18l3.5-2M20 18l-3.5-2M4 6l3.5 2M20 6l-3.5 2"/>',
   award:'<circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/><path d="m9.5 9 1.8 1.8L15 7.5"/>',
@@ -2657,12 +2820,16 @@ let S = load();
    Định dạng mới (window.EXCEL_DATA / window.TESTER_DATA): câu hỏi {type, role, q, options, ans, exp}
    Cả hai được đưa về cùng một dạng {q, o, a, e, w, role} để dùng chung giao diện và bộ chấm điểm. */
 const CAT_DATA = 'Dữ liệu & Phân tích', CAT_QA = 'Chất lượng & Kiểm thử';
-const CAT_OF = {da: CAT_DATA, excel: CAT_DATA, qa: CAT_QA, tester: CAT_QA};
+const CAT_AI = 'AI & Tự động hóa';
+const CAT_OF = {da: CAT_DATA, excel: CAT_DATA, qa: CAT_QA, tester: CAT_QA, 'ai-literacy': CAT_AI, 'ai-automation': CAT_AI, 'ai-quality': CAT_AI};
 const ROLE_VI = {scenario: 'Tình huống công việc', spot_bug: 'Bắt lỗi công thức/code', interview: 'Phỏng vấn thực chiến'};
 const ROLE_IC = {scenario: 'target', spot_bug: 'bug', interview: 'cards'};
 const NEW_SOURCES = [
   ['excel', 'EXCEL_DATA', {name: 'Excel thực chiến', vi: 'Bảng tính cho công việc văn phòng', color: '#34d399', logo: 'XL'}],
-  ['tester', 'TESTER_DATA', {name: 'Software Tester', vi: 'Kiểm thử phần mềm', color: '#fb7185', logo: 'QA'}]
+  ['tester', 'TESTER_DATA', {name: 'Software Tester', vi: 'Kiểm thử phần mềm', color: '#fb7185', logo: 'QA'}],
+  ['ai-literacy', 'AI_LITERACY_DATA', {name: 'AI Thực Chiến Công Sở', vi: 'Dùng AI an toàn và hiệu quả trong công việc', color: '#3b82f6', logo: 'AI'}],
+  ['ai-automation', 'AI_AUTOMATION_DATA', {name: 'Tự Động Hóa Quy Trình AI', vi: 'Thiết kế luồng tự động có AI', color: '#ec4899', logo: 'AU'}],
+  ['ai-quality', 'AI_QUALITY_DATA', {name: 'Kiểm Thử & Đánh Giá Chất Lượng AI', vi: 'Gán nhãn, chấm điểm và thử thách mô hình AI', color: '#14b8a6', logo: 'AQ'}]
 ];
 const slugId = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'x';
 const asArr = v => Array.isArray(v) ? v : v && typeof v === 'object' ? Object.values(v) : [];
@@ -2762,11 +2929,11 @@ function adaptSkill(id, raw, def){
   Object.values(window.SKILLS).forEach(k => { if (!k) return; k.category = k.category || CAT_OF[k.id] || 'Khác'; }); 
 })();
 const SKILLS = window.SKILLS || {};
-const SKILL_BASE = ['da', 'excel', 'qa', 'tester'];
+const SKILL_BASE = ['da', 'excel', 'qa', 'tester', 'ai-literacy', 'ai-automation', 'ai-quality'];
 const SKILL_ORDER = [...SKILL_BASE.filter(id => SKILLS[id]), ...Object.keys(SKILLS).filter(id => !SKILL_BASE.includes(id) && SKILLS[id] && SKILLS[id].lessons)];
 const SKILL_LIST = SKILL_ORDER.map(id => SKILLS[id]).filter(Boolean);
 const CATEGORIES = [...new Set(SKILL_LIST.map(k => k.category))];
-const skillIc = k => ({da: 'chart', qa: 'shield', excel: 'grid', tester: 'bug'})[k.id] || 'book';
+const skillIc = k => ({da: 'chart', qa: 'shield', excel: 'grid', tester: 'bug', 'ai-literacy': 'spark', 'ai-automation': 'flow', 'ai-quality': 'target'})[k.id] || 'book';
 /* Ngưỡng đạt: 90% số câu của bài (20 câu → 18) */
 const passFor = L => L && L.questions && L.questions.length ? Math.max(1, Math.ceil(L.questions.length * 0.9)) : PASS;
 const isPassed = L => !!L && ((S.lessons[L.id] || {}).best || 0) >= passFor(L);
@@ -2929,6 +3096,7 @@ function applyTheme(){
   if (typeof navDrop === 'function' && $('#navIn button.on') && applyTheme.last && applyTheme.last !== document.body.dataset.theme){ dropAt = null; renderNav(navActive()); }
   applyTheme.last = document.body.dataset.theme;
   syncBars();
+  if (typeof glassScan === 'function' && document.body) glassScan();
   if (typeof lgScan === 'function' && document.body) { document.querySelectorAll('[style*="backdrop-filter"]').forEach(el => { el.__lg = 0; lgRO && lgRO.unobserve(el); lgSet(el, ''); }); lgScan(); }
 }
 const wrongKeys = skillId => Object.keys(S.g.wrong).filter(k => { const L = findLesson(k.split('|')[0]); return L && (!skillId || skillOfLesson(L).id === skillId); });
@@ -2992,7 +3160,7 @@ const LG = (() => {
   return { filterFor };
 })();
 
-const LG_SEL = '.nav-in, .nav-drop, .stat, .iconbtn, .qz-x, .back, .chip, .btn.ghost, .seg, .opt, .sk-sel, .bubble, .card, .unit-h, .th, .pick, .dlg-box, .cat-card, .pf-sk, .gl-search';
+const LG_SEL = '.glass:not(.glass-sheet), .nav-drop';
 const lgOK = (() => { const ua = navigator.userAgent; return !/iPhone|iPad|iPod/.test(ua) && (!!window.chrome || /Chrome\/|\bwv\b/.test(ua)) && CSS.supports('backdrop-filter', 'url(#a)'); })();
 const lgOn = () => lgOK && document.body.dataset.theme === 'liquid-glass' && S.g && S.g.refract !== false;
 const lgSet = (el, v) => { if (v){ el.style.setProperty('backdrop-filter', v, 'important'); el.style.setProperty('-webkit-backdrop-filter', v, 'important'); } else { el.style.removeProperty('backdrop-filter'); el.style.removeProperty('-webkit-backdrop-filter'); } };
@@ -3000,7 +3168,7 @@ function lgApply(el){
   if (!lgOn()) return lgSet(el, '');
   const w = el.offsetWidth, h = el.offsetHeight; if (w < 8 || h < 8) return;
   const rad = parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, small = Math.min(w, h) <= 90;
-  lgSet(el, `url(#${LG.filterFor(w, h, rad, 1)}) blur(${small ? 0.6 : 2.5}px) saturate(1.6) brightness(1.06)`);
+  lgSet(el, `url(#${LG.filterFor(w, h, rad, 1)}) blur(var(--glass-blur)) saturate(1.6)`);   // khúc xạ ở mép, giữ đúng thông số nhòe 7px + saturate 1.6 của kính
 }
 const lgRO = typeof ResizeObserver === 'function' ? new ResizeObserver(es => es.forEach(x => lgApply(x.target))) : null;
 let lgQ = 0;
@@ -3008,13 +3176,117 @@ function lgScan(){
   lgQ = 0; if (!lgRO) return;
   const on = lgOn();
   document.querySelectorAll(LG_SEL).forEach(el => { if (on && !el.__lg){ el.__lg = 1; lgRO.observe(el); } else if (!on && el.__lg){ el.__lg = 0; lgRO.unobserve(el); lgSet(el, ''); } });
+  document.querySelectorAll('[style*="backdrop-filter"]').forEach(el => { if (el.__lg && !el.matches(LG_SEL)){ el.__lg = 0; lgRO.unobserve(el); lgSet(el, ''); } });
 }
 function lgInit(){
   document.documentElement.classList.toggle('lg-refract', lgOK);
   if (!lgOK || !lgRO) return;
-  new MutationObserver(() => { if (!lgQ) lgQ = requestAnimationFrame(lgScan); }).observe(document.body, {childList: true, subtree: true});
+  new MutationObserver(() => { if (!lgQ) lgQ = requestAnimationFrame(lgScan); }).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['class']});
   lgScan();
 }
+
+/* =========================================================
+   KÍNH LỎNG THEO APP ILOVEFILM: gắn class .glass / .glass--light / .glass--round / .glass--bar
+   cho mọi khung, thẻ, thanh, nút nổi khi đang dùng giao diện Kính lỏng (gỡ ra khi đổi giao diện khác)
+   ========================================================= */
+const GLASS_MAP = [
+  ['glass--bar', '.nav-in, .actionbar .in'],
+  ['glass--round', '.iconbtn, .qz-x'],
+  ['glass--light', '.seg-b.on, .chip.on, .gl-chips .chip.on'],
+  ['', '.card, .pin, .unit-h, .bubble, .opt, .pick, .th, .skt, .shop-i, .rowlink, dl.figs > div, .seg, .chip, .stat, .sk-sel, .gl-search, .gl-item, .toast, .tip, .dlg-box, details.rv-case, .rv-viz, .code-in, .sheet-in, .fc-face, .btn.ghost, .back, .swbtn, .pl-box, .onb-pick, .pn-lab, .lesson-head, .learn-head, .tbl-wrap, .chart-box, .vizbox, .sql-editor']
+];
+const GLASS_ALL = GLASS_MAP.map(x => x[1]).join(', ');
+const glassOn = () => document.body.dataset.theme === 'liquid-glass';
+function glassMark(el, mods){
+  if (!el.classList.contains('glass')){
+    const p = getComputedStyle(el).position;
+    if (p === 'fixed' || p === 'absolute' || p === 'sticky'){ el.style.position = p; el.__gpos = 1; }   // giữ vị trí cũ, .glass đặt position: relative
+    el.classList.add('glass'); el.__glass = 1;
+  }
+  ['glass--bar', 'glass--round', 'glass--light'].forEach(m => { const want = mods.includes(m); if (el.classList.contains(m) !== want) el.classList.toggle(m, want); });
+}
+function glassUnmark(el){
+  if (!el.__glass) return;
+  el.classList.remove('glass', 'glass--bar', 'glass--round', 'glass--light'); el.__glass = 0;
+  if (el.__gpos){ el.style.removeProperty('position'); el.__gpos = 0; }
+}
+let glassQ = 0;
+function glassScan(){
+  glassQ = 0;
+  if (!glassOn()){ document.querySelectorAll('.glass').forEach(glassUnmark); return; }
+  const mods = new Map();
+  GLASS_MAP.forEach(([m, sel]) => document.querySelectorAll(sel).forEach(el => { if (el.closest('.glass-sheet') && !el.matches('.gs-act')) return; const a = mods.get(el) || []; if (m) a.push(m); mods.set(el, a); }));
+  mods.forEach((a, el) => glassMark(el, a));
+  document.querySelectorAll('.glass').forEach(el => { if (el.__glass && !mods.has(el)) glassUnmark(el); });
+}
+function glassInit(){
+  new MutationObserver(() => { if (!glassQ) glassQ = requestAnimationFrame(glassScan); })
+    .observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'data-theme']});
+  glassScan();
+}
+
+/* ---------- Nhấn giữ (hoặc chuột phải) một mục: làm nhòe cả màn hình + bảng kính trượt lên ---------- */
+function openSheet(title, sub, acts){
+  const host = $('#sheetHost');
+  host.innerHTML = `<div class="glass-scrim" data-sheet-close></div>
+    <div class="glass glass-sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+      <div class="gs-h"><b>${esc(title)}</b>${sub ? `<span class="muted small">${esc(sub)}</span>` : ''}</div>
+      <div class="gs-acts">${acts.map((a, i) => `<button type="button" class="glass gs-act" data-i="${i}" ${a.off ? 'disabled' : ''}>${ic(a.ic || 'right')}<span>${esc(a.t)}</span></button>`).join('')}
+        <button type="button" class="glass glass--light gs-act" data-sheet-close>${ic('x')}<span>Đóng</span></button></div>
+    </div>`;
+  host.classList.add('show'); hideTip(); buzz(12);
+  host.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { closeSheet(); acts[+b.dataset.i].go(); });
+  host.querySelectorAll('[data-sheet-close]').forEach(b => b.onclick = closeSheet);
+  setTimeout(() => { const f = host.querySelector('.gs-act:not([disabled])'); f && f.focus({preventScroll: true}); }, 60);
+}
+function closeSheet(){ const host = $('#sheetHost'); if (!host.classList.contains('show')) return; host.classList.remove('show'); host.innerHTML = ''; }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+
+/* các mục có bảng thao tác */
+function sheetFor(el){
+  const pn = el.closest('.pnode');
+  if (pn){
+    const b = pn.querySelector('.pn-btn'), t = pn.querySelector('.pn-lab b'), s = pn.querySelector('.pn-lab span');
+    const goTo = b.dataset.go;
+    if (!goTo) return () => openSheet(t ? t.textContent : 'Bài học', s ? s.textContent : '', [{t: 'Bài này đang khóa', ic: 'lock', off: 1, go(){}}]);
+    const L = findLesson(goTo.split('/').pop());
+    return () => openSheet(t ? t.textContent : 'Bài học', s ? s.textContent : '', [
+      {t: 'Học bài này', ic: 'book', go(){ location.hash = goTo; }},
+      {t: 'Làm bài kiểm tra ngay', ic: 'play', go(){ location.hash = goTo + '/quiz'; }},
+      {t: 'Ôn các câu đã sai', ic: 'retry', off: !(L && Object.keys(S.g.wrong).some(k => k.split('|')[0] === L.id)), go(){ location.hash = '#/review'; }}]);
+  }
+  const cc = el.closest('.cat-card[data-skill], .pf-sk');
+  if (cc){
+    const id = cc.dataset.skill || ([...cc.classList].find(c => c.startsWith('sk-')) || '').slice(3);
+    const k = SKILLS[id]; if (!k) return null;
+    return () => openSheet(k.name, `${k.category}, xong ${skillPct(k)}%`, [
+      {t: k === SK ? 'Tiếp tục học khóa này' : 'Học khóa này', ic: 'map', go(){ setSkill(k.id); location.hash = '#/'; }},
+      {t: 'Làm test xếp lớp 3 phút', ic: 'clock', off: !placeable(k), go(){ placementDialog(k.id); }},
+      {t: 'Xem hồ sơ kỹ năng', ic: 'award', go(){ location.hash = '#/profile'; }}]);
+  }
+  const rl = el.closest('.rowlink[data-go]');
+  if (rl){ const t = rl.querySelector('b'); return () => openSheet(t ? t.textContent : 'Mở', '', [{t: 'Mở bài này', ic: 'book', go(){ location.hash = rl.dataset.go; }}, {t: 'Làm bài kiểm tra ngay', ic: 'play', go(){ location.hash = rl.dataset.go + '/quiz'; }}]); }
+  return null;
+}
+(() => {
+  let timer = 0, start = null, fired = 0;
+  const SEL = '.pnode, .cat-card[data-skill], .pf-sk, .rowlink[data-go]';
+  const cancel = () => { clearTimeout(timer); timer = 0; };
+  document.addEventListener('pointerdown', e => {
+    if (e.button > 0) return; const el = e.target.closest(SEL); if (!el) return;
+    const open = sheetFor(el); if (!open) return;
+    start = [e.clientX, e.clientY]; fired = 0;
+    timer = setTimeout(() => { timer = 0; fired = Date.now(); open(); }, 480);
+  }, {passive: true});
+  document.addEventListener('pointermove', e => { if (timer && start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 10) cancel(); }, {passive: true});
+  ['pointerup', 'pointercancel', 'scroll'].forEach(t => addEventListener(t, cancel, {passive: true, capture: true}));
+  // sau khi nhấn giữ: bỏ cú bấm thả tay, để không mở luôn mục bên dưới
+  document.addEventListener('click', e => { if (fired && Date.now() - fired < 900 && !e.target.closest('#sheetHost')){ e.preventDefault(); e.stopImmediatePropagation(); fired = 0; } }, true);
+  document.addEventListener('contextmenu', e => {
+    const el = e.target.closest(SEL); if (!el) return; const open = sheetFor(el); if (!open) return;
+    e.preventDefault(); if (!fired || Date.now() - fired > 900){ cancel(); fired = Date.now(); open(); }
+  });
+})();
 
 /* Một số WebView Android cũ vẽ tràn viền nhưng báo env(safe-area-inset-top) = 0: đo và bù chiều cao thanh trạng thái */
 function edgeFix(){
@@ -3075,13 +3347,14 @@ function openDlg(html, cls = ''){
   const d = $('#dlg');
   $('#dlgBox').className = 'dlg-box ' + cls;
   $('#dlgBox').innerHTML = html;
+  if (!d.querySelector(':scope > .glass-scrim')) d.insertAdjacentHTML('afterbegin', '<div class="glass-scrim"></div>');
   d.classList.add('show');
-  hideTip();
+  hideTip(); closeSheet();
   const f = $('#dlgBox .btn'); f && setTimeout(() => f.focus({preventScroll: true}), 60);
   return $('#dlgBox');
 }
 function closeDlg(){ $('#dlg').classList.remove('show'); }
-$('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg' && !$('#dlgBox').classList.contains('sticky')) closeDlg(); if (e.target.closest('[data-close]')) closeDlg(); });
+$('#dlg').addEventListener('click', e => { if ((e.target.id === 'dlg' || e.target.classList.contains('glass-scrim')) && !$('#dlgBox').classList.contains('sticky')) closeDlg(); if (e.target.closest('[data-close]')) closeDlg(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#dlg').classList.contains('show') && !$('#dlgBox').classList.contains('sticky')) closeDlg(); });
 
 function themeSwatch(id){ return `<span class="th-pv" data-pv="${id}" aria-hidden="true"><i></i><i></i><i></i><b></b></span>`; }
@@ -3192,7 +3465,7 @@ function greet(){
 function renderLearn(focus){
   if (!SK) setSkill(S.skill && SKILLS[S.skill] ? S.skill : (SKILL_LIST[0] && SKILL_LIST[0].id));
   document.body.classList.add('at-learn');
-  if (!SK){ app.innerHTML = `<div class="card lockcard">${ic('alert')}Không tải được dữ liệu kỹ năng. Hãy đặt <b>da.js</b>, <b>qa.js</b>, <b>excel.js</b>, <b>tester.js</b>, <b>glossary.js</b> cùng thư mục với index.html rồi tải lại trang.</div>`; return; }
+  if (!SK){ app.innerHTML = `<div class="card lockcard">${ic('alert')}Không tải được dữ liệu kỹ năng. Hãy đặt <b>da.js</b>, <b>qa.js</b>, <b>glossary.js</b> và các file khóa học khác cùng thư mục với index.html rồi tải lại trang.</div>`; return; }
   $('#subtitle').textContent = SK.name;
   const pct = skillPct(SK);
   const seg = `<button type="button" class="sk-sel sk-${SK.id}" data-go="#/catalog" aria-label="Đổi khóa học, đang học ${esc(SK.name)}">
@@ -3824,7 +4097,7 @@ function renderHome(){
     <h1>Bạn muốn học nghề gì hôm nay?</h1>
     <p class="muted">Chọn một lộ trình. Mỗi kỹ năng có 4 mô-đun, học từng bài ngắn và lưu tiến độ riêng trên máy này.</p>
   </section>
-  ${missing ? `<div class="card lockcard">${ic('alert')}Không tải được dữ liệu kỹ năng. Hãy đặt <b>da.js</b>, <b>qa.js</b>, <b>excel.js</b>, <b>tester.js</b>, <b>glossary.js</b> cùng thư mục với index.html rồi tải lại trang.</div>` : ''}
+  ${missing ? `<div class="card lockcard">${ic('alert')}Không tải được dữ liệu kỹ năng. Hãy đặt <b>da.js</b>, <b>qa.js</b>, <b>glossary.js</b> và các file khóa học khác cùng thư mục với index.html rồi tải lại trang.</div>` : ''}
   <div class="skills">${SKILL_LIST.map(card).join('')}</div>
   <button type="button" class="rowlink" data-go="#/glossary">
     <span class="ri">${ic('book')}</span>
@@ -4751,6 +5024,7 @@ edgeFix(); syncBars();
 window.__HN = {SKILLS, SKILL_LIST, get S(){ return S; }, save};   // móc cho kiểm thử tự động
 $('#stStreakB').addEventListener('click', () => { const g = S.g; toast(`Chuỗi ${g.streak} ngày, kỷ lục ${g.best}. Đóng băng chuỗi: ${g.freezes}/${FREEZE_MAX}`); });
 $('#stXpB').addEventListener('click', () => { toast(`Tổng ${S.g.xp} XP, hôm nay +${S.g.today.xp} XP`); });
+glassInit();
 lgInit();
 measureHdr();
 route();
