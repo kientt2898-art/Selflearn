@@ -2082,5 +2082,12 @@ route();
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(measureHdr);
 })();
 </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/Selflearn/service-worker.js');
+    });
+  }
+</script>
 </body>
 </html>
