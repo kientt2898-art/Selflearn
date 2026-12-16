@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hoc-nghe-v5';
+const CACHE_NAME = 'hoc-nghe-v5.1';
 const ASSETS_TO_CACHE = [
   '/Selflearn/',
   '/Selflearn/index.html',
