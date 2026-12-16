@@ -3169,7 +3169,7 @@ function glassScan(){
   const mods = new Map();
   GLASS_MAP.forEach(([m, sel]) => document.querySelectorAll(sel).forEach(el => { if (el.closest('.glass-sheet') && !el.matches('.gs-act')) return; const a = mods.get(el) || []; if (m) a.push(m); mods.set(el, a); }));
   mods.forEach((a, el) => glassMark(el, a));
-  setTimeout(glassWatch, 50);
+  glassWatch();
   document.querySelectorAll('.glass').forEach(el => { if (el.__glass && !mods.has(el)) glassUnmark(el); });
 }
 function glassInit(){
@@ -3179,13 +3179,17 @@ function glassInit(){
   glassScan();
 }
 
-/* 120 khung hình/giây: tấm kính nằm ngoài màn hình tạm tắt thấu kính (liquid-glass.js), cuộn tới thì bật lại */
-const glassIO = typeof IntersectionObserver === 'function' ? new IntersectionObserver(es => es.forEach(x => {
-  const el = x.target, v = el.style.backdropFilter;
-  if (!x.isIntersecting){ if (v && v.startsWith('url(')){ el.__lens = v; el.style.backdropFilter = 'none'; el.style.webkitBackdropFilter = 'none'; } }
-  else if (el.__lens){ el.style.backdropFilter = el.__lens; el.style.webkitBackdropFilter = el.__lens; el.__lens = ''; }
-}), {rootMargin: '160px 0px'}) : null;
-function glassWatch(){ if (glassIO) document.querySelectorAll('.glass--lens').forEach(el => { if (!el.__io){ el.__io = 1; glassIO.observe(el); } }); }
+/* 120 khung hình/giây: thấu kính (liquid-glass.js) chỉ giữ ở các phần nổi đứng yên trên màn hình
+   (thanh điều hướng, ô điểm số, nút tròn, bong bóng Bắt đầu, hộp thoại). Các thẻ cuộn theo trang dùng kính nhòe
+   thường của chính CSS kính (lớp không có .glass--lens): phía sau thẻ chỉ là nền chuyển màu mượt, nên mép bẻ cong gần như
+   không nhìn thấy, nhưng bộ lọc thấu kính phải tính lại ở mọi khung hình khi cuộn. */
+const LENS_KEEP = '.nav-in, .stat, .glass--round, .pn-bubble, .dlg-box, .glass-sheet';
+function glassWatch(){
+  document.querySelectorAll('.glass--lens').forEach(el => {
+    if (el.matches(LENS_KEEP)) return;
+    el.classList.remove('glass--lens'); el.style.removeProperty('backdrop-filter'); el.style.removeProperty('-webkit-backdrop-filter');
+  });
+}
 /* ---------- Nhấn giữ (hoặc chuột phải) một mục: làm nhòe cả màn hình + bảng kính trượt lên ---------- */
 function openSheet(title, sub, acts){
   const host = $('#sheetHost');
