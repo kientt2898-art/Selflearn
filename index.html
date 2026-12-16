@@ -1092,6 +1092,11 @@ body[data-skill="tester"], .sk-tester { --sk1: var(--c-rose); --sk1-d: var(--c-r
 .nav-av { width: 30px; }
 .nav button .ni .nav-av { width: 30px; height: auto; }
 
+/* ---------- Tràn viền: vùng an toàn trên/dưới ---------- */
+:root { --sat: max(env(safe-area-inset-top, 0px), var(--sat-fix, 0px)); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px); }
+.topbar { padding-top: calc(var(--space-sm) + var(--sat)); }
+.dlg { padding-top: max(var(--space-md), var(--sat)); padding-bottom: max(var(--space-md), var(--sab)); }
+
 /* =========================================================
    KÍNH LỎNG (giao diện mặc định)
    clear glass, bright refractive rim, very round, blurred-poster backdrop,
@@ -2904,12 +2909,37 @@ function applyTheme(){
   try { Chart && chartReady(); } catch(e){}
   if (typeof navDrop === 'function' && $('#navIn button.on') && applyTheme.last && applyTheme.last !== document.body.dataset.theme){ dropAt = null; renderNav(navActive()); }
   applyTheme.last = document.body.dataset.theme;
+  syncBars();
 }
 const wrongKeys = skillId => Object.keys(S.g.wrong).filter(k => { const L = findLesson(k.split('|')[0]); return L && (!skillId || skillOfLesson(L).id === skillId); });
 
 /* Rung: tắt được trong Cài đặt */
 const buzz = p => { try { if (S.g && S.g.haptics === false) return; navigator.vibrate && navigator.vibrate(p); } catch(e){} };
 document.addEventListener('pointerdown', e => { if (e.target.closest('button, .opt, [data-go], .chip, .seg-b')) buzz(8); }, {passive: true});
+
+/* ---------- Tràn viền (edge-to-edge): thanh trạng thái và thanh điều hướng của điện thoại ----------
+   viewport-fit=cover cho trang vẽ dưới thanh trạng thái; mọi phần dính mép dùng --sat/--sab (= env(safe-area-inset-*)).
+   Màu thanh trạng thái (theme-color) và nền html luôn khớp màu nền của giao diện đang dùng. */
+function syncBars(){
+  const paper = getComputedStyle(document.body).getPropertyValue('--color-paper').trim();
+  if (!paper) return;
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1; const cx = cv.getContext('2d');
+  cx.fillStyle = '#000'; cx.fillStyle = paper; cx.fillRect(0, 0, 1, 1); const n = [...cx.getImageData(0, 0, 1, 1).data].slice(0, 3);
+  const hex = '#' + n.map(v => v.toString(16).padStart(2, '0')).join('');
+  document.documentElement.style.backgroundColor = hex;
+  let m = document.querySelector('meta[name="theme-color"]'); if (!m){ m = document.createElement('meta'); m.name = 'theme-color'; document.head.appendChild(m); }
+  m.content = hex;
+}
+/* Một số WebView Android cũ vẽ tràn viền nhưng báo env(safe-area-inset-top) = 0: đo và bù chiều cao thanh trạng thái */
+function edgeFix(){
+  const root = document.documentElement, probe = document.createElement('i');
+  probe.style.cssText = 'position:fixed;top:0;height:env(safe-area-inset-top,0px);width:0;visibility:hidden';
+  document.body.appendChild(probe); const envTop = probe.getBoundingClientRect().height; probe.remove();
+  const android = /Android/i.test(navigator.userAgent), app = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches;
+  const fullH = Math.abs(innerHeight - screen.height) < 4;
+  root.style.setProperty('--sat-fix', android && app && !envTop && fullH ? '28px' : '0px');
+}
+addEventListener('resize', () => { edgeFix(); measureHdr(); });
 
 /* ---------- Linh vật: quyển sách mang logo Học Nghề ---------- */
 function mascotSVG(state = '', cls = ''){
@@ -4629,6 +4659,7 @@ async function copyText(t, ta){
   try { ta.style.display=''; ta.focus(); ta.select(); ta.setSelectionRange(0, t.length); return document.execCommand('copy'); } catch(e){ return false; }
 }
 gInit(); applyTheme();
+edgeFix(); syncBars();
 window.__HN = {SKILLS, SKILL_LIST, get S(){ return S; }, save};   // móc cho kiểm thử tự động
 $('#stStreakB').addEventListener('click', () => { const g = S.g; toast(`Chuỗi ${g.streak} ngày, kỷ lục ${g.best}. Đóng băng chuỗi: ${g.freezes}/${FREEZE_MAX}`); });
 $('#stXpB').addEventListener('click', () => { toast(`Tổng ${S.g.xp} XP, hôm nay +${S.g.today.xp} XP`); });
