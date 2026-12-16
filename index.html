@@ -177,6 +177,94 @@ body.in-lesson .actionbar{display:block}
 .fade{animation:fade .25s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (min-width:600px){h1{font-size:28px}.chart-box{height:300px}}
+
+/* ---------- Thuật ngữ viết tắt ---------- */
+.term{border-bottom:1.5px dotted color-mix(in srgb,var(--acc) 80%,transparent);cursor:help;font-weight:inherit;color:inherit;padding:0 1px}
+.term:active{background:color-mix(in srgb,var(--acc) 20%,transparent);border-radius:4px}
+.paren{color:var(--muted);font-weight:400}
+.tip{position:fixed;z-index:200;max-width:min(320px,calc(100vw - 24px));background:#202b52;color:var(--text);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);
+  border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.5;box-shadow:0 12px 32px rgba(0,0,0,.45);display:none}
+.tip.show{display:block;animation:fade .15s ease}
+.tip .tt{font-weight:800;color:var(--acc);font-size:15px}
+.tip .te{color:var(--muted);font-size:12.5px;font-style:italic}
+.gloss dt{font-weight:800;color:var(--acc);margin-top:8px}
+.gloss dd{margin:0 0 0 0;font-size:14.5px}
+.gloss dd i{color:var(--muted)}
+
+/* ---------- Màn hình làm bài kiểu Duolingo ---------- */
+body.in-quiz{overflow:hidden}
+body.in-quiz .topbar,body.in-quiz .nav,body.in-quiz .actionbar{display:none!important}
+body.in-quiz main{padding:0}
+.qz{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;
+  padding:calc(8px + var(--sat)) var(--sar) 0 var(--sal)}
+.qz-top{flex:none;display:flex;align-items:center;gap:12px;padding:6px 14px 8px;max-width:720px;width:100%;margin:0 auto}
+.qz-x{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:18px;flex:none;display:grid;place-items:center}
+.qz-bar{flex:1;height:14px;border-radius:99px;background:var(--card2);overflow:hidden}
+.qz-bar>i{display:block;height:100%;background:var(--ok);border-radius:99px;transition:width .4s;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)}
+.qz.review .qz-bar>i{background:var(--warn)}
+.qz-count{font-weight:800;font-size:15px;min-width:48px;text-align:right;font-variant-numeric:tabular-nums}
+.qz-mode{max-width:720px;width:100%;margin:-2px auto 6px;padding:0 14px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.qz.review .qz-mode{color:var(--warn)}
+/* Bảng/biểu đồ ghim */
+.pin{flex:none;max-width:720px;width:calc(100% - 24px);margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pin-h{display:flex;align-items:center;gap:6px;padding:6px;border-bottom:1px solid var(--line);flex:none}
+.pin-tabs{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}.pin-tabs::-webkit-scrollbar{display:none}
+.pin.collapsed .pin-h{border-bottom:0}
+.pin-tab{flex:none;border:0;background:none;padding:7px 8px;border-radius:10px;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.pin-tab.on{background:var(--card2);color:var(--text)}
+.pin-tg{flex:none;border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:6px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pin-b{overflow:auto;max-height:min(30dvh,280px);padding:10px 12px;font-size:14px;-webkit-overflow-scrolling:touch}
+.pin.collapsed .pin-b{display:none}
+.pin-b p{margin-bottom:8px}
+.pin-b .tbl-wrap{margin:6px 0}
+.pin-b table{font-size:12.5px}
+.pin-b th,.pin-b td{padding:6px 8px}
+.pin-b .chart-box{height:min(26dvh,240px);margin:0}
+/* Vùng câu hỏi */
+.qz-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 14px 20px}
+.qz-in{max-width:720px;margin:0 auto}
+.qz-q{font-size:18px;font-weight:700;line-height:1.45;margin:2px 0 14px}
+.qz .opt{font-size:15.5px;min-height:52px;border:2px solid var(--line);background:var(--card);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.qz .opt:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.35)}
+.qz .opt.sel{border-color:var(--m3);background:rgba(56,189,248,.12)}
+.qz .opt.sel .k{background:var(--m3);color:#04121c}
+.qz .opt.right{border-color:var(--ok);background:rgba(34,197,94,.14)}
+.qz .opt.wrong{border-color:var(--bad);background:rgba(244,63,94,.13)}
+.qz-foot{flex:none;border-top:1px solid var(--line);padding:12px calc(14px) calc(12px + var(--sab))}
+.qz-foot .btn{max-width:720px;margin:0 auto;display:flex}
+.btn.chk{background:var(--ok);color:#052e12;box-shadow:0 4px 0 #15803d;text-transform:uppercase;letter-spacing:.04em}
+.btn.chk:disabled{background:var(--card2);color:var(--dim);box-shadow:none;opacity:1}
+/* Thanh trượt kết quả */
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateY(110%);transition:transform .32s cubic-bezier(.2,.9,.3,1.1);
+  padding:16px calc(16px + var(--sar)) calc(14px + var(--sab)) calc(16px + var(--sal));border-radius:22px 22px 0 0;max-height:72dvh;display:flex;flex-direction:column}
+.sheet.show{transform:translateY(0)}
+.sheet.ok{background:#0f2e1f;border-top:2px solid var(--ok)}
+.sheet.bad{background:#36121c;border-top:2px solid var(--bad)}
+.sheet-in{max-width:720px;width:100%;margin:0 auto;display:flex;flex-direction:column;min-height:0}
+.sheet-t{font-size:21px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.sheet.ok .sheet-t{color:#4ade80}.sheet.bad .sheet-t{color:#fb7185}
+.sheet-t .ico{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;flex:none}
+.sheet.ok .ico{background:var(--ok);color:#052e12}.sheet.bad .ico{background:var(--bad);color:#fff}
+.sheet-ans{font-weight:700;margin-bottom:6px;font-size:15px}
+.sheet.bad .sheet-ans{color:#fecdd3}
+.sheet-e{overflow-y:auto;font-size:15px;line-height:1.55;color:#e2e8f0;margin-bottom:12px;min-height:0;-webkit-overflow-scrolling:touch}
+.sheet .btn{width:100%;flex:none;text-transform:uppercase;letter-spacing:.04em}
+.sheet.ok .btn{background:var(--ok);color:#052e12;box-shadow:0 4px 0 #15803d}
+.sheet.bad .btn{background:var(--bad);color:#fff;box-shadow:0 4px 0 #9f1239}
+/* Màn hình kết thúc */
+.qz-end{text-align:center;padding-top:10px}
+.qz-end .trophy{font-size:64px;line-height:1.1;margin:10px 0}
+.qz-end .big{font-size:48px;font-weight:800;line-height:1}
+.qz-end .btns{display:grid;gap:10px;margin-top:18px}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 4px}
+.statrow .stat b{font-size:22px}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .45s ease}
+@keyframes shake{10%,90%{transform:translateX(-2px)}30%,70%{transform:translateX(5px)}50%{transform:translateX(-5px)}}
+.shake{animation:shake .4s}
+.review-list .q{scroll-margin-top:0}
+details.rv summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.rv summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
@@ -197,6 +285,7 @@ body.in-lesson .actionbar{display:block}
 
 <nav class="nav" id="nav"><div class="nav-in" id="navIn"></div></nav>
 <div class="toast" id="toast"></div>
+<div class="tip" id="tip" role="tooltip"></div>
 <script>
 /* =========================================================
    NỘI DUNG HỌC – Mô-đun 1: Tư duy phân tích & Thống kê cơ bản
@@ -267,7 +356,7 @@ sections:[
 caseStudy:`
 <p><b>Tình huống:</b> Bạn là DA của chuỗi <b>"Trà Sữa Nhà Làm"</b>. Giám đốc nhắn: <i>"Doanh thu tháng 3 tụt mạnh, em xem giúp anh!"</i>. Bạn lấy được bảng dữ liệu sau:</p>
 <div class="tbl-wrap"><table>
-<tr><th>Chi nhánh</th><th class="num">Đơn T2</th><th class="num">Đơn T3</th><th class="num">AOV T2</th><th class="num">AOV T3</th></tr>
+<tr><th>Chi nhánh</th><th class="num">Số đơn tháng 2</th><th class="num">Số đơn tháng 3</th><th class="num">AOV tháng 2</th><th class="num">AOV tháng 3</th></tr>
 <tr><td>A – Quận 1</td><td class="num">4.000</td><td class="num">4.000</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
 <tr><td>B – Quận 3</td><td class="num">4.000</td><td class="num">3.900</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
 <tr><td>C – Thủ Đức</td><td class="num">4.000</td><td class="num hl-bad">2.300</td><td class="num">50.000đ</td><td class="num">50.000đ</td></tr>
@@ -492,7 +581,7 @@ sections:[
 <div class="formula">(100×200 + 300×100) / 400 = 50.000 / 400 = 125k</div>
 <div class="note warn">⚠️ Lấy "trung bình của các trung bình" là lỗi rất phổ biến trong báo cáo!</div>`},
 {ic:'📊', h:'Biểu đồ minh hoạ: 1 ngoại lai kéo lệch trung bình', chart:'l3', html:`
-<p>Lương (triệu đồng/tháng) của 9 nhân viên một startup, trong đó có CEO. Đường cam là trung bình, đường xanh là trung vị:</p>`, after:`<p class="chart-cap">Chỉ 1 người lương 75 triệu đã kéo trung bình lên 18 triệu, trong khi 8/9 người nhận ≤ 15 triệu</p>`},
+<p>Lương (triệu đồng/tháng) của 9 nhân viên một startup, trong đó có CEO. Đường cam là trung bình, đường xanh là trung vị:</p>`, after:`<p class="chart-cap">Chỉ 1 người lương 75 triệu đã kéo trung bình lên 18 triệu, trong khi 8/9 người nhận ≤ 15 triệu (NV = Nhân viên)</p>`},
 {ic:'🧮', h:'Tự thực hành: máy tính thống kê', calc:true, html:`
 <p>Nhập dãy số cách nhau bởi dấu phẩy hoặc khoảng trắng. Thử thêm một số rất lớn để xem trung bình thay đổi ra sao!</p>`}
 ],
@@ -502,7 +591,7 @@ caseStudy:`
 <tr><th>Nhân sự</th><th>NV1</th><th>NV2</th><th>NV3</th><th>NV4</th><th>NV5</th><th>NV6</th><th>NV7</th><th>NV8</th><th>CEO</th></tr>
 <tr><td>Lương</td><td class="num">8</td><td class="num">9</td><td class="num">10</td><td class="num">10</td><td class="num">10</td><td class="num">12</td><td class="num">13</td><td class="num">15</td><td class="num hl-bad">75</td></tr>
 </table></div>
-<p class="small muted">Dữ liệu đã được sắp xếp tăng dần. Tổng quỹ lương = 162 triệu.</p>`,
+<p class="small muted">NV = Nhân viên. Dữ liệu đã được sắp xếp tăng dần. Tổng quỹ lương = 162 triệu.</p>`,
 questions:[
 {q:'Lương trung bình (mean) của 9 người là bao nhiêu?',
  o:['10 triệu','15 triệu','18 triệu','20 triệu'],
@@ -710,7 +799,7 @@ sections:[
 <p>Muốn chứng minh <b>nhân quả</b>, cách đáng tin nhất là <b>thí nghiệm có đối chứng ngẫu nhiên</b>, trong kinh doanh gọi là <b>A/B testing</b>.</p>
 <div class="note warn">⚠️ Cẩn thận khi <b>ngoại suy</b>: đường xu hướng chỉ đáng tin trong phạm vi dữ liệu đã quan sát.</div>`},
 {ic:'📈', h:'Biểu đồ minh hoạ: chi phí quảng cáo và doanh thu', chart:'l5', html:`
-<p>Dữ liệu 8 tuần của một shop online. Mỗi chấm là một tuần; đường cam là xu hướng <span class="mono">y = 3,5x + 25</span>:</p>`, after:`<p class="chart-cap">Trục ngang: chi phí quảng cáo (triệu đ). Trục dọc: doanh thu (triệu đ)</p>`},
+<p>Dữ liệu 8 tuần của một shop online. Mỗi chấm là một tuần; đường cam là xu hướng <span class="mono">y = 3,5x + 25</span>:</p>`, after:`<p class="chart-cap">Trục ngang: chi phí quảng cáo (triệu đồng). Trục dọc: doanh thu (triệu đồng)</p>`},
 {ic:'🎲', h:'Xác suất & tỉ lệ chuyển đổi', html:`
 <ul>
 <li><b>Xác suất</b> = số trường hợp thuận lợi / tổng số trường hợp (0 đến 1, hay 0–100%).</li>
@@ -810,7 +899,8 @@ questions:[
 </script>
 <script>
 /* =========================================================
-   ỨNG DỤNG: điều hướng, lưu tiến độ, chấm điểm, biểu đồ, SQL
+   ỨNG DỤNG: điều hướng, lưu tiến độ, thuật ngữ, làm bài kiểu Duolingo,
+   biểu đồ (Chart.js), SQL (sql.js)
    ========================================================= */
 (function(){
 'use strict';
@@ -821,6 +911,123 @@ const $ = (s, r=document) => r.querySelector(s);
 const app = $('#app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+/* =========================================================
+   TỪ ĐIỂN THUẬT NGỮ VIẾT TẮT
+   Mọi từ trong danh sách tự động được gạch chân chấm, bấm vào sẽ hiện chú thích.
+   Lần xuất hiện đầu tiên trong phần lý thuyết có thêm nghĩa trong ngoặc đơn.
+   ========================================================= */
+const GLOSSARY = {
+  'AOV':    {full:'Average Order Value', vi:'Giá trị trung bình mỗi đơn hàng', note:'AOV = Doanh thu ÷ Số đơn. Ví dụ 600 triệu ÷ 12.000 đơn = 50.000đ/đơn.'},
+  'KPI':    {full:'Key Performance Indicator', vi:'Chỉ số đo lường hiệu quả chính', note:'Con số quan trọng nhất dùng để theo dõi một mục tiêu, ví dụ "số đơn mỗi ngày".'},
+  'DA':     {full:'Data Analyst', vi:'Chuyên viên phân tích dữ liệu', note:'Người biến dữ liệu thô thành thông tin giúp ra quyết định.'},
+  'SMART':  {full:'Specific – Measurable – Action-oriented – Relevant – Time-bound', vi:'Bộ 5 tiêu chí của một câu hỏi/mục tiêu tốt', note:'Cụ thể, Đo được, Hướng hành động, Liên quan, Có thời hạn.'},
+  'NOIR':   {full:'Nominal – Ordinal – Interval – Ratio', vi:'4 thang đo dữ liệu', note:'Định danh, Thứ bậc, Khoảng, Tỉ lệ.'},
+  'SD':     {full:'Standard Deviation', vi:'Độ lệch chuẩn', note:'Cho biết dữ liệu "trải rộng" bao xa quanh giá trị trung bình. SD càng nhỏ, dữ liệu càng ổn định.'},
+  'IQR':    {full:'Interquartile Range', vi:'Khoảng tứ phân vị', note:'IQR = Q3 − Q1, độ rộng của 50% dữ liệu nằm ở giữa.'},
+  'CV':     {full:'Coefficient of Variation', vi:'Hệ số biến thiên', note:'CV = SD ÷ Trung bình. Dùng so sánh độ biến động giữa các nhóm có quy mô khác nhau.'},
+  'CR':     {full:'Conversion Rate', vi:'Tỉ lệ chuyển đổi', note:'CR = Số người mua ÷ Số lượt truy cập. Ví dụ 200 ÷ 5.000 = 4%.'},
+  'CTR':    {full:'Click-Through Rate', vi:'Tỉ lệ nhấp', note:'CTR = Số lượt nhấp ÷ Số lượt hiển thị quảng cáo.'},
+  'ROI':    {full:'Return on Investment', vi:'Tỉ suất hoàn vốn', note:'ROI = (Lợi nhuận thu về − Chi phí) ÷ Chi phí.'},
+  'MoM':    {full:'Month over Month', vi:'So với tháng trước', note:'Ví dụ: doanh thu tháng 3 giảm 15% MoM = giảm 15% so với tháng 2.'},
+  'YoY':    {full:'Year over Year', vi:'So với cùng kỳ năm trước', note:'Ví dụ: tháng 3/2026 so với tháng 3/2025.'},
+  'Q1':     {full:'Quartile 1', vi:'Tứ phân vị thứ nhất', note:'Mốc mà 25% dữ liệu nhỏ hơn nó.'},
+  'Q2':     {full:'Quartile 2', vi:'Tứ phân vị thứ hai = Trung vị', note:'Mốc mà 50% dữ liệu nhỏ hơn nó.'},
+  'Q3':     {full:'Quartile 3', vi:'Tứ phân vị thứ ba', note:'Mốc mà 75% dữ liệu nhỏ hơn nó.'},
+  'QC':     {full:'Quảng cáo', vi:'Quảng cáo', note:'Chi phí QC = tiền chi cho quảng cáo.'},
+  'TB':     {full:'Trung bình', vi:'Trung bình', note:'Viết tắt hay gặp trong báo cáo tiếng Việt.'},
+  'KH':     {full:'Khách hàng', vi:'Khách hàng', note:'Mã KH = mã định danh của từng khách hàng.'},
+  'NV':     {full:'Nhân viên', vi:'Nhân viên', note:'NV1, NV2… là nhân viên số 1, số 2…'},
+  'CEO':    {full:'Chief Executive Officer', vi:'Giám đốc điều hành', note:'Người đứng đầu công ty.'},
+  'VIP':    {full:'Very Important Person', vi:'Khách hàng quan trọng', note:'Thường là khách chi tiêu nhiều.'},
+  'SQL':    {full:'Structured Query Language', vi:'Ngôn ngữ truy vấn cơ sở dữ liệu', note:'Dùng để lấy, lọc, tổng hợp dữ liệu từ các bảng.'},
+  'A/B':    {full:'A/B testing', vi:'Thử nghiệm so sánh 2 phiên bản', note:'Chia khách ngẫu nhiên thành nhóm A (bản cũ) và B (bản mới) rồi so sánh kết quả.'},
+  'p-value':{full:'Probability value', vi:'Giá trị p (xác suất thấy kết quả do ngẫu nhiên)', note:'Nếu thực sự không có khác biệt, p là khả năng vẫn thấy chênh lệch lớn như vậy chỉ do may rủi. p < 0,05 → có ý nghĩa thống kê.'},
+  'z-score':{full:'Standard score', vi:'Điểm chuẩn hoá z', note:'z = (giá trị − trung bình) ÷ SD: cách trung bình bao nhiêu lần độ lệch chuẩn.'},
+  'Mean':   {full:'Mean', vi:'Trung bình cộng', note:'Tổng các giá trị chia cho số lượng.'},
+  'Median': {full:'Median', vi:'Trung vị', note:'Giá trị đứng giữa sau khi sắp xếp tăng dần.'},
+  'Mode':   {full:'Mode', vi:'Yếu vị – giá trị xuất hiện nhiều nhất', note:'Dùng được cho cả dữ liệu chữ (size áo, màu sắc).'},
+  'Range':  {full:'Range', vi:'Khoảng biến thiên', note:'Range = Lớn nhất − Nhỏ nhất.'},
+  'Metric': {full:'Metric', vi:'Chỉ số', note:'Thứ đo được, tính toán được: doanh thu, số đơn…'},
+  'Dimension':{full:'Dimension', vi:'Chiều (góc nhìn để chia nhỏ dữ liệu)', note:'Ví dụ: chi nhánh, tháng, kênh bán.'}
+};
+// Biến thể chữ thường của thuật ngữ tiếng Anh
+const ALIAS = {'mean':'Mean','median':'Median','mode':'Mode'};
+const TERM_RE = (() => {
+  const keys = [...Object.keys(GLOSSARY), ...Object.keys(ALIAS)].sort((a,b) => b.length - a.length)
+    .map(k => k.replace(/[.*+?^${}()|[\]\\\/-]/g, '\\$&'));
+  return new RegExp('(^|[^A-Za-z0-9_À-ỹ])(' + keys.join('|') + ')(?![A-Za-z0-9_À-ỹ])', 'g');
+})();
+const termKey = w => ALIAS[w] || w;
+
+/** Gắn chú thích cho từ viết tắt trong một đoạn HTML.
+ *  opts.seen: Set các thuật ngữ đã giải thích bằng ngoặc đơn (chỉ làm lần đầu). */
+function gloss(html, opts={}){
+  const seen = opts.seen;
+  let inTable = 0, inFormula = false;
+  return String(html).split(/(<[^>]+>)/).map(seg => {
+    if (seg.startsWith('<')){
+      if (/^<table/i.test(seg)) inTable++;
+      else if (/^<\/table/i.test(seg)) inTable--;
+      else if (/^<div class="formula/.test(seg)) inFormula = true;
+      else if (inFormula && /^<\/div/.test(seg)) inFormula = false;
+      return seg;
+    }
+    const low = seg.toLowerCase();
+    return seg.replace(TERM_RE, (m, pre, w) => {
+      const k = termKey(w), g = GLOSSARY[k];
+      let out = `${pre}<span class="term" data-term="${esc(k)}" tabindex="0">${w}</span>`;
+      if (seen && !seen.has(k) && !inTable && !inFormula){
+        seen.add(k);
+        if (!low.includes(g.vi.toLowerCase()) && g.vi !== w)
+          out += ` <span class="paren">(${esc(g.vi)})</span>`;
+      }
+      return out;
+    });
+  }).join('');
+}
+function termsIn(text){
+  const found = new Set(); let m; TERM_RE.lastIndex = 0;
+  const plain = String(text).replace(/<[^>]+>/g, ' ');
+  while ((m = TERM_RE.exec(plain))) found.add(termKey(m[2]));
+  return [...found];
+}
+function lessonTerms(L){
+  const all = L.sections.map(s => s.html + (s.after||'') + s.h).join(' ') + L.caseStudy +
+    L.questions.map(q => q.q + q.o.join(' ') + q.e).join(' ');
+  return termsIn(all);
+}
+function glossaryHTML(keys){
+  if (!keys.length) return '<p class="muted small">Bài này không có từ viết tắt.</p>';
+  return `<dl class="gloss" style="margin:0">${keys.map(k => { const g = GLOSSARY[k];
+    return `<dt>${esc(k)}${g.full!==g.vi && g.full!==k ? ` <span class="te" style="font-weight:400">· ${esc(g.full)}</span>`:''}</dt>
+            <dd>${esc(g.vi)}. <i>${esc(g.note)}</i></dd>`; }).join('')}</dl>`;
+}
+// Khung chú thích khi bấm vào thuật ngữ
+const tip = $('#tip');
+function showTip(el){
+  const g = GLOSSARY[el.dataset.term]; if (!g) return;
+  tip.innerHTML = `<div class="tt">${esc(el.dataset.term)}</div>${g.full!==g.vi && g.full!==el.dataset.term ? `<div class="te">${esc(g.full)}</div>`:''}
+    <div><b>${esc(g.vi)}</b></div><div class="small muted" style="margin-top:2px">${esc(g.note)}</div>`;
+  tip.classList.add('show');
+  const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  let left = Math.min(Math.max(12, r.left + r.width/2 - w/2), vw - w - 12);
+  let top = r.bottom + 8; if (top + h > vh - 12) top = Math.max(12, r.top - h - 8);
+  tip.style.left = left + 'px'; tip.style.top = top + 'px';
+}
+function hideTip(){ tip.classList.remove('show'); }
+document.addEventListener('click', e => {
+  const t = e.target.closest('.term');
+  if (t){
+    showTip(t);
+    // Trong nút đáp án: vẫn cho phép chọn đáp án đồng thời hiện chú thích
+    if (!t.closest('button.opt')){ e.preventDefault(); e.stopPropagation(); }
+    return;
+  }
+  if (!e.target.closest('#tip')) hideTip();
+}, true);
+document.addEventListener('scroll', hideTip, true);
+
 /* ---------- Lưu trữ ---------- */
 let S = load();
 function load(){
@@ -829,10 +1036,22 @@ function load(){
 }
 function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch(e){} }
 function ls(id){
-  const L = LESSONS.find(x => x.id === id);
-  if (!S.lessons[id]) S.lessons[id] = {ans: Array(L.questions.length).fill(null), sub:false, best:0, done:false, score:0};
-  return S.lessons[id];
+  const L = LESSONS.find(x => x.id === id), n = L.questions.length;
+  let st = S.lessons[id];
+  if (!st) st = S.lessons[id] = {ans:Array(n).fill(null), phase:'idle', cur:0, queue:[], qpos:0, score:0, best:0, done:false};
+  if (!st.phase){ // chuyển dữ liệu từ phiên bản cũ (làm bài dạng cuộn dài)
+    if (st.sub) st.phase = 'end';
+    else if (st.ans.some(a => a!==null)){ st.phase = 'main'; }
+    else st.phase = 'idle';
+    st.cur = st.ans.findIndex(a => a===null); if (st.cur < 0) st.cur = n;
+    if (st.phase==='main' && st.cur >= n) st.phase = 'end';
+    st.queue = []; st.qpos = 0; delete st.sub;
+    if (st.phase==='end') st.score = scoreOf(L, st);
+  }
+  return st;
 }
+const scoreOf = (L, st) => L.questions.reduce((s,q,i) => s + (st.ans[i]===q.a ? 1 : 0), 0);
+const wrongOf = (L, st) => L.questions.map((q,i) => st.ans[i]!==q.a ? i : -1).filter(i => i>=0);
 
 /* ---------- Tiện ích ---------- */
 let toastT;
@@ -843,6 +1062,16 @@ function updateHeader(){
   const pct = Math.round(done / all * 100);
   $('#progBar').style.width = pct + '%';
   $('#progText').textContent = `${done}/${all} bài · ${pct}%`;
+}
+const buzz = p => { try { navigator.vibrate && navigator.vibrate(p); } catch(e){} };
+
+/* Xáo trộn cố định thứ tự đáp án (để vị trí đáp án đúng phân bố đều, không đổi giữa các lần mở) */
+function order(lid, qi, n){
+  let h = 2166136261; const str = 's23' + lid + ':' + qi;
+  for (let k=0;k<str.length;k++){ h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); }
+  const a = [...Array(n).keys()];
+  for (let k=n-1;k>0;k--){ h = Math.imul(h ^ (h>>>15), 2246822507) >>> 0; const j = h % (k+1); [a[k],a[j]] = [a[j],a[k]]; }
+  return a;
 }
 
 /* ---------- Thanh điều hướng 4 mô-đun ---------- */
@@ -862,15 +1091,18 @@ document.addEventListener('click', e => {
 let charts = [];
 function destroyCharts(){ charts.forEach(c => { try{c.destroy()}catch(e){} }); charts = []; }
 function route(){
-  destroyCharts();
+  destroyCharts(); hideTip();
   const parts = (location.hash || '#/m1').replace(/^#\//,'').split('/');
   const mod = MODULES.find(m => m.id === parts[0]) || MODULES[0];
   setAccent(mod.color);
   renderNav(mod.id);
-  document.body.classList.remove('in-lesson');
+  document.body.classList.remove('in-lesson','in-quiz');
   if (parts[1]){
     const L = LESSONS.find(l => l.id === parts[1]);
-    if (L){ renderLesson(L); window.scrollTo(0,0); updateHeader(); return; }
+    if (L && parts[2]==='quiz'){ renderQuiz(L); updateHeader(); return; }
+    if (L){ renderLesson(L); window.scrollTo(0, parts[2]==='result' ? 0 : 0); updateHeader();
+      if (parts[2]==='result') setTimeout(()=>{ const el=$('#practice'); el && el.scrollIntoView({block:'start'}); }, 60);
+      return; }
   }
   if (mod.locked) renderLocked(mod); else renderModule(mod);
   window.scrollTo(0,0);
@@ -895,17 +1127,17 @@ function renderModule(m){
     </div>
   </section>
   ${list.map(l => {
-    const st = ls(l.id);
-    const status = st.done ? `✓ Đã hoàn thành · Điểm cao nhất ${st.best}/20`
-                 : st.sub ? `Điểm cao nhất ${st.best}/20 · cần ${PASS}/20 để đạt`
-                 : st.ans.some(a => a!==null) ? `Đang làm · ${st.ans.filter(a=>a!==null).length}/20 câu`
-                 : `${l.time} · 20 câu tình huống`;
+    const st = ls(l.id), n = l.questions.length;
+    const status = st.done ? `✓ Đã hoàn thành · Điểm cao nhất ${st.best}/${n}`
+                 : st.phase==='end' ? `Điểm cao nhất ${st.best}/${n} · cần ${PASS}/${n} để đạt`
+                 : st.phase==='main' ? `Đang làm · câu ${Math.min(st.cur+1,n)}/${n}`
+                 : `${l.time} · ${n} câu tình huống`;
     return `<button class="lesson-item fade ${st.done?'done':''}" data-go="#/${m.id}/${l.id}">
       <div class="num">${st.done ? '✓' : l.no}</div>
       <div class="meta"><b>${esc(l.title)}</b><span>${status}</span></div>
       <div class="chev">›</div></button>`;
   }).join('')}
-  <div class="card small muted fade">💡 <b>Cách học hiệu quả:</b> đọc lý thuyết → xem biểu đồ minh hoạ → làm 20 câu tình huống → đọc kỹ giải thích ở cả câu sai lẫn câu đúng. Đạt từ ${PASS}/20 câu là hoàn thành bài. Tiến độ được tự động lưu trên máy.</div>`;
+  <div class="card small muted fade">💡 <b>Cách học hiệu quả:</b> đọc lý thuyết → xem biểu đồ minh hoạ → làm 20 câu tình huống (mỗi màn hình 1 câu, chấm ngay) → ôn lại các câu sai. Đạt từ ${PASS}/20 câu là hoàn thành bài. Từ có <span class="term" data-term="KPI" tabindex="0">gạch chân chấm</span> là từ viết tắt, bấm vào để xem nghĩa. Tiến độ được tự động lưu trên máy.</div>`;
 }
 
 /* ---------- Trang mô-đun khoá ---------- */
@@ -916,11 +1148,11 @@ function renderLocked(m){
     <div class="locked-ic">🔒</div>
     <div class="kicker" style="margin-top:8px">Sắp mở khóa</div>
     <h1>${m.icon} ${esc(m.name)}</h1>
-    <p class="muted">${esc(m.desc)}</p>
+    <p class="muted">${gloss(esc(m.desc))}</p>
   </section>
   <section class="card fade">
     <h2>🗺️ Lộ trình dự kiến</h2>
-    <ol class="road">${m.road.map(r => `<li>${esc(r)}</li>`).join('')}</ol>
+    <ol class="road">${m.road.map(r => `<li>${gloss(esc(r))}</li>`).join('')}</ol>
     <p class="small muted">Nội dung mô-đun này sẽ được nạp ở các bước tiếp theo.</p>
   </section>
   ${m.id==='m3' ? sqlPlaygroundHTML() : ''}
@@ -931,160 +1163,301 @@ function renderLocked(m){
   if (m.id==='m4') drawM4Demo();
 }
 
-/* ---------- Trang bài học ---------- */
+/* ---------- Trang bài học (lý thuyết + khu luyện tập) ---------- */
 function renderLesson(L){
-  const st = ls(L.id);
+  const st = ls(L.id), n = L.questions.length;
   const mod = MODULES.find(m => m.id === L.module);
   document.body.classList.add('in-lesson');
   $('#subtitle').textContent = `Bài ${L.no} · ${mod.name}`;
+  const seen = new Set();
   const secs = L.sections.map((s,i) => `
     <section class="card sec fade" id="s${i}">
-      <h2><span class="ic">${s.ic}</span><span>${esc(s.h)}</span></h2>
-      ${s.html}
-      ${s.chart ? `<div class="chart-box"><canvas id="cv-${s.chart}"></canvas></div>${s.after||''}` : ''}
+      <h2><span class="ic">${s.ic}</span><span>${gloss(esc(s.h))}</span></h2>
+      ${gloss(s.html, {seen})}
+      ${s.chart ? `<div class="chart-box"><canvas id="cv-${s.chart}"></canvas></div>${gloss(s.after||'')}` : ''}
       ${s.calc ? calcHTML() : ''}
     </section>`).join('');
+  const terms = lessonTerms(L);
   const toc = L.sections.map((s,i) => `<a href="#" data-jump="s${i}">${s.ic} ${esc(s.h.split(':')[0])}</a>`).join('')
-            + `<a href="#" data-jump="quiz">📝 Bài tập</a>`;
-  const qs = L.questions.map((q,i) => `
-    <div class="q" id="q${i}" data-i="${i}">
-      <div class="qn"><span>Câu ${i+1}/${L.questions.length}</span><span class="qs"></span></div>
-      <div class="qt">${q.q}</div>
-      ${order(L.id,i,q.o.length).map((j,pos) => `<button class="opt" data-q="${i}" data-o="${j}"><span class="k">${'ABCD'[pos]}</span><span>${q.o[j]}</span></button>`).join('')}
-      <div class="exp"></div>
-    </div>`).join('');
-  const idx = LESSONS.indexOf(L), next = LESSONS[idx+1];
+            + `<a href="#" data-jump="terms">📖 Thuật ngữ</a><a href="#" data-jump="practice">📝 Bài tập</a>`;
   app.innerHTML = `
     <div class="lesson-head"><button class="back" data-go="#/${L.module}">‹ Mô-đun</button>
       <span class="pill">${L.time}</span>${st.done?'<span class="pill ok">✓ Đã đạt</span>':''}</div>
     <section class="card hero fade">
       <div class="kicker">Bài ${L.no}</div>
       <h1>${esc(L.title)}</h1>
-      <p class="muted" style="margin:0">${esc(L.summary)}</p>
+      <p class="muted" style="margin:0">${gloss(esc(L.summary))}</p>
     </section>
     <nav class="toc">${toc}</nav>
     ${secs}
-    <section id="quiz" class="fade">
-      <div class="card case">
-        <div class="kicker">📝 Case Study · 20 câu · chấm tự động</div>
-        <h2 style="margin-top:6px">Bài tập tình huống</h2>
-        ${L.caseStudy}
-      </div>
-      <div id="scoreCard"></div>
-      ${qs}
-      <div id="endCard"></div>
-    </section>`;
-  // nút mục lục
+    <section class="card sec fade" id="terms">
+      <h2><span class="ic">📖</span><span>Từ viết tắt trong bài</span></h2>
+      ${glossaryHTML(terms)}
+    </section>
+    <section id="practice" class="fade">${practiceHTML(L)}</section>`;
   app.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault(); const el = document.getElementById(a.dataset.jump);
     if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
   }));
-  // chọn đáp án
-  app.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
-    if (st.sub) return;
-    const qi = +b.dataset.q, oi = +b.dataset.o;
-    st.ans[qi] = oi; save();
-    const box = document.getElementById('q'+qi);
-    box.classList.remove('miss');
-    box.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', +x.dataset.o === oi));
-    updateBar(L);
-  }));
-  // khôi phục lựa chọn đã lưu
-  st.ans.forEach((a,i) => { if (a!==null){ const b = app.querySelector(`.opt[data-q="${i}"][data-o="${a}"]`); if (b) b.classList.add('sel'); } });
-  if (st.sub) grade(L, false);
+  bindPractice(L);
   updateBar(L);
-  // biểu đồ & công cụ
   L.sections.forEach(s => { if (s.chart && CHARTS[s.chart]) CHARTS[s.chart](); });
   if (L.sections.some(s => s.calc)) initCalc();
 }
 
+function practiceHTML(L){
+  const st = ls(L.id), n = L.questions.length;
+  const wrong = st.phase==='end' ? wrongOf(L, st) : [];
+  let head;
+  if (st.phase==='end'){
+    const ok = st.score >= PASS;
+    head = `<div class="kicker">📝 Kết quả bài tập</div>
+      <div class="big" style="font-size:40px;font-weight:800;color:${ok?'var(--ok)':'var(--warn)'};margin:6px 0">${st.score}/${n}</div>
+      <p style="margin:0 0 4px">${ok ? 'Bạn đã đạt yêu cầu bài học 🎉' : `Cần ${PASS}/${n} để đạt, cố lên nhé 💪`}</p>
+      <p class="small muted">Điểm cao nhất: ${st.best}/${n}</p>
+      <div style="display:grid;gap:10px;margin-top:10px">
+        ${wrong.length ? `<button class="btn" data-act="review" style="background:var(--warn);color:#1f1300">🔁 Làm lại các câu sai (${wrong.length})</button>` : ''}
+        <button class="btn ${wrong.length?'ghost':''}" data-act="new">↺ Làm lại từ đầu</button>
+      </div>`;
+  } else if (st.phase==='main' || st.phase==='review'){
+    const label = st.phase==='review' ? `Tiếp tục ôn câu sai (${st.qpos+1}/${st.queue.length})` : `Tiếp tục câu ${Math.min(st.cur+1,n)}/${n}`;
+    head = `<div class="kicker">📝 Bài tập tình huống · ${n} câu</div>
+      <h2 style="margin-top:6px">Bạn đang làm dở</h2>
+      <div class="bar" style="margin:6px 0 12px"><i style="width:${Math.round((st.phase==='review'?n:st.cur)/n*100)}%;background:var(--ok)"></i></div>
+      <div style="display:grid;gap:10px"><button class="btn" data-act="resume">▶ ${label}</button>
+      <button class="btn ghost" data-act="new">↺ Làm lại từ đầu</button></div>`;
+  } else {
+    head = `<div class="kicker">📝 Case Study · ${n} câu · chấm ngay từng câu</div>
+      <h2 style="margin-top:6px">Bài tập tình huống</h2>
+      <p class="muted small">Mỗi màn hình 1 câu. Bảng dữ liệu và biểu đồ được ghim phía trên để bạn tra cứu khi làm bài.</p>
+      <button class="btn block" data-act="new">▶ Bắt đầu làm bài</button>`;
+  }
+  const preview = `<details class="rv" style="margin-top:12px"><summary><span>📋 Xem trước tình huống & dữ liệu</span><span class="muted">▾</span></summary>
+      <div style="margin-top:10px">${gloss(L.caseStudy)}</div></details>`;
+  const review = st.phase==='end' ? `<details class="rv card" style="margin-top:0"><summary><span>📚 Xem lại đáp án & giải thích ${n} câu</span><span class="muted">▾</span></summary>
+      <div class="review-list" style="margin-top:12px">${reviewListHTML(L)}</div></details>` : '';
+  return `<div class="card case score" style="text-align:left">${head}${preview}</div>${review}`;
+}
+function reviewListHTML(L){
+  const st = ls(L.id);
+  return L.questions.map((q,i) => {
+    const ord = order(L.id, i, q.o.length), ok = st.ans[i]===q.a;
+    return `<div class="q graded"><div class="qn"><span>Câu ${i+1}</span>${ok?'<span style="color:var(--ok)">✓ Đúng</span>':'<span style="color:var(--bad)">✗ Sai</span>'}</div>
+      <div class="qt">${gloss(q.q)}</div>
+      ${ord.map((j,pos) => `<div class="opt ${j===q.a?'right':(j===st.ans[i]?'wrong':'')}"><span class="k">${'ABCD'[pos]}</span><span>${gloss(q.o[j])}</span></div>`).join('')}
+      <div class="exp">${gloss(q.e)}</div></div>`;
+  }).join('');
+}
+function bindPractice(L){
+  app.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => startQuiz(L, b.dataset.act)));
+}
+function startQuiz(L, mode){
+  const st = ls(L.id), n = L.questions.length;
+  st.reviewed = false; st.lastReviewDone = false;
+  if (mode==='new'){ st.ans = Array(n).fill(null); st.cur = 0; st.phase = 'main'; st.queue = []; st.qpos = 0; }
+  else if (mode==='review'){ st.queue = wrongOf(L, st); st.qpos = 0; st.phase = st.queue.length ? 'review' : 'end'; }
+  else if (st.phase==='idle'){ st.phase = 'main'; st.cur = 0; }
+  save();
+  location.hash = `#/${L.module}/${L.id}/quiz`;
+}
 function updateBar(L){
   const st = ls(L.id), n = L.questions.length;
-  const answered = st.ans.filter(a => a!==null).length;
   const btn = $('#abBtn'), info = $('#abInfo');
-  if (st.sub){
+  if (st.phase==='end'){
+    const w = wrongOf(L, st).length;
     info.innerHTML = `<b>${st.score}/${n} điểm</b><br>${st.score>=PASS ? '🎉 Đạt yêu cầu' : `Cần ${PASS}/${n} để đạt`}`;
-    btn.textContent = '↺ Làm lại';
-    btn.onclick = () => retry(L);
+    btn.textContent = w ? `🔁 Ôn ${w} câu sai` : '↺ Làm lại';
+    btn.onclick = () => startQuiz(L, w ? 'review' : 'new');
+  } else if (st.phase==='main' || st.phase==='review'){
+    info.innerHTML = st.phase==='review' ? `<b>Đang ôn câu sai</b><br>${st.qpos}/${st.queue.length} câu` : `<b>${st.cur}/${n}</b> câu đã làm<br><span>Đạt từ ${PASS}/${n} câu</span>`;
+    btn.textContent = '▶ Tiếp tục';
+    btn.onclick = () => startQuiz(L, 'resume');
   } else {
-    info.innerHTML = `<b>${answered}/${n}</b> câu đã trả lời<br><span>Đạt từ ${PASS}/${n} câu</span>`;
-    btn.textContent = answered===0 ? 'Làm bài tập ↓' : 'Nộp bài ✓';
-    btn.onclick = () => answered===0 ? $('#quiz').scrollIntoView({behavior:'smooth'}) : submit(L);
+    info.innerHTML = `<b>${n} câu tình huống</b><br><span>Đạt từ ${PASS}/${n} câu</span>`;
+    btn.textContent = '▶ Làm bài';
+    btn.onclick = () => startQuiz(L, 'new');
   }
 }
 
-function submit(L){
-  const st = ls(L.id);
-  const miss = st.ans.map((a,i) => a===null ? i : -1).filter(i => i>=0);
-  if (miss.length){
-    miss.forEach(i => document.getElementById('q'+i).classList.add('miss'));
-    toast(`Còn ${miss.length} câu chưa trả lời`);
-    document.getElementById('q'+miss[0]).scrollIntoView({behavior:'smooth', block:'center'});
-    return;
-  }
-  st.sub = true;
-  grade(L, true);
-}
-
-function grade(L, fresh){
+/* =========================================================
+   MÀN HÌNH LÀM BÀI KIỂU DUOLINGO
+   ========================================================= */
+function renderQuiz(L){
   const st = ls(L.id), n = L.questions.length;
-  let score = 0;
-  L.questions.forEach((q,i) => {
-    const box = document.getElementById('q'+i), ok = st.ans[i] === q.a;
-    if (ok) score++;
-    box.classList.add('graded');
-    box.querySelectorAll('.opt').forEach(b => {
-      const o = +b.dataset.o; b.disabled = true;
-      b.classList.remove('sel');
-      if (o === q.a) b.classList.add('right');
-      else if (o === st.ans[i]) b.classList.add('wrong');
-    });
-    box.querySelector('.qs').innerHTML = ok ? '<span style="color:var(--ok)">✓ Đúng</span>' : '<span style="color:var(--bad)">✗ Sai</span>';
-    box.querySelector('.exp').innerHTML = (ok ? '<b class="okt">Chính xác!</b> ' : `<b class="badt">Đáp án đúng: ${'ABCD'[order(L.id,i,q.o.length).indexOf(q.a)]}.</b> `) + q.e;
-  });
-  st.score = score;
-  if (fresh){
-    st.best = Math.max(st.best, score);
-    if (score >= PASS) st.done = true;
-    save();
+  if (st.phase==='idle'){ st.phase='main'; st.cur=0; save(); }
+  document.body.classList.add('in-quiz');
+  const chartKey = (L.sections.find(s => s.chart) || {}).chart;
+  const terms = lessonTerms(L);
+  const collapsed = !!S.pinCollapsed;
+  app.innerHTML = `
+  <div class="qz" id="qz">
+    <div class="qz-top">
+      <button class="qz-x" id="qzClose" aria-label="Thoát bài tập">✕</button>
+      <div class="qz-bar"><i id="qzBar"></i></div>
+      <div class="qz-count" id="qzCount"></div>
+    </div>
+    <div class="qz-mode" id="qzMode"></div>
+    <div class="pin ${collapsed?'collapsed':''}" id="pin">
+      <div class="pin-h">
+        <div class="pin-tabs"><button class="pin-tab on" data-tab="data">📋 Dữ liệu</button>
+        ${chartKey ? '<button class="pin-tab" data-tab="chart">📊 Biểu đồ</button>' : ''}
+        <button class="pin-tab" data-tab="terms">📖 Từ ngữ</button></div>
+        <button class="pin-tg" id="pinTg">${collapsed ? '▼ Mở rộng' : '▲ Thu gọn'}</button>
+      </div>
+      <div class="pin-b" id="pinB">
+        <div data-pane="data">${gloss(L.caseStudy)}</div>
+        ${chartKey ? `<div data-pane="chart" hidden><div class="chart-box"><canvas id="cv-${chartKey}"></canvas></div></div>` : ''}
+        <div data-pane="terms" hidden>${glossaryHTML(terms)}</div>
+      </div>
+    </div>
+    <div class="qz-body" id="qzBody"><div class="qz-in" id="qzIn"></div></div>
+    <div class="qz-foot" id="qzFoot"><button class="btn block chk" id="qzCheck" disabled>Kiểm tra</button></div>
+  </div>
+  <div class="sheet" id="sheet"><div class="sheet-in">
+    <div class="sheet-t"><span class="ico" id="shIco"></span><span id="shTitle"></span></div>
+    <div class="sheet-ans" id="shAns"></div>
+    <div class="sheet-e" id="shExp"></div>
+    <button class="btn" id="shNext">Tiếp tục</button>
+  </div></div>`;
+
+  // Bảng ghim: tab & thu gọn
+  let chartDrawn = false;
+  const setTab = t => {
+    app.querySelectorAll('.pin-tab').forEach(b => b.classList.toggle('on', b.dataset.tab===t));
+    app.querySelectorAll('[data-pane]').forEach(p => p.hidden = p.dataset.pane!==t);
+    if (t==='chart' && !chartDrawn && CHARTS[chartKey]){ chartDrawn = true; CHARTS[chartKey](); }
+    if ($('#pin').classList.contains('collapsed')) toggle(false);
+  };
+  const toggle = force => {
+    const pin = $('#pin'), c = force!==undefined ? force : !pin.classList.contains('collapsed');
+    pin.classList.toggle('collapsed', c); $('#pinTg').textContent = c ? '▼ Mở rộng' : '▲ Thu gọn';
+    S.pinCollapsed = c; save();
+  };
+  app.querySelectorAll('.pin-tab').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
+  $('#pinTg').addEventListener('click', () => toggle());
+  $('#qzClose').addEventListener('click', () => { location.hash = `#/${L.module}/${L.id}`; });
+
+  let sel = null, checked = false, qi = -1;
+  const sheet = $('#sheet'), checkBtn = $('#qzCheck');
+
+  function progress(){
+    const qz = $('#qz'), rev = st.phase==='review';
+    qz.classList.toggle('review', rev);
+    if (rev){
+      const done = st.qpos;
+      $('#qzBar').style.width = (done / st.queue.length * 100) + '%';
+      $('#qzCount').textContent = `${Math.min(st.qpos+1, st.queue.length)}/${st.queue.length}`;
+      $('#qzMode').textContent = `🔁 Ôn lại câu sai · Bài ${L.no}`;
+    } else {
+      $('#qzBar').style.width = (st.cur / n * 100) + '%';
+      $('#qzCount').textContent = `${Math.min(st.cur+1, n)}/${n}`;
+      $('#qzMode').textContent = `Bài ${L.no} · Case Study`;
+    }
   }
-  const pct = Math.round(score/n*100);
-  const msg = score===n ? 'Xuất sắc! Bạn nắm bài rất chắc 🏆'
-            : score>=PASS ? 'Bạn đã đạt yêu cầu bài học 🎉'
-            : 'Chưa đạt, hãy đọc kỹ phần giải thích rồi làm lại nhé 💪';
-  const idx = LESSONS.indexOf(L), next = LESSONS[idx+1];
-  const actions = `<div class="grid2" style="margin-top:12px">
-      <button class="btn ghost" id="btnRetry">↺ Làm lại</button>
-      ${next ? `<button class="btn" data-go="#/${next.module}/${next.id}">Bài ${next.no} ›</button>`
-             : `<button class="btn" data-go="#/${L.module}">Về Mô-đun ›</button>`}
+  function showQ(){
+    if (st.phase==='end' || (st.phase==='main' && st.cur>=n) || (st.phase==='review' && st.qpos>=st.queue.length)) return showEnd();
+    $('#pin').style.display = '';
+    $('#qzFoot').style.display = '';
+    qi = st.phase==='review' ? st.queue[st.qpos] : st.cur;
+    sel = null; checked = false;
+    const q = L.questions[qi], ord = order(L.id, qi, q.o.length);
+    $('#qzIn').innerHTML = `<div class="fade">
+      <div class="small muted" style="font-weight:700;margin-bottom:4px">CÂU ${qi+1}${st.phase==='review'?' · làm lại':''}</div>
+      <div class="qz-q">${gloss(q.q)}</div>
+      ${ord.map((j,pos) => `<button class="opt" data-o="${j}"><span class="k">${'ABCD'[pos]}</span><span>${gloss(q.o[j])}</span></button>`).join('')}
     </div>`;
-  $('#scoreCard').innerHTML = `<div class="card score fade">
-      <div class="kicker">Kết quả</div>
-      <div class="big" style="color:${score>=PASS?'var(--ok)':'var(--warn)'}">${score}/${n}</div>
-      <div class="bar" style="margin:6px 0 10px"><i style="width:${pct}%;background:${score>=PASS?'var(--ok)':'var(--warn)'}"></i></div>
-      <p style="margin:0">${msg}</p>
-      <p class="small muted" style="margin:4px 0 0">Điểm cao nhất: ${st.best}/${n} · Kéo xuống để xem giải thích từng câu</p>
-      ${actions}</div>`;
-  $('#endCard').innerHTML = `<div class="card score">${actions}</div>`;
-  app.querySelectorAll('#btnRetry').forEach(b => b.onclick = () => retry(L));
-  updateBar(L); updateHeader();
-  if (fresh) $('#scoreCard').scrollIntoView({behavior:'smooth', block:'start'});
-}
+    $('#qzBody').scrollTop = 0;
+    checkBtn.disabled = true; checkBtn.textContent = 'Kiểm tra';
+    $('#qzIn').querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      if (checked) return;
+      sel = +b.dataset.o;
+      $('#qzIn').querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x===b));
+      checkBtn.disabled = false;
+    }));
+    progress();
+  }
+  function check(){
+    if (sel===null || checked) return;
+    checked = true;
+    const q = L.questions[qi], ok = sel === q.a, ord = order(L.id, qi, q.o.length);
+    $('#qzIn').querySelectorAll('.opt').forEach(b => {
+      const o = +b.dataset.o; b.disabled = true; b.classList.remove('sel');
+      if (o===q.a) b.classList.add('right'); else if (o===sel) b.classList.add('wrong');
+    });
+    // Lưu tiến độ ngay khi kiểm tra
+    if (st.phase==='main'){
+      st.ans[qi] = sel; st.cur++;
+      if (st.cur >= n){
+        st.score = scoreOf(L, st); st.best = Math.max(st.best||0, st.score);
+        if (st.score >= PASS) st.done = true;
+        st.phase = 'end';
+      }
+    } else if (st.phase==='review'){
+      if (!ok) st.queue.push(qi);       // sai thì quay lại cuối hàng đợi như Duolingo
+      st.qpos++;
+      st.lastReviewDone = st.qpos >= st.queue.length;
+      if (st.lastReviewDone){ st.phase = 'end'; st.reviewed = true; }
+    }
+    save(); updateHeader();
+    progressAfter();
+    // Thanh trượt kết quả
+    sheet.className = 'sheet ' + (ok ? 'ok' : 'bad');
+    $('#shIco').textContent = ok ? '✓' : '✕';
+    $('#shTitle').textContent = ok ? pick(['Chính xác!','Tuyệt vời!','Quá chuẩn!','Giỏi lắm!']) : 'Chưa đúng rồi';
+    $('#shAns').innerHTML = ok ? '' : `Đáp án đúng: ${'ABCD'[ord.indexOf(q.a)]}. ${gloss(q.o[q.a])}`;
+    $('#shExp').innerHTML = gloss(q.e);
+    $('#shExp').scrollTop = 0;
+    requestAnimationFrame(() => sheet.classList.add('show'));
+    if (!ok){ const box = $('#qzIn .fade'); box && box.classList.add('shake'); }
+    buzz(ok ? 25 : [60,40,60]);
+    $('#shNext').focus({preventScroll:true});
+  }
+  function progressAfter(){
+    if (st.phase==='end'){ $('#qzBar').style.width = '100%'; return; }
+    if (st.phase==='review') $('#qzBar').style.width = (st.qpos / st.queue.length * 100) + '%';
+    else $('#qzBar').style.width = (st.cur / n * 100) + '%';
+  }
+  function next(){ sheet.classList.remove('show'); hideTip(); setTimeout(showQ, 120); }
+  const pick = a => a[Math.floor(Math.random()*a.length)];
 
-function retry(L){
-  const st = ls(L.id);
-  st.ans = Array(L.questions.length).fill(null); st.sub = false; st.score = 0; save();
-  renderLesson(L);
-  setTimeout(() => $('#quiz').scrollIntoView({behavior:'smooth'}), 50);
-}
+  function showEnd(){
+    sheet.classList.remove('show');
+    $('#pin').style.display = 'none';
+    $('#qzFoot').style.display = 'none';
+    $('#qz').classList.remove('review');
+    $('#qzBar').style.width = '100%';
+    $('#qzCount').textContent = `${n}/${n}`;
+    $('#qzMode').textContent = `Bài ${L.no} · Hoàn thành`;
+    const wrong = wrongOf(L, st), ok = st.score >= PASS;
+    const idx = LESSONS.indexOf(L), nextL = LESSONS[idx+1];
+    const reviewedMsg = st.reviewed && st.lastReviewDone ? `<div class="pill ok" style="margin-top:10px">✓ Đã ôn xong toàn bộ câu sai</div>` : '';
+    $('#qzIn').innerHTML = `<div class="qz-end fade">
+      <div class="trophy pop">${st.score===n ? '🏆' : ok ? '🎉' : '💪'}</div>
+      <h1 style="margin:0">${st.score===n ? 'Hoàn hảo!' : ok ? 'Hoàn thành bài học!' : 'Sắp được rồi!'}</h1>
+      <p class="muted">${ok ? 'Bạn đã đạt yêu cầu của bài này.' : `Cần đúng ${PASS}/${n} câu để hoàn thành bài. Ôn lại câu sai rồi làm lại nhé!`}</p>
+      <div class="statrow">
+        <div class="stat"><b style="color:${ok?'var(--ok)':'var(--warn)'}">${st.score}/${n}</b><span>Điểm</span></div>
+        <div class="stat"><b>${Math.round(st.score/n*100)}%</b><span>Chính xác</span></div>
+        <div class="stat"><b>${st.best}/${n}</b><span>Cao nhất</span></div>
+      </div>
+      ${reviewedMsg}
+      <div class="btns">
+        ${wrong.length ? `<button class="btn" id="endReview" style="background:var(--warn);color:#1f1300;box-shadow:0 4px 0 #b45309">🔁 Làm lại các câu sai (${wrong.length})</button>` : ''}
+        ${nextL ? `<button class="btn ${wrong.length?'ghost':''}" data-go="#/${nextL.module}/${nextL.id}">Học bài ${nextL.no} ›</button>`
+                : `<button class="btn ${wrong.length?'ghost':''}" data-go="#/${L.module}">Về Mô-đun ›</button>`}
+        <button class="btn ghost" data-go="#/${L.module}/${L.id}/result">📚 Xem lại đáp án & giải thích</button>
+        <button class="btn ghost" id="endNew">↺ Làm lại từ đầu</button>
+      </div></div>`;
+    const r = $('#endReview'); if (r) r.onclick = () => { startQuiz(L, 'review'); renderQuizRestart(); };
+    $('#endNew').onclick = () => { startQuiz(L, 'new'); renderQuizRestart(); };
+    $('#qzBody').scrollTop = 0;
+  }
+  // location.hash không đổi khi bắt đầu lại ngay trong màn hình làm bài => vẽ lại thủ công
+  function renderQuizRestart(){ setTimeout(() => { if (location.hash.endsWith('/quiz')) { destroyCharts(); renderQuiz(L); } }, 0); }
 
-/* Xáo trộn cố định thứ tự đáp án (để vị trí đáp án đúng phân bố đều, không đổi giữa các lần mở) */
-function order(lid, qi, n){
-  let h = 2166136261; const str = 's23' + lid + ':' + qi;
-  for (let k=0;k<str.length;k++){ h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); }
-  const a = [...Array(n).keys()];
-  for (let k=n-1;k>0;k--){ h = Math.imul(h ^ (h>>>15), 2246822507) >>> 0; const j = h % (k+1); [a[k],a[j]] = [a[j],a[k]]; }
-  return a;
+  checkBtn.addEventListener('click', check);
+  $('#shNext').addEventListener('click', next);
+  showQ();
 }
 
 /* ---------- Máy tính thống kê (Bài 3) ---------- */
@@ -1104,8 +1477,8 @@ function initCalc(){
     const mx = Math.max(...Object.values(cnt));
     const modes = mx>1 ? Object.keys(cnt).filter(k => cnt[k]===mx).map(Number) : [];
     const sd = Math.sqrt(s.reduce((a,x)=>a+(x-mean)**2,0)/n);
-    const items = [['Số lượng (n)', n],['Trung bình', f(mean)],['Trung vị', f(med)],['Mode', modes.length?modes.map(f).join('; '):'Không có'],
-                   ['Nhỏ nhất – Lớn nhất', f(s[0])+' – '+f(s[n-1])],['Độ lệch chuẩn', f(sd)]];
+    const items = [['Số lượng (n)', n],['Trung bình (Mean)', f(mean)],['Trung vị (Median)', f(med)],['Mode (giá trị nhiều nhất)', modes.length?modes.map(f).join('; '):'Không có'],
+                   ['Nhỏ nhất – Lớn nhất', f(s[0])+' – '+f(s[n-1])],['Độ lệch chuẩn (SD)', f(sd)]];
     out.innerHTML = items.map(([k,v]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join('');
   };
   inp.addEventListener('input', run); run();
@@ -1140,7 +1513,7 @@ const CHARTS = {
     options:{indexAxis:'y', plugins:{legend:{display:false}}, scales:{x:{beginAtZero:true, ticks:{stepSize:1}}}}}); },
   l3(){ const d=[8,9,10,10,10,12,13,15,75];
     mk('l3', {data:{labels:['NV1','NV2','NV3','NV4','NV5','NV6','NV7','NV8','CEO'], datasets:[
-      {type:'bar', label:'Lương (triệu)', data:d, backgroundColor:d.map(v=>v>50?'#f43f5e':'rgba(45,212,191,.7)'), borderRadius:6, order:2},
+      {type:'bar', label:'Lương (triệu đồng)', data:d, backgroundColor:d.map(v=>v>50?'#f43f5e':'rgba(45,212,191,.7)'), borderRadius:6, order:2},
       {type:'line', label:'Trung bình = 18', data:Array(9).fill(18), borderColor:'#f59e0b', borderWidth:2, borderDash:[6,4], pointRadius:0, order:1},
       {type:'line', label:'Trung vị = 10', data:Array(9).fill(10), borderColor:'#38bdf8', borderWidth:2, pointRadius:0, order:1}]},
     options:{scales:{y:{beginAtZero:true}}}}); },
@@ -1152,8 +1525,8 @@ const CHARTS = {
       const band = k => xs.map(x => ({x, y: Math.abs(x-mean)<=k*sd ? pdf(x,sd) : null}));
       return [
         {label:'Phân phối', data:xs.map(x=>({x,y:pdf(x,sd)})), borderColor:'#e6eaf5', borderWidth:2, pointRadius:0, fill:false, tension:.3},
-        {label:'±1 SD (68%)', data:band(1), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.45)', spanGaps:false},
-        {label:'±2 SD (95%)', data:band(2), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.18)', spanGaps:false}];
+        {label:'±1 độ lệch chuẩn (68%)', data:band(1), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.45)', spanGaps:false},
+        {label:'±2 độ lệch chuẩn (95%)', data:band(2), borderWidth:0, pointRadius:0, fill:'origin', backgroundColor:'rgba(45,212,191,.18)', spanGaps:false}];
     };
     const c = mk('l4', {type:'line', data:{datasets:build(6)},
       options:{animation:{duration:300}, plugins:{tooltip:{enabled:false}},
@@ -1168,11 +1541,11 @@ const CHARTS = {
     mk('l5', {type:'scatter', data:{datasets:[
       {label:'Mỗi tuần', data:x.map((v,i)=>({x:v,y:y[i]})), backgroundColor:'#2dd4bf', pointRadius:6, pointHoverRadius:8},
       {type:'line', label:'Xu hướng y = 3,5x + 25', data:[{x:4,y:39},{x:26,y:116}], borderColor:'#f59e0b', borderWidth:2, borderDash:[6,4], pointRadius:0}]},
-    options:{plugins:{tooltip:{callbacks:{label:c=>`QC ${c.raw.x} tr → DT ${c.raw.y} tr`}}},
-      scales:{x:{title:{display:true,text:'Chi phí QC (triệu đ)'}, min:0, max:30}, y:{title:{display:true,text:'Doanh thu (triệu đ)'}, min:0}}}}); }
+    options:{plugins:{tooltip:{callbacks:{label:c=>`Quảng cáo ${c.raw.x} triệu → Doanh thu ${c.raw.y} triệu`}}},
+      scales:{x:{title:{display:true,text:'Chi phí quảng cáo (triệu đồng)'}, min:0, max:30}, y:{title:{display:true,text:'Doanh thu (triệu đồng)'}, min:0}}}}); }
 };
 function drawM4Demo(){
-  mk('m4', {type:'line', data:{labels:['T1','T2','T3','T4','T5','T6'], datasets:[
+  mk('m4', {type:'line', data:{labels:['Tháng 1','Tháng 2','Tháng 3','Tháng 4','Tháng 5','Tháng 6'], datasets:[
     {label:'Doanh thu (triệu)', data:[420,480,600,510,560,640], borderColor:'#f59e0b', backgroundColor:'rgba(245,158,11,.15)', fill:true, tension:.35, pointRadius:4}]},
     options:{scales:{y:{beginAtZero:true}}}});
 }
