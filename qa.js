@@ -220,7 +220,7 @@ const LESSONS = [
 ]
 },
 {
-"q": "Các điều khoản của ISO 9001 được ánh xạ theo vòng PDCA. Cách ánh xạ nào đúng?",
+"q": "Các điều khoản của ISO 9001 tương ứng với từng bước của vòng PDCA. Cách ghép nào đúng?",
 "o": [
 "Plan = Điều 4–6, Do = Điều 7–8, Check = Điều 9, Act = Điều 10",
 "Plan = Điều 8, Check = Điều 7",
@@ -485,7 +485,7 @@ const LESSONS = [
 {
 "ic": "🆚",
 "h": "PDCA và DMAIC",
-"html": "<p><b>DMAIC</b> (Define – Measure – Analyze – Improve – Control) là phiên bản chi tiết của Six Sigma cho các dự án lớn, nhiều dữ liệu. Có thể ánh xạ: Define + Measure + Analyze ≈ Plan; Improve ≈ Do + Check; Control ≈ Act.</p>\n<p>Dự án nhỏ, cần nhanh → PDCA. Vấn đề phức tạp, biến động lớn → DMAIC.</p>\n"
+"html": "<p><b>DMAIC</b> (Define – Measure – Analyze – Improve – Control) là phiên bản chi tiết của Six Sigma cho các dự án lớn, nhiều dữ liệu. Có thể đối chiếu tương ứng: Define + Measure + Analyze ≈ Plan; Improve ≈ Do + Check; Control ≈ Act.</p>\n<p>Dự án nhỏ, cần nhanh → PDCA. Vấn đề phức tạp, biến động lớn → DMAIC.</p>\n"
 }
 ],
 "caseStudy": "<p><b>Case: Line 2 – Lid scratches.</b> Tỉ lệ nắp nồi RC-500 bị trầy xước ở chuyền 2 cao bất thường. Bạn thu thập dữ liệu 8 tuần:</p>\n<div class=\"tbl-wrap\"><table>\n<tr><th>Giai đoạn</th><th class=\"num\">Sản lượng</th><th class=\"num\">Nắp trầy</th><th class=\"num\">Tỉ lệ</th></tr>\n<tr><td>Tuần 1–8 (baseline)</td><td class=\"num\">40.000</td><td class=\"num\">1.200</td><td class=\"num\">3,0%</td></tr>\n<tr><td>Pilot đệm cao su (tuần 9–10, chỉ ca A)</td><td class=\"num\">5.000</td><td class=\"num\">60</td><td class=\"num\">1,2%</td></tr>\n<tr><td>Ca B, C cùng tuần 9–10 (chưa áp dụng)</td><td class=\"num\">10.000</td><td class=\"num\">290</td><td class=\"num\">2,9%</td></tr>\n</table></div>\n<p class=\"small muted\">Nguyên nhân giả định: nắp va vào khung thép khi đặt lên băng tải. Target: ≤ 1,5% trước cuối quý.</p>\n",
@@ -683,7 +683,7 @@ const LESSONS = [
 "q": "Câu nào diễn đạt đúng nhất mục đích của PDCA khi giải thích cho quản lý?",
 "o": [
 "\"Đó là mẫu quản lý dự án dùng một lần.\"",
-"\"Đó là vòng lặp có thể lặp lại để thử nghiệm cải tiến ở quy mô nhỏ trước khi chuẩn hoá.\"",
+"\"Đó là chu trình lặp lại được, dùng để thử nghiệm cải tiến ở quy mô nhỏ trước khi chuẩn hoá.\"",
 "\"Đó là công cụ để quy trách nhiệm cho lỗi.\"",
 "\"Chỉ các công ty Nhật mới dùng.\""
 ],
@@ -1860,7 +1860,7 @@ const LESSONS = [
 {
 "ic": "🟢",
 "h": "Go / No-Go / Conditional Go",
-"html": "<ul>\n<li><b>Go:</b> mọi tiêu chí đạt.</li>\n<li><b>No-Go:</b> tiêu chí quan trọng không đạt → dừng, khắc phục, đánh giá lại.</li>\n<li><b>Conditional Go:</b> đi tiếp với rủi ro đã được chấp nhận, kèm điều kiện, chủ sở hữu và hạn đóng cụ thể.</li>\n</ul>\n<p><b>Gatekeeper</b> là người/nhóm có quyền quyết định tại cổng (thường là Steering Committee hoặc Project Sponsor), không phải người đang chịu áp lực tiến độ.</p>\n"
+"html": "<ul>\n<li><b>Go:</b> mọi tiêu chí đạt.</li>\n<li><b>No-Go:</b> tiêu chí quan trọng không đạt → dừng, khắc phục, đánh giá lại.</li>\n<li><b>Conditional Go:</b> đi tiếp với rủi ro đã được chấp nhận, kèm điều kiện, người phụ trách và hạn đóng cụ thể.</li>\n</ul>\n<p><b>Gatekeeper</b> là người/nhóm có quyền quyết định tại cổng (thường là Steering Committee hoặc Project Sponsor), không phải người đang chịu áp lực tiến độ.</p>\n"
 },
 {
 "ic": "🧾",
@@ -2437,7 +2437,7 @@ const LESSONS = [
 {
 "q": "Mẫu IQC 125 nồi lõi có 9 lỗi. Với Ac 7 / Re 8, quyết định là gì?",
 "o": [
-"Từ chối (trả) lô",
+"Không chấp nhận lô (loại, trả lô)",
 "Chấp nhận lô",
 "Chấp nhận nhưng kiểm thêm 10 nồi",
 "Chấp nhận vì 9/3.000 chỉ là 0,3%"
@@ -2452,7 +2452,7 @@ const LESSONS = [
 ]
 },
 {
-"q": "Tiếp theo cần làm gì với lô nồi lõi bị từ chối?",
+"q": "Tiếp theo cần làm gì với lô nồi lõi bị loại (không chấp nhận)?",
 "o": [
 "Vẫn dùng để sản xuất không bị gián đoạn",
 "Giấu kết quả để tránh va chạm với nhà cung cấp",
@@ -2506,7 +2506,7 @@ const LESSONS = [
 "q": "OQC phát hiện 2 lỗi nhẹ (minor) trong mẫu 80 (Ac 7 / Re 8). Quyết định?",
 "o": [
 "Giữ lô chờ Client duyệt",
-"Từ chối lô",
+"Không chấp nhận lô",
 "Kiểm lại 100%",
 "Chấp nhận lô"
 ],
@@ -2639,7 +2639,7 @@ const LESSONS = [
 ]
 },
 {
-"q": "Lô của Supplier A đã bị từ chối. Hành động tiếp theo nào phòng ngừa tái diễn tốt nhất?",
+"q": "Lô của Supplier A đã bị loại (không chấp nhận). Hành động tiếp theo nào phòng ngừa tái diễn tốt nhất?",
 "o": [
 "Đổi nhà cung cấp ngay, không cần trao đổi",
 "Gọi điện cho nhà cung cấp và quát tháo",
@@ -2812,7 +2812,7 @@ const LESSONS = [
 "o": [
 "Chấp nhận",
 "Chấp nhận kèm cảnh báo",
-"Từ chối",
+"Không chấp nhận lô",
 "Kiểm thêm 1 mẫu"
 ],
 "a": 2,
@@ -2859,7 +2859,7 @@ const LESSONS = [
 ]
 },
 {
-"q": "(Ôn bài) \"Không thể kiểm tra mà tạo ra chất lượng cho sản phẩm\" nghĩa là:",
+"q": "(Ôn bài) \"Chất lượng không thể được tạo ra chỉ bằng cách kiểm tra\" nghĩa là:",
 "o": [
 "Kiểm tra là vô ích",
 "Chất lượng phải được tạo ra từ quá trình; kiểm tra chỉ phát hiện lỗi",
@@ -2895,7 +2895,7 @@ const LESSONS = [
 ]
 },
 {
-"q": "\"Truy xuất chuẩn đo lường\" (metrological traceability) nghĩa là gì?",
+"q": "\"Liên kết chuẩn đo lường\" (metrological traceability) nghĩa là gì?",
 "o": [
 "Chuỗi hiệu chuẩn không đứt đoạn liên kết phép đo với chuẩn quốc gia hoặc quốc tế",
 "Theo dõi ai đã mượn dụng cụ đo",
@@ -3757,7 +3757,7 @@ const LESSONS = [
 "Hiệu chuẩn (Calibration)",
 "Phân tầng (Stratification)",
 "Lấy mẫu (Sampling)",
-"Báo cáo vượt cấp (Escalation)"
+"Báo lên cấp trên (Escalation)"
 ],
 "a": 1,
 "e": "<b>Stratification</b> = phân tầng.",
@@ -6869,13 +6869,13 @@ const LESSONS = [
 "module": "qa4",
 "no": 1,
 "title": "Leading vs Lagging KPIs",
-"summary": "Thiết kế bộ KPI cân bằng giữa chỉ số kết quả (lagging) và chỉ số dẫn dắt (leading), cây KPI và cách đặt target có ý nghĩa.",
+"summary": "Thiết kế bộ KPI cân bằng giữa chỉ số kết quả (lagging) và chỉ số sớm (leading), cây KPI và cách đặt target có ý nghĩa.",
 "time": "25 phút",
 "sections": [
 {
 "ic": "📈",
 "h": "KPI là gì trong quản trị dự án/vận hành?",
-"html": "<p><b>KPI (Key Performance Indicator)</b> là số ít chỉ số quan trọng nhất cho biết mục tiêu có đang đạt được hay không. Không phải mọi chỉ số đều là KPI: một dashboard 50 chỉ số thường che mất 5 chỉ số thực sự quan trọng.</p>\n<ul>\n<li><b>Lagging KPI (chỉ số kết quả):</b> đo kết quả đã xảy ra, khó thay đổi ngay. Ví dụ: tỉ lệ khiếu nại, chi phí bảo hành, On-Time Delivery tháng trước.</li>\n<li><b>Leading KPI (chỉ số dẫn dắt):</b> đo hoạt động/điều kiện <b>dự báo</b> kết quả tương lai, có thể tác động ngay. Ví dụ: % công nhân được đào tạo, % FAI đạt lần đầu, % nhà cung cấp được audit đúng hạn.</li>\n</ul>\n<div class=\"note\">💡 Ví dụ dễ nhớ: giảm cân. <b>Lagging</b> = cân nặng (kết quả). <b>Leading</b> = calo nạp vào mỗi ngày, số buổi tập mỗi tuần (hành vi dẫn tới kết quả).</div>\n"
+"html": "<p><b>KPI (Key Performance Indicator)</b> là số ít chỉ số quan trọng nhất cho biết mục tiêu có đang đạt được hay không. Không phải mọi chỉ số đều là KPI: một dashboard 50 chỉ số thường che mất 5 chỉ số thực sự quan trọng.</p>\n<ul>\n<li><b>Lagging KPI (chỉ số kết quả):</b> đo kết quả đã xảy ra, khó thay đổi ngay. Ví dụ: tỉ lệ khiếu nại, chi phí bảo hành, On-Time Delivery tháng trước.</li>\n<li><b>Leading KPI (chỉ số sớm):</b> đo hoạt động/điều kiện <b>dự báo</b> kết quả tương lai, có thể tác động ngay. Ví dụ: % công nhân được đào tạo, % FAI đạt lần đầu, % nhà cung cấp được audit đúng hạn.</li>\n</ul>\n<div class=\"note\">💡 Ví dụ dễ nhớ: giảm cân. <b>Lagging</b> = cân nặng (kết quả). <b>Leading</b> = calo nạp vào mỗi ngày, số buổi tập mỗi tuần (hành vi dẫn tới kết quả).</div>\n"
 },
 {
 "ic": "🌳",
@@ -7012,7 +7012,7 @@ const LESSONS = [
 "w": [
 "Lagging.",
 "Lagging.",
-"Không phải chỉ số chất lượng dẫn dắt.",
+"Không phải chỉ số sớm về chất lượng.",
 ""
 ]
 },
@@ -7251,7 +7251,7 @@ const LESSONS = [
 "Không dựa trên dữ liệu.",
 "Không có insight.",
 "",
-"Bỏ qua tín hiệu dẫn dắt."
+"Bỏ qua tín hiệu báo trước."
 ]
 },
 {
@@ -7591,12 +7591,12 @@ const LESSONS = [
 ]
 },
 {
-"q": "Quy tắc leo thang (escalation) nào hữu ích nhất?",
+"q": "Quy tắc báo lên cấp trên (escalation) nào hữu ích nhất?",
 "o": [
-"Leo thang sau khi SLA đã bị vi phạm",
+"Báo lên cấp trên sau khi SLA đã bị vi phạm",
 "Báo trưởng nhóm khi đã hết 75% thời gian SLA mà chưa xử lý xong, và báo quản lý dịch vụ khi hết 90%",
-"Không bao giờ leo thang",
-"Leo thang mọi ticket ngay lập tức"
+"Không bao giờ báo lên cấp trên",
+"Báo lên cấp trên mọi ticket ngay lập tức"
 ],
 "a": 1,
 "e": "<b>Time-based escalation</b> trước khi vi phạm cho phép can thiệp kịp thời: ưu tiên linh kiện, điều thêm người.",
@@ -7766,7 +7766,7 @@ const LESSONS = [
 "Đếm số vi phạm vào cuối tháng",
 "Tránh bàn về SLA với khách hàng",
 "Trả tiền bồi hoàn đúng hạn",
-"SLO nội bộ có vùng đệm, OLA hỗ trợ SLA, chỉ báo sớm như độ tồn đọng ticket, và leo thang theo thời gian trước khi vi phạm"
+"SLO nội bộ có vùng đệm, OLA hỗ trợ SLA, chỉ báo sớm như độ tồn đọng ticket, và báo lên cấp trên theo mốc thời gian trước khi vi phạm"
 ],
 "a": 3,
 "e": "SLA chủ động = <b>đo sớm, cảnh báo sớm, hành động sớm</b>. Khi có vi phạm, dùng CAPA để không lặp lại.",
@@ -7983,7 +7983,7 @@ const LESSONS = [
 "Không đáng lo, CAPA quá hạn là chuyện bình thường",
 "Đánh giá viên chỉ kiểm tra CAPA đã đóng",
 "Hiệu chuẩn không thuộc phạm vi ISO",
-"CAPA quá hạn cho thấy hệ thống cải tiến không hiệu quả và sự không phù hợp ban đầu có thể bị nâng lên mức lớn (major) ở kỳ đánh giá sau"
+"CAPA quá hạn cho thấy hệ thống cải tiến không hiệu quả và sự không phù hợp ban đầu có thể bị nâng thành điểm không phù hợp nặng (major) ở kỳ đánh giá sau"
 ],
 "a": 3,
 "e": "CAPA từ audit thường có deadline cam kết với tổ chức chứng nhận. Quá hạn có thể nâng thành <b>major nonconformity</b>. Cần escalate để có nguồn lực.",
@@ -8066,7 +8066,7 @@ const LESSONS = [
 "q": "Ai nên phụ trách một CAPA?",
 "o": [
 "Luôn là phòng Chất lượng",
-"Chủ sở hữu quy trình (process owner) có thẩm quyền thực hiện thay đổi, với sự hỗ trợ của Chất lượng",
+"Người phụ trách quy trình (process owner) có thẩm quyền thực hiện thay đổi, với sự hỗ trợ của Chất lượng",
 "Khách hàng",
 "Không cần ai cụ thể"
 ],
@@ -8150,7 +8150,7 @@ const LESSONS = [
 {
 "q": "Số CAPA tồn đọng đang tăng. Hành động quản lý nào hiệu quả nhất?",
 "o": [
-"Rà soát CAPA trong cuộc họp quản lý định kỳ, xếp ưu tiên theo rủi ro, leo thang các mục quá hạn và phân bổ nguồn lực",
+"Rà soát CAPA trong cuộc họp quản lý định kỳ, xếp ưu tiên theo rủi ro, báo lên cấp trên các mục quá hạn và phân bổ nguồn lực",
 "Đóng các CAPA cũ mà không cần xác nhận",
 "Ngừng mở CAPA mới",
 "Phê bình công khai người phụ trách CAPA"
@@ -8168,7 +8168,7 @@ const LESSONS = [
 "q": "Câu nào báo cáo tình trạng CAPA cho khách hàng tốt nhất?",
 "o": [
 "\"Mọi CAPA đều đang tiến triển tốt.\"",
-"\"Trong 4 CAPA đang mở, C-031 (E3) đã thực hiện và đang trong giai đoạn kiểm tra hiệu quả 3 tháng; C-032 (tồn kho đệm linh kiện) đúng tiến độ cho hạn 20/12; C-027 đã được mở lại sau khi lỗi tái diễn, kèm phân tích nguyên nhân gốc mới; C-020 quá hạn và đã leo thang lên Giám đốc nhà máy.\"",
+"\"Trong 4 CAPA đang mở, C-031 (E3) đã thực hiện và đang trong giai đoạn kiểm tra hiệu quả 3 tháng; C-032 (tồn kho đệm linh kiện) đúng tiến độ cho hạn 20/12; C-027 đã được mở lại sau khi lỗi tái diễn, kèm phân tích nguyên nhân gốc mới; C-020 quá hạn và đã được báo lên Giám đốc nhà máy.\"",
 "\"Chúng tôi đã đóng gần hết.\"",
 "\"CAPA là việc nội bộ.\""
 ],
@@ -8300,7 +8300,7 @@ const LESSONS = [
 "Luôn là QA",
 "Không ai cả",
 "Khách hàng",
-"Chủ sở hữu quy trình có thẩm quyền thay đổi quy trình"
+"Người phụ trách quy trình có thẩm quyền thay đổi quy trình"
 ],
 "a": 3,
 "e": "Owner = <b>process owner</b>.",
@@ -8981,7 +8981,7 @@ const LESSONS = [
 "Chỉ KPI sớm"
 ],
 "a": 0,
-"e": "Bền vững = <b>kết quả tốt</b> + <b>các yếu tố dẫn dắt được duy trì</b>. Nếu leading KPI tụt, kết quả sẽ xấu lại vài tháng sau.",
+"e": "Bền vững = <b>kết quả tốt</b> + <b>các chỉ số sớm được duy trì</b>. Nếu leading KPI tụt, kết quả sẽ xấu lại vài tháng sau.",
 "w": [
 "",
 "Một điểm dữ liệu.",
@@ -9440,7 +9440,7 @@ const QA_TERMS = {
 },
 "Traceability": {
 "full": "Metrological traceability",
-"vi": "Truy xuất chuẩn đo lường",
+"vi": "Liên kết chuẩn đo lường",
 "note": "Chuỗi hiệu chuẩn không đứt từ thiết bị của bạn tới chuẩn quốc gia/quốc tế; lab nên đạt ISO/IEC 17025.",
 "ex": "Chứng chỉ hiệu chuẩn của máy đo lực ghi rõ chuẩn tham chiếu truy xuất tới viện đo lường quốc gia.",
 "cat": "Kiểm soát vận hành"
@@ -9650,7 +9650,7 @@ const QA_TERMS = {
 },
 "Escape": {
 "full": "Escape / Non-detection root cause",
-"vi": "Nguyên nhân lọt lưới",
+"vi": "Nguyên nhân lọt lỗi",
 "note": "Vì sao hệ thống kiểm soát không phát hiện lỗi trước khi tới khách; 8D yêu cầu tìm cả nguyên nhân xảy ra và nguyên nhân lọt lưới.",
 "ex": "IQC chỉ kiểm ngoại quan fuse, không test nhiệt độ ngắt.",
 "cat": "Phân tích nguyên nhân & Rủi ro"
@@ -9790,7 +9790,7 @@ const QA_TERMS = {
 },
 "Leading KPI": {
 "full": "Leading Indicator",
-"vi": "Chỉ số dẫn dắt, đi trước",
+"vi": "Chỉ số sớm, báo trước kết quả",
 "note": "Đo hoạt động/điều kiện dự báo kết quả tương lai, có thể tác động ngay.",
 "ex": "% nhà cung cấp được đánh giá trước đơn hàng đầu tiên; % công nhân được đào tạo SOP hiện hành.",
 "cat": "Hiệu suất & Hành động"
@@ -9867,7 +9867,7 @@ const QA_TERMS = {
 },
 "Escalation": {
 "full": "Escalation",
-"vi": "Báo cáo vượt cấp",
+"vi": "Báo lên cấp trên",
 "note": "Đưa vấn đề lên cấp cao hơn theo quy tắc định trước (thời gian, mức độ) để có quyết định/nguồn lực kịp thời.",
 "ex": "Ticket chưa xử lý khi đã trôi 75% thời gian SLA → báo Team Lead; 90% → Service Manager.",
 "cat": "Hiệu suất & Hành động"
