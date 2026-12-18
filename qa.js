@@ -120,10 +120,10 @@ const LESSONS = [
 {
 "q": "Client châu Âu hỏi: \"Công ty bạn đã có chứng nhận ISO 9001 chưa?\". ISO 9001 chứng nhận điều gì?",
 "o": [
-"Sản phẩm đáp ứng luật an toàn điện của EU",
-"Mọi nồi cơm điện RC-500 đều không có lỗi",
+"Sản phẩm của tổ chức đáp ứng luật an toàn điện của EU khi xuất khẩu",
+"Mọi nồi cơm điện RC-500 xuất xưởng đều không có lỗi và đạt chất lượng",
 "Tổ chức vận hành một Hệ thống quản lý chất lượng (QMS) đáp ứng các yêu cầu của tiêu chuẩn",
-"Nhà máy dùng công nghệ tự động hoá mới nhất"
+"Nhà máy đang dùng công nghệ tự động hoá mới nhất trên mọi chuyền sản xuất"
 ],
 "a": 2,
 "e": "ISO 9001 là chuẩn quốc tế cho <b>QMS</b> (Quality Management System). Client hỏi câu này để biết bạn có <b>hệ thống</b> giúp chất lượng ổn định lâu dài hay không. Trong thực tế, khi trả lời Client nên nói rõ phạm vi chứng nhận (scope), ví dụ \"Design and manufacture of household rice cookers\".",
@@ -137,10 +137,10 @@ const LESSONS = [
 {
 "q": "Hiện LotusHome chỉ kiểm tra sản phẩm ở cuối chuyền. Nhận định nào mô tả đúng nhất tình trạng này?",
 "o": [
-"Công ty đang làm Đảm bảo chất lượng (QA) rất tốt",
-"Công ty hoàn toàn không có hoạt động chất lượng nào",
+"Công ty đang làm Đảm bảo chất lượng (QA) rất tốt vì đã kiểm tra 100% sản phẩm cuối chuyền để chặn lỗi ra",
+"Công ty hoàn toàn không có hoạt động chất lượng nào, kể cả kiểm tra sản phẩm",
 "Công ty dựa vào Kiểm soát chất lượng (QC – phát hiện lỗi) và thiếu Đảm bảo chất lượng (QA – phòng ngừa)",
-"Kiểm tra cuối chuyền là yêu cầu cốt lõi của ISO 9001"
+"Đây là cách làm chuẩn, vì kiểm tra cuối chuyền là yêu cầu cốt lõi của ISO 9001"
 ],
 "a": 2,
 "e": "Kiểm cuối chuyền là <b>QC</b>: lỗi đã xảy ra, chỉ ngăn nó không ra tới khách. <b>QA</b> là thiết kế quy trình, đào tạo, kiểm soát đầu vào để lỗi không sinh ra. Tỉ lệ lỗi 4,2% cho thấy công ty đang \"bắt lỗi\" chứ chưa \"phòng lỗi\", nên chi phí sửa chữa và phế phẩm sẽ cao.",
@@ -154,10 +154,10 @@ const LESSONS = [
 {
 "q": "Quản đốc nhà máy nói: \"QA với QC là một thôi.\" Cách trả lời chính xác nhất trong cuộc họp quản lý là gì?",
 "o": [
-"\"Đúng vậy, cả hai đều là kiểm tra thành phẩm.\"",
+"\"Đúng vậy, cả hai đều là kiểm tra thành phẩm, chỉ khác tên gọi theo từng nhà máy.\"",
 "\"QA hướng vào quá trình và phòng ngừa; QC hướng vào sản phẩm và phát hiện lỗi.\"",
-"\"QC do cấp quản lý làm, còn QA do công nhân làm.\"",
-"\"QA chỉ cần cho dự án phần mềm.\""
+"\"QC do cấp quản lý làm để giám sát, còn QA do công nhân làm ngay trên chuyền.\"",
+"\"QA chỉ cần cho dự án phần mềm, còn nhà máy chỉ cần QC là đủ.\""
 ],
 "a": 1,
 "e": "Đây là câu \"chuẩn\" để dùng trong họp. <b>QA</b> hướng vào <b>quá trình</b> (process) và <b>phòng ngừa</b>; <b>QC</b> hướng vào <b>sản phẩm</b> (product) và <b>phát hiện</b>. Hai bên bổ sung cho nhau: QC cung cấp dữ liệu lỗi, QA dùng dữ liệu đó để sửa quy trình.",
@@ -189,9 +189,9 @@ const LESSONS = [
 "q": "CEO muốn chọn dòng sản phẩm nào cải tiến trước \"theo cảm tính\". Bạn nên nhắc anh ấy nguyên tắc nào?",
 "o": [
 "Ra quyết định dựa trên bằng chứng (Evidence-based decision making)",
-"Sự tham gia của mọi người (Engagement of people)",
-"Cải tiến (Improvement)",
-"Tiếp cận theo quá trình (Process approach)"
+"Sự tham gia của mọi người (Engagement of people) trong quyết định quan trọng",
+"Cải tiến liên tục (Improvement) ở mọi dòng sản phẩm",
+"Tiếp cận theo quá trình (Process approach) khi chọn ưu tiên"
 ],
 "a": 0,
 "e": "<b>Evidence-based decision making</b>: quyết định dựa trên dữ liệu đã phân tích (tỉ lệ lỗi, chi phí, khiếu nại). Câu tiếng Anh lịch sự khi họp: <i>\"Let's prioritize based on defect and complaint data rather than assumptions.\"</i>",
@@ -205,9 +205,9 @@ const LESSONS = [
 {
 "q": "Điều khoản nào của ISO 9001 bao gồm đánh giá nội bộ (internal audit) và xem xét của lãnh đạo (management review)?",
 "o": [
-"Điều 6 – Hoạch định (Planning)",
-"Điều 8 – Vận hành (Operation)",
-"Điều 10 – Cải tiến (Improvement)",
+"Điều 6 – Hoạch định (Planning) và mục tiêu chất lượng",
+"Điều 8 – Vận hành (Operation) và kiểm soát quá trình",
+"Điều 10 – Cải tiến (Improvement) và hành động khắc phục khi có lỗi",
 "Điều 9 – Đánh giá kết quả hoạt động (Performance evaluation)"
 ],
 "a": 3,
@@ -223,9 +223,9 @@ const LESSONS = [
 "q": "Các điều khoản của ISO 9001 tương ứng với từng bước của vòng PDCA. Cách ghép nào đúng?",
 "o": [
 "Plan = Điều 4–6, Do = Điều 7–8, Check = Điều 9, Act = Điều 10",
-"Plan = Điều 8, Check = Điều 7",
-"Plan = Điều 9, Do = Điều 10",
-"ISO 9001 không liên quan đến PDCA"
+"Plan = Điều 8, Do = Điều 9, Check = Điều 7, Act = Điều 4–6",
+"Plan = Điều 9, Do = Điều 10, Check = Điều 4–6, Act = Điều 7–8 của tiêu chuẩn",
+"ISO 9001 không liên quan đến PDCA, hai thứ dùng riêng biệt"
 ],
 "a": 0,
 "e": "Ghi nhớ nhanh: <b>4–6 Plan</b> (bối cảnh, lãnh đạo, hoạch định) → <b>7–8 Do</b> (hỗ trợ, vận hành) → <b>9 Check</b> (đánh giá) → <b>10 Act</b> (cải tiến). Khi chuẩn bị audit, bạn có thể dùng bản đồ này để kiểm tra mình đã có bằng chứng cho từng bước chưa.",
@@ -240,9 +240,9 @@ const LESSONS = [
 "q": "LotusHome chưa có Chính sách chất lượng (Quality Policy). Theo ISO 9001, ai chịu trách nhiệm ban hành?",
 "o": [
 "Lãnh đạo cao nhất (Top management)",
-"Tổ chức chứng nhận bên ngoài",
-"Nhân viên kiểm tra QC",
-"Client"
+"Tổ chức chứng nhận bên ngoài (Certification body)",
+"Nhân viên kiểm tra QC (QC inspector)",
+"Client đặt hàng (Customer)"
 ],
 "a": 0,
 "e": "Clause 5 (Leadership) yêu cầu <b>Top management</b> ban hành Quality Policy và bảo đảm nó được truyền đạt, thấu hiểu. Với vai trò Quality Lead, bạn soạn thảo (draft), nhưng CEO phải phê duyệt và cam kết; nếu không, auditor sẽ đánh giá là thiếu cam kết lãnh đạo.",
@@ -274,7 +274,7 @@ const LESSONS = [
 "q": "Đội chất lượng của Client dự định đến nhà máy đánh giá QMS của bạn trước khi ký hợp đồng. Đây là loại đánh giá nào?",
 "o": [
 "Đánh giá bên thứ hai (Second-party audit)",
-"Đánh giá bên thứ nhất (First-party audit)",
+"Đánh giá bên thứ nhất (First-party audit) do chính nhà máy tự làm",
 "Đánh giá bên thứ ba (Third-party audit)",
 "Thanh tra tuân thủ của cơ quan nhà nước"
 ],
@@ -291,7 +291,7 @@ const LESSONS = [
 "q": "Đâu là một Mục tiêu chất lượng (Quality Objective) được viết tốt?",
 "o": [
 "\"Nâng cao chất lượng.\"",
-"\"Trở thành thương hiệu nồi cơm điện số 1 thế giới.\"",
+"\"Trở thành thương hiệu nồi cơm điện số 1 thế giới trong 5 năm tới.\"",
 "\"Kiểm tra nhiều sản phẩm hơn mỗi ngày.\"",
 "\"Giảm tỉ lệ lỗi cuối chuyền từ 4,2% xuống 2,0% trước Q4.\""
 ],
@@ -307,9 +307,9 @@ const LESSONS = [
 {
 "q": "\"Tư duy dựa trên rủi ro\" (risk-based thinking) trong ISO 9001 nghĩa là gì?",
 "o": [
-"Né tránh mọi dự án có rủi ro",
-"Tuyển một chuyên viên quản lý rủi ro cho mỗi phòng ban",
-"Mua bảo hiểm cho mọi sản phẩm",
+"Né tránh mọi dự án có rủi ro để bảo đảm chất lượng luôn ổn định cho khách hàng trong mọi tình huống",
+"Tuyển một chuyên viên quản lý rủi ro cho mỗi phòng ban để theo dõi mọi sự cố",
+"Mua bảo hiểm cho mọi sản phẩm để bù đắp thiệt hại khi có sự cố chất lượng",
 "Nhận diện trước những gì có thể sai (và cả cơ hội) rồi lên kế hoạch hành động để xử lý"
 ],
 "a": 3,
@@ -325,9 +325,9 @@ const LESSONS = [
 "q": "Một công nhân hỏi: \"Sao phải lưu hồ sơ của mọi lần kiểm tra?\" Câu trả lời tốt nhất là gì?",
 "o": [
 "\"Hồ sơ là bằng chứng khách quan cho thấy quá trình đã được thực hiện và kết quả đạt yêu cầu.\"",
-"\"Vì chuyên gia đánh giá thích giấy tờ.\"",
-"\"Chỉ cần lưu hồ sơ khi khách hàng khiếu nại.\"",
-"\"ISO 9001 bắt buộc mọi tài liệu phải là bản giấy.\""
+"\"Vì chuyên gia đánh giá thích giấy tờ, có đủ hồ sơ thì buổi đánh giá sẽ qua nhanh.\"",
+"\"Chỉ cần lưu hồ sơ khi khách hàng khiếu nại, còn bình thường thì không cần thiết.\"",
+"\"Vì ISO 9001 bắt buộc mọi tài liệu và hồ sơ phải là bản giấy có chữ ký tay.\""
 ],
 "a": 0,
 "e": "Trong ISO 9001, hồ sơ là <b>documented information</b> dùng làm <b>objective evidence</b> (bằng chứng khách quan). Khi Client hỏi \"How do you know batch 2412 passed?\", bạn chỉ cần mở hồ sơ kiểm tra. Không có hồ sơ = không có bằng chứng = coi như chưa làm.",
@@ -341,10 +341,10 @@ const LESSONS = [
 {
 "q": "Nhận được một khiếu nại nhỏ về nắp nồi bị trầy. Theo ngôn ngữ QMS, nắp bị trầy là:",
 "o": [
-"Một rủi ro (Risk)",
+"Một rủi ro chất lượng (Risk)",
 "Một sự không phù hợp (Nonconformity)",
 "Một cơ hội cải tiến (OFI)",
-"Một mục tiêu chất lượng"
+"Một mục tiêu chất lượng (Objective) cần đặt lại"
 ],
 "a": 1,
 "e": "<b>Nonconformity</b> = không đáp ứng một yêu cầu (non-fulfillment of a requirement). Lid bị trầy không đạt tiêu chuẩn ngoại quan. Clause 10.2 yêu cầu: xử lý ngay (correction), tìm nguyên nhân và hành động khắc phục (corrective action) để không tái diễn.",
@@ -358,10 +358,10 @@ const LESSONS = [
 {
 "q": "Bên liên quan (interested party) nào thường KHÔNG được xét đến khi xác định bối cảnh QMS của LotusHome?",
 "o": [
-"Khách hàng và người dùng cuối",
+"Khách hàng và người dùng cuối của nồi cơm điện ở mọi thị trường",
 "Lịch liên hoan nội bộ của nhân viên công ty đối thủ",
-"Cơ quan quản lý về an toàn điện",
-"Nhà cung cấp mâm nhiệt"
+"Cơ quan quản lý nhà nước về an toàn điện",
+"Nhà cung cấp mâm nhiệt và linh kiện điện"
 ],
 "a": 1,
 "e": "Clause 4.2 yêu cầu xác định <b>interested parties</b> có ảnh hưởng tới khả năng đáp ứng yêu cầu: khách hàng, nhà cung cấp, cơ quan quản lý, nhân viên, chủ sở hữu. Lịch liên hoan của đối thủ không ảnh hưởng tới QMS của bạn.",
@@ -375,10 +375,10 @@ const LESSONS = [
 {
 "q": "Chứng chỉ đã được cấp. Tổ chức chứng nhận làm gì để bảo đảm QMS vẫn hiệu lực trong chu kỳ 3 năm?",
 "o": [
-"Không làm gì cho đến lúc tái chứng nhận",
+"Không làm gì thêm cho đến lúc tái chứng nhận vào cuối chu kỳ 3 năm",
 "Thực hiện đánh giá giám sát (surveillance audit) định kỳ, thường mỗi năm một lần",
-"Yêu cầu CEO gửi báo cáo hằng tháng",
-"Lắp camera trong nhà máy"
+"Yêu cầu CEO gửi báo cáo chất lượng hằng tháng để theo dõi từ xa",
+"Lắp camera trong nhà máy để giám sát việc tuân thủ quy trình hằng ngày"
 ],
 "a": 1,
 "e": "Chu kỳ chứng nhận ISO 9001 thường là 3 năm: <b>certification audit</b> → <b>surveillance audit</b> năm 1 và năm 2 → <b>recertification audit</b>. Vì vậy QMS phải chạy thật hằng ngày, không thể \"làm hồ sơ cho đẹp\" một lần rồi thôi.",
@@ -392,10 +392,10 @@ const LESSONS = [
 {
 "q": "Đội của bạn coi ISO 9001 là \"thêm giấy tờ\". Cách nào giúp tăng sự tham gia hiệu quả nhất?",
 "o": [
-"Phạt bất kỳ ai bỏ qua việc ghi hồ sơ",
-"Để tư vấn viên tự viết toàn bộ",
+"Phạt bất kỳ ai bỏ qua việc ghi hồ sơ, và công bố danh sách vi phạm mỗi tuần",
+"Để tư vấn viên tự viết toàn bộ quy trình cho nhanh, đội chỉ cần ký xác nhận",
 "Cho công nhân cùng vẽ quy trình của chính họ và cho họ thấy dữ liệu giúp giảm làm lại",
-"Hoãn ISO đến khi đội có động lực hơn"
+"Hoãn ISO đến khi đội có động lực hơn, tránh ép mọi người làm khi chưa sẵn sàng với hệ thống mới"
 ],
 "a": 2,
 "e": "Nguyên tắc <b>Engagement of people</b>: người trực tiếp làm hiểu quy trình rõ nhất. Cho họ tham gia vẽ quy trình và thấy lợi ích (ít làm lại, ít bị khiển trách) giúp QMS sống thật. Đây cũng là bí quyết làm ISO \"không giấy tờ thừa\".",
@@ -409,10 +409,10 @@ const LESSONS = [
 {
 "q": "Câu nào mô tả đúng nhất phạm vi (scope) QMS của LotusHome?",
 "o": [
-"\"Chúng tôi làm chất lượng.\"",
+"\"Chúng tôi làm chất lượng cho mọi sản phẩm và mọi khách hàng của công ty.\"",
 "\"Thiết kế, sản xuất và dịch vụ hậu mãi nồi cơm điện gia dụng tại nhà máy Bình Dương.\"",
-"\"Mọi sản phẩm của mọi công ty tại Việt Nam.\"",
-"\"Chỉ phòng tài chính.\""
+"\"Mọi sản phẩm của mọi công ty sản xuất đồ gia dụng tại Việt Nam.\"",
+"\"Chỉ phòng tài chính và kế toán tại văn phòng chính ở TP.HCM.\""
 ],
 "a": 1,
 "e": "<b>Scope</b> (Clause 4.3) phải nêu rõ sản phẩm/dịch vụ và địa điểm áp dụng. Phạm vi rõ giúp auditor biết đánh giá đâu và giúp Client hiểu chứng chỉ có bao phủ sản phẩm họ mua hay không.",
@@ -426,7 +426,7 @@ const LESSONS = [
 {
 "q": "Sau buổi đánh giá, chuyên gia ghi: \"Nên số hoá sổ khiếu nại để phân tích xu hướng tốt hơn.\" Đây là:",
 "o": [
-"Điểm không phù hợp nặng (Major nonconformity)",
+"Điểm không phù hợp nặng (Major nonconformity) cần khắc phục ngay",
 "Điểm không phù hợp nhẹ (Minor nonconformity)",
 "Cơ hội cải tiến (OFI – Opportunity for improvement)",
 "Một khiếu nại của khách hàng"
@@ -444,9 +444,9 @@ const LESSONS = [
 "q": "Câu nào báo cáo kết quả đánh giá cho Client chuyên nghiệp nhất?",
 "o": [
 "\"Chúng tôi được đề xuất cấp chứng nhận với 0 điểm không phù hợp nặng và 2 điểm nhẹ; hành động khắc phục sẽ hoàn tất trước 30/6.\"",
-"\"Chúng tôi đạt rồi, không vấn đề gì cả.\"",
-"\"Chuyên gia đánh giá khó tính, nhưng chúng tôi đã tranh luận và thắng.\"",
-"\"Có vài vấn đề được phát hiện, chi tiết là bí mật.\""
+"\"Chúng tôi đạt rồi, không vấn đề gì cả; chứng chỉ sẽ được gửi sang ngay khi tổ chức chứng nhận phát hành.\"",
+"\"Chuyên gia đánh giá khá khó tính, nhưng chúng tôi đã tranh luận và thắng ở hầu hết các điểm bị nêu.\"",
+"\"Có vài vấn đề được phát hiện trong buổi đánh giá, nhưng chi tiết là thông tin nội bộ của công ty, không chia sẻ được với khách hàng.\""
 ],
 "a": 0,
 "e": "Báo cáo cho Client nên <b>có số liệu, minh bạch và kèm cam kết hành động</b>: số lỗi theo loại + hạn đóng hành động khắc phục. Đây là văn phong chuẩn khi làm việc với Management quốc tế. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>We were recommended for certification with 0 major and 2 minor nonconformities; corrective actions will be closed by 30 June.</i></span>",
@@ -493,10 +493,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) ISO 9001 chứng nhận điều gì?",
 "o": [
-"Từng sản phẩm đều không lỗi",
+"Từng sản phẩm của tổ chức đều không lỗi",
 "Hệ thống quản lý chất lượng (QMS) của tổ chức",
-"Sức khoẻ tài chính của công ty",
-"An toàn điện của sản phẩm"
+"Sức khoẻ tài chính và năng lực của công ty trên thị trường",
+"An toàn điện của sản phẩm khi xuất khẩu"
 ],
 "a": 1,
 "e": "ISO 9001 chứng nhận <b>QMS</b>: hệ thống quản lý giúp chất lượng ổn định.",
@@ -544,10 +544,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Đâu là Mục tiêu chất lượng đo được?",
 "o": [
-"\"Cố gắng hết sức về chất lượng.\"",
-"\"Khách hàng phải vui vẻ.\"",
+"\"Cố gắng hết sức về chất lượng trong mọi việc chúng ta làm.\"",
+"\"Khách hàng phải vui vẻ và hài lòng sau mỗi lần mua hàng.\"",
 "\"Giảm khiếu nại từ 38 xuống 20 vụ/quý trước tháng 12.\"",
-"\"Thỉnh thoảng đào tạo nhân viên.\""
+"\"Thỉnh thoảng đào tạo nhân viên về chất lượng khi có thời gian.\""
 ],
 "a": 2,
 "e": "Mục tiêu tốt có chỉ số, mức hiện tại, mức đích và thời hạn.",
@@ -582,7 +582,7 @@ const LESSONS = [
 "o": [
 "Do (Thực hiện)",
 "Plan (Hoạch định)",
-"Check (Kiểm tra)",
+"Check (Kiểm tra) kết quả",
 "Act (Hành động)"
 ],
 "a": 1,
@@ -632,9 +632,9 @@ const LESSONS = [
 "q": "Vì sao dữ liệu ca B/C (2,9%) trong tuần 9–10 lại có giá trị lớn?",
 "o": [
 "Nó đóng vai trò nhóm đối chứng, cho thấy mức cải thiện là nhờ đệm cao su chứ không phải do thay đổi khác trong tuần đó",
-"Nó chứng minh ca B và C lười biếng",
-"Nên xoá đi vì không thuộc phạm vi pilot",
-"Nó cho thấy mục tiêu là bất khả thi"
+"Nó chứng minh ca B và C lười biếng, cần được nhắc nhở và đào tạo lại",
+"Nên xoá đi vì không thuộc phạm vi pilot, để báo cáo chỉ tập trung vào ca A",
+"Nó cho thấy mục tiêu ≤ 1,5% là bất khả thi với điều kiện hiện tại của nhà máy và cần hạ mục tiêu xuống"
 ],
 "a": 0,
 "e": "Ca B/C là <b>nhóm đối chứng (control group)</b>. Nếu tuần 9–10 có thay đổi khác (vật liệu mới, đơn hàng ít), ca B/C cũng sẽ giảm. Họ vẫn ~2,9% nên ta tự tin mức giảm ở ca A là nhờ giải pháp. Đây là tư duy evidence-based.",
@@ -648,10 +648,10 @@ const LESSONS = [
 {
 "q": "Pilot đã đạt mục tiêu (1,2% ≤ 1,5%). Giai đoạn Act nên làm gì?",
 "o": [
-"Ngừng theo dõi vì vấn đề đã được giải quyết",
-"Chạy lại pilot y hệt thêm 2 tháng",
+"Ngừng theo dõi vì vấn đề đã được giải quyết, chuyển nhân lực sang dự án khác",
+"Chạy lại pilot y hệt thêm 2 tháng ở ca A để chắc chắn kết quả không phải may mắn",
 "Chuẩn hoá: cập nhật SOP, đào tạo tất cả các ca, lắp đệm cho mọi chuyền và tiếp tục theo dõi",
-"Thưởng cho ca A và chỉ giữ giải pháp ở ca đó"
+"Thưởng cho ca A và chỉ giữ giải pháp ở ca đó, các ca khác tự quyết định có làm theo hay không tuỳ trưởng ca"
 ],
 "a": 2,
 "e": "<b>Act</b> khi thành công = <b>standardize</b>: cập nhật SOP, đào tạo, nhân rộng, và giám sát (chuyển sang SDCA). Câu tiếng Anh: <i>\"The countermeasure is effective; we will standardize it across all shifts and update WI-L2-05.\"</i>",
@@ -666,9 +666,9 @@ const LESSONS = [
 "q": "Nếu pilot không cho thấy cải thiện (vẫn 3,0%), phản ứng đúng theo PDCA là gì?",
 "o": [
 "Ở bước Act, xem lại giả thuyết nguyên nhân gốc và bắt đầu vòng Plan mới với biện pháp khác",
-"Vẫn triển khai rộng vì đã tốn tiền",
-"Tuyên bố PDCA thất bại và dừng lại",
-"Giấu kết quả với cấp quản lý"
+"Vẫn triển khai rộng cho mọi chuyền vì đã tốn tiền mua đệm cao su",
+"Tuyên bố PDCA thất bại và dừng lại, giữ nguyên cách làm cũ của chuyền",
+"Giấu kết quả với cấp quản lý và chờ thêm vài tuần xem có cải thiện không rồi mới báo cáo lại"
 ],
 "a": 0,
 "e": "Trong PDCA, kết quả âm tính vẫn là thông tin quý: giả thuyết \"nắp va khung thép\" có thể sai. Bước <b>Act</b> lúc này là <b>điều chỉnh</b> và quay lại <b>Plan</b> với giả thuyết mới.",
@@ -682,10 +682,10 @@ const LESSONS = [
 {
 "q": "Câu nào diễn đạt đúng nhất mục đích của PDCA khi giải thích cho quản lý?",
 "o": [
-"\"Đó là mẫu quản lý dự án dùng một lần.\"",
+"\"Đó là mẫu quản lý dự án dùng một lần, chạy xong 4 bước là kết thúc.\"",
 "\"Đó là chu trình lặp lại được, dùng để thử nghiệm cải tiến ở quy mô nhỏ trước khi chuẩn hoá.\"",
-"\"Đó là công cụ để quy trách nhiệm cho lỗi.\"",
-"\"Chỉ các công ty Nhật mới dùng.\""
+"\"Đó là công cụ để xác định ai gây ra lỗi trong quy trình và quy trách nhiệm cho đúng người.\"",
+"\"Đó là phương pháp riêng mà chỉ các công ty Nhật mới dùng trong nhà máy.\""
 ],
 "a": 1,
 "e": "Điểm cốt lõi: <b>lặp lại</b>, <b>thử nhỏ trước</b>, <b>dựa trên dữ liệu</b>, rồi <b>chuẩn hoá</b>.",
@@ -699,9 +699,9 @@ const LESSONS = [
 {
 "q": "Quản đốc muốn bỏ qua pilot và lắp đệm cho cả 6 chuyền ngay ngày mai. Rủi ro chính là gì?",
 "o": [
-"Không có rủi ro, càng nhanh càng tốt",
-"Chứng chỉ ISO sẽ bị huỷ",
-"Công nhân sẽ quá vui",
+"Không có rủi ro, càng triển khai nhanh thì lợi ích càng đến sớm cho cả 6 chuyền",
+"Chứng chỉ ISO sẽ bị huỷ vì thay đổi quy trình mà chưa báo cho tổ chức chứng nhận trước, rồi phải đánh giá lại từ đầu",
+"Công nhân sẽ quá vui vì có thiết bị mới, dẫn đến lơ là các bước kiểm tra khác",
 "Nếu biện pháp không hiệu quả hoặc gây tác dụng phụ, chi phí và gián đoạn bị nhân lên ở mọi chuyền, và không còn nhóm để so sánh"
 ],
 "a": 3,
@@ -717,9 +717,9 @@ const LESSONS = [
 "q": "\"Kaizen\" là gì?",
 "o": [
 "Cải tiến liên tục từng bước nhỏ với sự tham gia của mọi người",
-"Một dự án chuyển đổi lớn, tốn kém",
-"Một tiêu chuẩn kiểm tra của Nhật",
-"Một loại biểu đồ kiểm soát"
+"Một dự án chuyển đổi lớn, tốn kém, do lãnh đạo dẫn dắt trong nhiều năm",
+"Một tiêu chuẩn kiểm tra sản phẩm của Nhật Bản",
+"Một loại biểu đồ kiểm soát dùng trong sản xuất"
 ],
 "a": 0,
 "e": "<b>Kaizen</b> = \"thay đổi để tốt hơn\". Ví dụ: công nhân đề xuất đặt khay linh kiện gần hơn 30 cm, tiết kiệm 2 giây mỗi sản phẩm. Mỗi đề xuất như vậy chạy một vòng PDCA nhỏ.",
@@ -733,10 +733,10 @@ const LESSONS = [
 {
 "q": "Sau khi cải tiến đã được chuẩn hoá, vòng nào giúp giữ chuẩn mới ổn định?",
 "o": [
-"DMAIC",
+"DMAIC (Xác định – Đo – Phân tích – Cải tiến – Kiểm soát)",
 "SDCA (Chuẩn hoá – Thực hiện – Kiểm tra – Hành động)",
-"SIPOC",
-"RACI"
+"SIPOC (Nhà cung cấp – Đầu vào – Quá trình – Đầu ra – Khách hàng)",
+"RACI (Thực hiện – Chịu trách nhiệm – Tham vấn – Thông báo)"
 ],
 "a": 1,
 "e": "<b>SDCA</b> duy trì chuẩn mới; <b>PDCA</b> nâng chuẩn lên. Thiếu SDCA, sau vài tháng công nhân quay lại thói quen cũ và tỉ lệ lỗi tăng trở lại.",
@@ -801,10 +801,10 @@ const LESSONS = [
 {
 "q": "Câu hỏi nào phù hợp nhất cho bước \"Check\" sau pilot?",
 "o": [
-"\"Công nhân có thích đệm cao su không?\"",
+"\"Công nhân có thích đệm cao su không, và có muốn tiếp tục dùng ở các chuyền khác trong thời gian tới không?\"",
 "\"Tỉ lệ trầy có đạt mục tiêu không, và đệm có gây tác dụng phụ như làm chậm nhịp chuyền không?\"",
-"\"Ai là người đề xuất ý tưởng?\"",
-"\"Mỗi miếng đệm tốn bao nhiêu tiền?\""
+"\"Ai là người đề xuất ý tưởng đệm cao su, và người đó có nên được khen thưởng không?\"",
+"\"Mỗi miếng đệm tốn bao nhiêu tiền, và có nhà cung cấp nào rẻ hơn không?\""
 ],
 "a": 1,
 "e": "<b>Check</b> có 2 câu hỏi: (1) Đạt mục tiêu chưa? (2) Có <b>tác dụng phụ</b> (side effect) không? Một giải pháp giảm trầy nhưng làm chậm chuyền 10% có thể không đáng.",
@@ -818,10 +818,10 @@ const LESSONS = [
 {
 "q": "Ở giai đoạn Plan, kế hoạch sau đang thiếu gì: \"Vấn đề: nắp trầy. Biện pháp: đệm cao su. Phụ trách: trưởng chuyền 2.\"",
 "o": [
-"Người phụ trách",
-"Biện pháp đối phó",
+"Người phụ trách và người phê duyệt",
+"Biện pháp đối phó dự phòng",
 "Baseline, mục tiêu đo được và mốc thời gian",
-"Một cái logo"
+"Một cái logo và tên dự án cho dễ nhớ khi báo cáo"
 ],
 "a": 2,
 "e": "Kế hoạch thiếu <b>baseline</b> (3,0%), <b>target</b> (≤1,5%) và <b>timeline</b> (tuần 9–10). Thiếu 3 thứ này thì bước Check không thể kết luận thành công hay thất bại.",
@@ -835,10 +835,10 @@ const LESSONS = [
 {
 "q": "PDCA xuất hiện ở đâu trong ISO 9001?",
 "o": [
-"Chỉ trong Điều 8",
-"Không hề được nhắc đến",
+"Chỉ trong Điều 8, phần kiểm soát vận hành sản xuất",
+"Không hề được nhắc đến, PDCA là công cụ riêng",
 "Làm nền cho toàn bộ cấu trúc: Plan (4–6), Do (7–8), Check (9), Act (10)",
-"Chỉ trong phụ lục dành cho công ty phần mềm"
+"Chỉ trong phụ lục dành cho công ty phần mềm và dịch vụ (không áp dụng cho nhà máy)"
 ],
 "a": 2,
 "e": "PDCA là \"xương sống\" của ISO 9001, vừa ở cấp toàn hệ thống vừa ở cấp từng quá trình.",
@@ -852,10 +852,10 @@ const LESSONS = [
 {
 "q": "Đệm cao su giảm được trầy nhưng dữ liệu mới cho thấy thỉnh thoảng nắp bị nghiêng. Bạn nên làm gì?",
 "o": [
-"Bỏ qua, mục tiêu đã đạt rồi",
-"Tháo đệm ngay và quay về mức 3,0%",
+"Bỏ qua, mục tiêu giảm trầy đã đạt rồi nên không cần mở thêm vấn đề hay phân tích thêm",
+"Tháo đệm ngay và quay về cách làm cũ dù tỉ lệ trầy sẽ lại lên 3,0%",
 "Xem đây là vấn đề mới: chạy một vòng PDCA mới để điều chỉnh thiết kế đệm",
-"Công khai đổ lỗi cho nhà cung cấp đệm"
+"Công khai đổ lỗi cho nhà cung cấp đệm và yêu cầu họ đền bù chi phí"
 ],
 "a": 2,
 "e": "Cải tiến liên tục nghĩa là vòng PDCA tiếp nối vòng PDCA. Giữ lợi ích đã đạt và mở <b>vòng mới</b> để xử lý tác dụng phụ.",
@@ -869,10 +869,10 @@ const LESSONS = [
 {
 "q": "Câu nào thông báo kết quả Check thành công cho Client tốt nhất?",
 "o": [
-"\"Chúng tôi nghĩ giờ đã tốt hơn.\"",
+"\"Chúng tôi nghĩ giờ đã tốt hơn nhiều, công nhân cũng thấy dễ làm hơn trước.\"",
 "\"Pilot giảm tỉ lệ trầy từ 3,0% xuống 1,2% so với mục tiêu 1,5%; chúng tôi sẽ chuẩn hoá cho tất cả các ca trước tuần 12.\"",
-"\"Ca A làm việc chăm chỉ hơn.\"",
-"\"Chúng tôi đã sửa xong vĩnh viễn.\""
+"\"Kết quả tốt là nhờ ca A làm việc chăm chỉ hơn các ca khác trong suốt đợt thử, nên chúng tôi sẽ nhân rộng tinh thần làm việc đó.\"",
+"\"Chúng tôi đã sửa xong vĩnh viễn, lỗi trầy nắp sẽ không bao giờ quay lại nữa.\""
 ],
 "a": 1,
 "e": "Báo cáo chuẩn có: <b>baseline → result → target → next step + deadline</b>. Đây là mẫu câu nên dùng cho mọi báo cáo cải tiến. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>The pilot reduced the scratch rate from 3.0% to 1.2% against a 1.5% target; we will standardize it across all shifts by week 12.</i></span>",
@@ -887,9 +887,9 @@ const LESSONS = [
 "q": "Ai nên tham gia vòng PDCA của chuyền 2?",
 "o": [
 "Một nhóm liên chức năng (cross-functional): công nhân, trưởng chuyền, bảo trì và chất lượng",
-"Chỉ lãnh đạo cấp cao",
-"Chỉ Quality Lead",
-"Chỉ Client"
+"Chỉ lãnh đạo cấp cao, vì họ có quyền quyết định nguồn lực cho chuyền",
+"Chỉ Quality Lead, để bảo đảm vòng PDCA được làm đúng phương pháp",
+"Chỉ Client, vì họ là người nhận sản phẩm và đặt ra yêu cầu chất lượng của dự án"
 ],
 "a": 0,
 "e": "Cải tiến hiệu quả cần <b>cross-functional team</b>: người vận hành biết vấn đề thực tế, bảo trì lắp đệm, QA thiết kế đo lường. Đây cũng là nguyên tắc Engagement of people của ISO.",
@@ -903,10 +903,10 @@ const LESSONS = [
 {
 "q": "Lợi ích lớn nhất của việc chạy nhiều vòng PDCA nhỏ thay vì một thay đổi lớn mỗi năm là gì?",
 "o": [
-"Không cần dữ liệu",
-"Ít họp hơn",
+"Không cần dữ liệu, chỉ cần làm thử và cảm nhận kết quả",
+"Ít họp hơn, đội tập trung sản xuất thay vì bàn bạc cải tiến",
 "Học nhanh hơn với rủi ro thấp hơn, và cải tiến được cộng dồn liên tục",
-"Chuyên gia đánh giá thích ít thay đổi"
+"Chuyên gia đánh giá thích ít thay đổi, hồ sơ gọn hơn khi audit hằng năm"
 ],
 "a": 2,
 "e": "Nhiều vòng nhỏ = học nhanh, rủi ro thấp, lợi ích cộng dồn. Đây là tinh thần <b>Kaizen</b>: 1% tốt hơn mỗi tuần sẽ thành rất lớn sau một năm.",
@@ -970,10 +970,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Pilot đã đạt mục tiêu. Giai đoạn Act nên:",
 "o": [
-"Ngừng đo lường",
+"Ngừng đo lường để tiết kiệm thời gian cho chuyền sản xuất",
 "Chuẩn hoá giải pháp, cập nhật SOP và đào tạo mọi người",
-"Lặp lại pilot vô thời hạn",
-"Huỷ dự án"
+"Lặp lại pilot vô thời hạn cho chắc chắn hơn",
+"Huỷ dự án vì vấn đề đã được giải quyết"
 ],
 "a": 1,
 "e": "Thành công → <b>standardize</b> và chuyển sang duy trì (SDCA).",
@@ -1022,9 +1022,9 @@ const LESSONS = [
 "q": "(Ôn bài) \"Kaizen\" nghĩa là:",
 "o": [
 "Cải tiến nhỏ, liên tục, mọi người cùng tham gia",
-"Một thay đổi lớn làm một lần",
-"Một quy định an toàn",
-"Một loại đánh giá"
+"Một thay đổi lớn, làm một lần do lãnh đạo chỉ đạo",
+"Một quy định an toàn lao động tại xưởng",
+"Một loại đánh giá nội bộ của Nhật"
 ],
 "a": 0,
 "e": "<b>Kaizen</b> = cải tiến nhỏ, liên tục, mọi người cùng tham gia.",
@@ -1043,7 +1043,7 @@ const LESSONS = [
 "Suppliers (Nhà cung cấp)",
 "Inputs (Đầu vào)",
 "Process (Quá trình)",
-"Customers (Khách hàng)"
+"Customers (Khách hàng nhận)"
 ],
 "a": 0,
 "e": "Kho cung cấp linh kiện → <b>Supplier</b> (nhà cung cấp nội bộ). Còn bản thân <b>spare parts</b> là <b>Input</b>. Phân biệt: Supplier là \"ai\", Input là \"cái gì\".",
@@ -1057,10 +1057,10 @@ const LESSONS = [
 {
 "q": "Mục nào là Đầu ra (Output) của quy trình sửa chữa bảo hành?",
 "o": [
-"Nồi lỗi nhận từ khách hàng",
+"Nồi lỗi nhận từ khách hàng kèm phiếu bảo hành khi bắt đầu",
 "Nồi đã sửa và đã test an toàn được trả cho khách hàng",
-"Linh kiện thay thế",
-"Kỹ thuật viên"
+"Linh kiện thay thế lấy từ kho linh kiện",
+"Kỹ thuật viên đã được đào tạo sửa chữa"
 ],
 "a": 1,
 "e": "<b>Output</b> là kết quả quá trình tạo ra: nồi đã sửa, đã test an toàn, trả về khách (kèm biên bản sửa chữa). Mỗi output nên có yêu cầu đo được, ví dụ \"returned within 5 days, passes safety test\".",
@@ -1077,7 +1077,7 @@ const LESSONS = [
 "Khoảng 4 đến 7 bước",
 "1 bước",
 "25 đến 30 bước",
-"Càng nhiều càng tốt"
+"Càng nhiều bước càng tốt"
 ],
 "a": 0,
 "e": "SIPOC là bức tranh tổng quan (high-level), thường <b>4–7 bước</b>, mỗi bước bắt đầu bằng động từ (Receive, Diagnose, Repair, Test, Return). Chi tiết hơn sẽ làm ở process map.",
@@ -1091,9 +1091,9 @@ const LESSONS = [
 {
 "q": "Vì sao SIPOC thường được lập ngay đầu dự án cải tiến?",
 "o": [
-"Để tính ngân sách dự án",
-"Để quy trách nhiệm cho chậm trễ",
-"Để thay thế SOP",
+"Để tính ngân sách dự án và phân bổ chi phí cho từng bộ phận liên quan",
+"Để quy trách nhiệm cho chậm trễ, biết bộ phận nào làm chậm quá trình",
+"Để thay thế SOP, vì SIPOC đã mô tả đủ các bước làm việc chi tiết",
 "Để các bên thống nhất phạm vi: quá trình bắt đầu và kết thúc ở đâu, ai cung cấp và ai nhận"
 ],
 "a": 3,
@@ -1109,9 +1109,9 @@ const LESSONS = [
 "q": "Thứ tự nào thường được khuyên dùng khi lập SIPOC?",
 "o": [
 "Bắt đầu từ Process, rồi Outputs và Customers, sau đó Inputs và Suppliers",
-"Đi đúng từ trái sang phải S → I → P → O → C",
-"Chỉ cột Customers",
-"Thứ tự ngẫu nhiên"
+"Đi đúng từ trái sang phải S → I → P → O → C, bắt đầu từ nhà cung cấp đến khách hàng",
+"Chỉ cần điền cột Customers, các cột còn lại suy ra sau",
+"Thứ tự tuỳ ý, miễn là điền đủ cả 5 cột trước khi họp"
 ],
 "a": 0,
 "e": "Bắt đầu từ <b>P</b> giúp xác định ranh giới; từ đó suy ra <b>O, C</b> (tạo ra gì, cho ai) rồi <b>I, S</b> (cần gì, từ ai). Đây là cách các facilitator chuyên nghiệp hay làm trong workshop.",
@@ -1125,10 +1125,10 @@ const LESSONS = [
 {
 "q": "Bước nào trong case rõ ràng là thời gian chờ không tạo giá trị?",
 "o": [
-"Bước 3 Chẩn đoán và Bước 5 Sửa chữa",
-"Chỉ Bước 1 và Bước 7",
+"Bước 3 Chẩn đoán lỗi và Bước 5 Sửa chữa, thay linh kiện cho khách",
+"Chỉ Bước 1 Tiếp nhận và Bước 7 Trả sản phẩm cho khách",
 "Bước 2 Chờ kỹ thuật viên và phần lớn Bước 4 chờ linh kiện",
-"Không bước nào, mọi bước đều tạo giá trị"
+"Không bước nào, mọi bước đều tạo giá trị cho khách hàng"
 ],
 "a": 2,
 "e": "<b>Chờ đợi (waiting)</b> là một trong các loại lãng phí kinh điển. Bước 2 (3 ngày) và phần lớn bước 4 (4 ngày) chiếm 7/12 ngày. Đây là nơi nên ưu tiên cải tiến, không phải \"làm kỹ thuật viên sửa nhanh hơn\".",
@@ -1176,9 +1176,9 @@ const LESSONS = [
 {
 "q": "Bước 6 kiểm tra lại đúng bài test an toàn đã làm ở bước 5. Nên phân loại bước này thế nào?",
 "o": [
-"Tạo giá trị (Value-added)",
-"Do khách hàng yêu cầu",
-"Bắt buộc theo nghiệp vụ, không bao giờ được bỏ",
+"Tạo giá trị (Value-added), vì kiểm thêm giúp khách an tâm",
+"Do khách hàng yêu cầu, nên phải giữ nguyên trong quy trình",
+"Bắt buộc theo nghiệp vụ, không bao giờ được bỏ dù đã kiểm ở bước 5",
 "Không tạo giá trị (kiểm tra lặp) và là ứng viên cần loại bỏ"
 ],
 "a": 3,
@@ -1193,10 +1193,10 @@ const LESSONS = [
 {
 "q": "Sơ đồ nào thể hiện rõ nhất các điểm bàn giao (handoff) giữa Lễ tân, Kỹ thuật viên, Kho và Giao vận?",
 "o": [
-"Biểu đồ tròn",
+"Biểu đồ tròn theo thời gian của từng bộ phận",
 "Sơ đồ quy trình theo làn bộ phận (Swimlane)",
-"Histogram",
-"Chỉ biểu đồ Gantt"
+"Histogram thời gian xử lý của từng bộ phận",
+"Chỉ cần biểu đồ Gantt tiến độ sửa chữa"
 ],
 "a": 1,
 "e": "<b>Swimlane diagram</b> chia sơ đồ theo bộ phận, giúp nhìn thấy mỗi lần \"chuyền bóng\" (handoff). Chỗ handoff giữa Technician và Warehouse (bước 4) chính là nơi mất 4 ngày.",
@@ -1227,10 +1227,10 @@ const LESSONS = [
 {
 "q": "Chuyền lắp ráp nhận linh kiện từ kho nội bộ. Đối với kho, chuyền lắp ráp là:",
 "o": [
-"Nhà cung cấp",
-"Cơ quan quản lý",
+"Nhà cung cấp nội bộ (Internal supplier)",
+"Cơ quan quản lý nội bộ (Internal regulator)",
 "Khách hàng nội bộ (Internal customer)",
-"Đối thủ cạnh tranh"
+"Đối thủ cạnh tranh nội bộ về nguồn lực"
 ],
 "a": 2,
 "e": "<b>Internal customer</b>: bộ phận nhận đầu ra của bạn trong cùng công ty. Tư duy này giúp mỗi bộ phận đặt yêu cầu dịch vụ rõ ràng với nhau (ví dụ OLA ở Mô-đun 4).",
@@ -1244,10 +1244,10 @@ const LESSONS = [
 {
 "q": "Đâu là một yêu cầu CTQ (Critical to Quality) tốt cho đầu ra \"nồi đã sửa\"?",
 "o": [
-"\"Sửa cho đẹp\"",
-"\"Kỹ thuật viên thân thiện\"",
+"\"Sửa cho đẹp, sạch sẽ như mới trước khi trả lại cho khách hàng\"",
+"\"Kỹ thuật viên thân thiện, giải thích rõ ràng cho khách khi trả máy\"",
 "\"Trả máy trong 5 ngày làm việc và đạt test cách điện 1.500 V\"",
-"\"Dùng linh kiện đắt tiền\""
+"\"Dùng linh kiện đắt tiền nhất để bảo đảm nồi bền hơn lúc mới mua\""
 ],
 "a": 2,
 "e": "<b>CTQ</b> chuyển \"tiếng nói khách hàng\" (VOC) thành yêu cầu <b>đo được</b>: thời gian, thông số kỹ thuật. Có CTQ thì mới đặt KPI và Acceptance Criteria được.",
@@ -1261,9 +1261,9 @@ const LESSONS = [
 {
 "q": "Phạm vi dự án ghi: \"Từ lúc tạo phiếu đến lúc trả sản phẩm.\" Hoạt động nào NẰM NGOÀI phạm vi?",
 "o": [
-"Chẩn đoán lỗi",
-"Chờ linh kiện",
-"Trả sản phẩm",
+"Chẩn đoán lỗi của nồi",
+"Chờ linh kiện từ kho tổng",
+"Trả sản phẩm đã sửa xong cho khách hàng",
 "Thiết kế lại mâm nhiệt RC-500"
 ],
 "a": 3,
@@ -1278,10 +1278,10 @@ const LESSONS = [
 {
 "q": "Cải tiến nào tấn công vào lãng phí lớn nhất trong luồng hiện tại?",
 "o": [
-"Đào tạo kỹ thuật viên sửa nhanh hơn 20%",
-"Mua quầy lễ tân đẹp hơn",
+"Đào tạo kỹ thuật viên sửa nhanh hơn 20% so với thời gian hiện tại ở mỗi bước",
+"Mua quầy lễ tân đẹp hơn để khách thấy dịch vụ chuyên nghiệp hơn",
 "Dự trữ sẵn 10 linh kiện thay thế hay dùng nhất tại trung tâm sửa chữa",
-"Thêm một lần kiểm tra thứ ba"
+"Thêm một lần kiểm tra thứ ba trước khi trả để chắc chắn không lỗi"
 ],
 "a": 2,
 "e": "Chờ linh kiện mất 4 ngày, lớn nhất trong luồng. Dự trữ sẵn 10 linh kiện hay dùng (dựa trên dữ liệu Pareto) có thể cắt phần lớn thời gian này. Luôn ưu tiên tấn công <b>bottleneck</b> lớn nhất.",
@@ -1295,10 +1295,10 @@ const LESSONS = [
 {
 "q": "Hàng SIPOC nào được viết đúng?",
 "o": [
-"S: Linh kiện | I: Kho",
+"S: Linh kiện | I: Kho | P: Tiếp nhận &amp; ghi phiếu | O: Nồi đã sửa | C: Khách hàng",
 "S: Khách hàng | I: Nồi lỗi + phiếu bảo hành | P: Tiếp nhận &amp; ghi phiếu | O: Phiếu sửa chữa | C: Kỹ thuật viên",
-"S: Kỹ thuật viên | I: Niềm vui | P: Làm việc | O: Tiền | C: Ngân hàng",
-"S: Sửa chữa | I: Trả hàng | P: Khách hàng"
+"S: Kỹ thuật viên | I: Niềm vui | P: Làm việc | O: Tiền lương | C: Ngân hàng",
+"S: Sửa chữa | I: Trả hàng | P: Khách hàng | O: Kho linh kiện | C: Phiếu bảo hành"
 ],
 "a": 1,
 "e": "Ở bước tiếp nhận, khách hàng vừa là <b>Supplier</b> (cung cấp nồi lỗi) vừa là <b>Customer</b> cuối của cả quá trình. Đây là điểm đặc trưng của quy trình dịch vụ.",
@@ -1312,10 +1312,10 @@ const LESSONS = [
 {
 "q": "Bước bắt buộc \"test cách điện 1.500 V\" không được khách hàng trực tiếp coi trọng. Bạn nên làm gì với bước này?",
 "o": [
-"Bỏ đi để tiết kiệm thời gian",
-"Làm 2 lần cho an toàn hơn",
+"Bỏ đi để tiết kiệm thời gian sửa chữa",
+"Làm 2 lần liên tiếp cho an toàn hơn",
 "Giữ lại, nhưng làm cho thật hiệu quả",
-"Giao cho khách hàng tự làm"
+"Giao cho khách hàng tự kiểm tra khi nhận"
 ],
 "a": 2,
 "e": "<b>Business-required NVA</b> (bắt buộc theo luật/an toàn) phải giữ, nhưng tối ưu: thiết bị test nhanh hơn, ghép vào bước sửa chữa. Không được loại bỏ chỉ để đẹp chỉ số.",
@@ -1330,9 +1330,9 @@ const LESSONS = [
 "q": "Câu tóm tắt nào trình bày kết quả phân tích quy trình cho cấp quản lý tốt nhất?",
 "o": [
 "\"Chỉ 1,5 trong 12 ngày là tạo giá trị; 7 ngày là chờ kỹ thuật viên và linh kiện. Chúng tôi đề xuất dự trữ linh kiện và bỏ bước kiểm tra lặp.\"",
-"\"Quy trình tệ.\"",
-"\"Kỹ thuật viên làm chậm.\"",
-"\"Chúng ta cần một toà nhà mới.\""
+"\"Quy trình hiện tại khá tệ, cần được thay đổi toàn bộ càng sớm càng tốt để khách hàng không phàn nàn nữa.\"",
+"\"Kỹ thuật viên làm chậm nên khách phải chờ 12 ngày; chúng tôi đề xuất thay người và tăng chỉ tiêu mỗi ngày.\"",
+"\"Trung tâm quá chật nên luồng bị tắc; chúng ta cần một toà nhà mới để mở rộng khu sửa chữa và kho.\""
 ],
 "a": 0,
 "e": "Câu tóm tắt chuẩn: <b>insight bằng số liệu → nguyên nhân chính → đề xuất hành động</b>. Management bận rộn cần đọc 2 câu là hiểu. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Only 1.5 of 12 days are value-added; 7 days are waiting for technicians and parts. We propose a parts buffer and removing the duplicate inspection.</i></span>",
@@ -1363,10 +1363,10 @@ const LESSONS = [
 {
 "q": "SIPOC, sơ đồ quy trình và SOP có liên quan với nhau. Thứ tự nào thể hiện mức chi tiết tăng dần?",
 "o": [
-"SOP → SIPOC → Sơ đồ quy trình",
+"SOP → SIPOC → Sơ đồ quy trình (từ chi tiết đến tổng quan)",
 "SIPOC → Sơ đồ quy trình → SOP / Hướng dẫn công việc (WI)",
-"Sơ đồ quy trình → SOP → SIPOC",
-"Cả ba có mức chi tiết như nhau"
+"Sơ đồ quy trình → SOP → SIPOC / Hướng dẫn công việc",
+"Cả ba có mức chi tiết như nhau, chỉ khác cách trình bày"
 ],
 "a": 1,
 "e": "<b>SIPOC</b> (1 trang tổng quan) → <b>Process map</b> (luồng, quyết định, handoff) → <b>SOP/WI</b> (từng thao tác, thông số). Bài tiếp theo bạn sẽ học viết SOP.",
@@ -1416,7 +1416,7 @@ const LESSONS = [
 "Input (Đầu vào)",
 "Supplier (Nhà cung cấp)",
 "Output (Đầu ra)",
-"Customer (Khách hàng)"
+"Customer (Khách hàng nội bộ)"
 ],
 "a": 1,
 "e": "Kho = <b>Supplier</b>, linh kiện = <b>Input</b>.",
@@ -1433,7 +1433,7 @@ const LESSONS = [
 "1 bước",
 "50 bước chi tiết",
 "4–7 bước tổng quan",
-"Không có bước nào"
+"Không có bước cố định nào"
 ],
 "a": 2,
 "e": "SIPOC ở mức tổng quan: <b>4–7 bước</b>.",
@@ -1502,7 +1502,7 @@ const LESSONS = [
 "o": [
 "Hướng dẫn công việc (Work Instruction)",
 "Quy trình (Procedure / SOP)",
-"Chính sách chất lượng (Quality Policy)",
+"Chính sách chất lượng (Quality Policy) của công ty",
 "Hồ sơ (Record)"
 ],
 "a": 0,
@@ -1535,9 +1535,9 @@ const LESSONS = [
 "q": "Vấn đề lớn nhất của tiêu đề bản nháp \"Lid SOP\" (không số hiệu, không phiên bản, không người duyệt) là gì?",
 "o": [
 "Không thể kiểm soát: không ai biết phiên bản nào là hiện hành hay đã được duyệt chưa",
-"Nó quá ngắn",
-"Phải viết hoàn toàn bằng tiếng Việt",
-"ISO 9001 không bắt buộc tiêu đề"
+"Nó quá ngắn, chưa mô tả được nội dung của quy trình lắp nắp",
+"Phải viết hoàn toàn bằng tiếng Việt để công nhân trên chuyền hiểu",
+"Không có vấn đề gì, vì ISO 9001 không bắt buộc tài liệu phải có tiêu đề"
 ],
 "a": 0,
 "e": "Clause 7.5 yêu cầu tài liệu được <b>identified</b> (số hiệu, tên), có <b>revision</b> và được <b>approved</b>. Không có header chuẩn thì không kiểm soát được phiên bản, dẫn tới tình trạng ca đêm dùng nhầm Rev 01.",
@@ -1551,10 +1551,10 @@ const LESSONS = [
 {
 "q": "Viết lại bước 3 \"Siết vít cho đúng.\" Phiên bản nào tốt nhất?",
 "o": [
-"\"Siết vít thật cẩn thận.\"",
-"\"Siết vít càng chặt càng tốt.\"",
+"\"Siết vít thật cẩn thận theo hướng dẫn của trưởng chuyền.\"",
+"\"Siết 4 vít càng chặt càng tốt để nắp không bị lỏng khi dùng.\"",
 "\"Siết 4 vít M3 theo hình chữ X đến 1,2 ± 0,1 N·m bằng tô vít lực TD-03.\"",
-"\"Hỏi trưởng chuyền xem siết chặt bao nhiêu.\""
+"\"Trước khi siết, hỏi trưởng chuyền xem cần siết chặt bao nhiêu cho từng lô nắp.\""
 ],
 "a": 2,
 "e": "Bước SOP tốt có: <b>động từ mệnh lệnh</b>, đối tượng cụ thể (4 vít M3), <b>thông số + dung sai</b> (1,2 ± 0,1 N·m), <b>dụng cụ</b> (TD-03) và trình tự (hình chữ X). Hai người khác nhau đọc sẽ làm giống nhau.",
@@ -1568,10 +1568,10 @@ const LESSONS = [
 {
 "q": "Viết lại bước 4 \"Kiểm tra nắp trông ổn không.\" Phiên bản nào bổ sung tiêu chí chấp nhận rõ ràng?",
 "o": [
-"\"Kiểm tra nắp trông thật đẹp.\"",
+"\"Kiểm tra nắp trông thật đẹp, sáng bóng và không có gì bất thường trước khi chuyển sang công đoạn đóng gói.\"",
 "\"Kiểm tra ngoại quan nắp dưới ánh sáng 1.000 lux ở khoảng cách 30 cm: không vết trầy dài quá 2 mm, không móp. So với mẫu giới hạn BS-L-01.\"",
-"\"Kiểm tra nắp thật nhanh.\"",
-"\"Bảo đảm khách hàng sẽ thích.\""
+"\"Kiểm tra nắp thật nhanh bằng mắt thường để không làm chậm nhịp chuyền, nghi ngờ thì báo trưởng chuyền.\"",
+"\"Bảo đảm khách hàng sẽ thích chiếc nắp này khi mở hộp, giống như sản phẩm mẫu trưng bày ở cửa hàng.\""
 ],
 "a": 1,
 "e": "Kiểm tra ngoại quan cần: <b>điều kiện kiểm</b> (ánh sáng, khoảng cách), <b>tiêu chí</b> (trầy &gt; 2 mm là lỗi) và <b>mẫu giới hạn</b> (boundary sample) để mọi người cùng chuẩn. Đây chính là cách viết acceptance criteria.",
@@ -1585,9 +1585,9 @@ const LESSONS = [
 {
 "q": "Viết lại bước 5 \"Nếu có vấn đề thì báo cho ai đó.\" Phiên bản nào tốt nhất?",
 "o": [
-"\"Tự sửa lấy.\"",
-"\"Vứt cái nắp đi.\"",
-"\"Để sau hẵng báo.\"",
+"\"Nếu phát hiện lỗi trên chuyền, tự sửa lấy tại chỗ cho nhanh rồi tiếp tục chuyển nắp sang công đoạn sau như bình thường.\"",
+"\"Nếu phát hiện lỗi, vứt cái nắp đó vào thùng rác cạnh chuyền và lấy nắp mới để lắp tiếp, không cần ghi lại.\"",
+"\"Nếu phát hiện lỗi, cứ để sau hẵng báo, gom lại cuối ca báo một lần cho trưởng chuyền đỡ mất thời gian.\"",
 "\"Nếu phát hiện lỗi, đặt nắp vào thùng NG màu đỏ, ghi vào biểu mẫu F-PRD-012-01 và báo ngay cho trưởng chuyền.\""
 ],
 "a": 3,
@@ -1603,9 +1603,9 @@ const LESSONS = [
 "q": "Ca đêm vẫn dùng bản Rev 01. Hành động kiểm soát tài liệu đúng là gì?",
 "o": [
 "Thu hồi và huỷ (hoặc đóng dấu \"OBSOLETE\") mọi bản Rev 01, dán Rev 02 và đào tạo ca đêm có hồ sơ đào tạo",
-"Giữ cả hai bản, công nhân tự chọn",
-"Chỉ gửi email Rev 02 cho các quản lý",
-"Chờ đến kỳ đánh giá sau"
+"Giữ cả hai bản ở chuyền, công nhân tự chọn bản phù hợp với thói quen của mình",
+"Chỉ gửi email Rev 02 cho các quản lý và nhờ họ nhắc lại cho ca đêm khi có dịp",
+"Chờ đến kỳ đánh giá nội bộ sau rồi xử lý một lần cho tất cả các tài liệu cũ"
 ],
 "a": 0,
 "e": "Document control yêu cầu: chỉ <b>phiên bản hiện hành</b> có tại điểm sử dụng; bản cũ phải <b>thu hồi</b> hoặc đánh dấu <b>OBSOLETE</b>; người dùng được <b>đào tạo</b> và có hồ sơ. Đây là lỗi audit rất hay gặp.",
@@ -1636,10 +1636,10 @@ const LESSONS = [
 {
 "q": "Đâu là một câu \"Mục đích\" (Purpose) tốt?",
 "o": [
-"\"Để lắp nắp.\"",
+"\"Để lắp nắp RC-500 lên thân nồi tại chuyền lắp ráp số 2 theo đúng các bước được mô tả trong tài liệu này.\"",
 "\"Bảo đảm nắp RC-500 được lắp đồng nhất, đạt yêu cầu lực siết và ngoại quan, nhằm phòng ngừa nắp lỏng và trầy xước.\"",
-"\"Vì chuyên gia đánh giá yêu cầu.\"",
-"\"Xem mục 5.\""
+"\"Vì chuyên gia đánh giá yêu cầu mỗi công đoạn phải có SOP, nên tài liệu này được lập để đáp ứng kỳ audit.\"",
+"\"Xem mục 5 – Các bước thực hiện để biết chi tiết cách lắp nắp và các thông số kỹ thuật cần tuân thủ.\""
 ],
 "a": 1,
 "e": "<b>Purpose</b> nêu lý do tồn tại của SOP và rủi ro nó kiểm soát. Purpose rõ giúp người làm hiểu \"vì sao\", từ đó tuân thủ tốt hơn.",
@@ -1653,10 +1653,10 @@ const LESSONS = [
 {
 "q": "Ai nên phê duyệt SOP-PRD-012 trước khi ban hành?",
 "o": [
-"Bất kỳ công nhân nào",
+"Bất kỳ công nhân nào trên chuyền, vì họ là người trực tiếp làm theo SOP",
 "Người có thẩm quyền được quy định trong thủ tục kiểm soát tài liệu (ví dụ Quản lý sản xuất và Quality Lead)",
-"Client",
-"Không ai cả, nó chỉ là bản nháp"
+"Client, vì SOP ảnh hưởng đến chất lượng sản phẩm mà họ nhận",
+"Không ai cả, vì đây chỉ là bản nháp nên cứ ban hành rồi sửa dần, miễn là ghi rõ \"bản nháp\" ở đầu trang để mọi người biết"
 ],
 "a": 1,
 "e": "Phê duyệt bởi người có thẩm quyền (thường là <b>process owner</b> + <b>QA</b>). Người viết không nên tự duyệt để có góc nhìn độc lập.",
@@ -1670,9 +1670,9 @@ const LESSONS = [
 {
 "q": "Cách tốt nhất để thẩm định một SOP mới trước khi ban hành là gì?",
 "o": [
-"Gửi email và cho rằng mọi người sẽ đọc",
-"Dịch sang 5 thứ tiếng",
-"Để tư vấn viên duyệt",
+"Gửi email cho toàn bộ chuyền và cho rằng mọi người sẽ đọc và làm theo đúng",
+"Dịch sang 5 thứ tiếng để mọi công nhân, kể cả người nước ngoài, đều đọc được, rồi phát cho từng người tại chuyền ngay",
+"Để tư vấn viên ISO duyệt nội dung vì họ nắm rõ yêu cầu của tiêu chuẩn",
 "Chạy thử tại chuyền cùng công nhân (walk-through) và kiểm tra một người mới có làm theo được mà không cần hỏi không"
 ],
 "a": 3,
@@ -1687,10 +1687,10 @@ const LESSONS = [
 {
 "q": "Hồ sơ đo lực siết nắp phải được lưu 3 năm. Mục nào của SOP nên ghi điều này?",
 "o": [
-"Mục đích (Purpose)",
+"Mục đích của tài liệu (Purpose)",
 "Hồ sơ (Records – thời hạn lưu)",
-"Phạm vi (Scope)",
-"Định nghĩa (Definitions)"
+"Phạm vi áp dụng (Scope)",
+"Định nghĩa thuật ngữ (Definitions)"
 ],
 "a": 1,
 "e": "Mục <b>Records</b> ghi: tên biểu mẫu, nơi lưu, người lưu, <b>retention period</b> (thời hạn lưu) và cách huỷ. Thời hạn thường căn cứ bảo hành sản phẩm hoặc yêu cầu Client.",
@@ -1704,10 +1704,10 @@ const LESSONS = [
 {
 "q": "Vì sao các bước trong SOP nên viết ở dạng mệnh lệnh (\"Đặt\", \"Siết\", \"Ghi\")?",
 "o": [
-"Nghe lịch sự hơn",
-"ISO 9001 cấm các dạng khác",
+"Nghe lịch sự và chuyên nghiệp hơn khi trình cho Client",
+"ISO 9001 cấm viết các bước SOP theo những dạng câu khác",
 "Làm cho mỗi hành động rõ ràng, không thể hiểu sai với người vận hành",
-"Rút ngắn tài liệu 90%"
+"Rút ngắn tài liệu tới 90% nên in ít giấy và đọc nhanh hơn"
 ],
 "a": 2,
 "e": "Câu mệnh lệnh bắt đầu bằng động từ giúp người đọc biết <b>chính xác phải làm gì</b>. Đây là chuẩn viết kỹ thuật (technical writing) quốc tế.",
@@ -1721,10 +1721,10 @@ const LESSONS = [
 {
 "q": "Một kỹ sư dùng bút sửa trực tiếp giá trị lực siết trên bản SOP in. Điều này sai ở đâu?",
 "o": [
-"Không sai gì, làm vậy nhanh hơn",
-"Nhà máy không cho phép dùng bút",
+"Không sai gì, làm vậy nhanh hơn và công nhân thấy ngay giá trị mới khi dùng bản in",
+"Sai vì nhà máy không cho phép dùng bút mực tại khu vực chuyền lắp ráp",
 "Bỏ qua bước xem xét, phê duyệt và kiểm soát phiên bản; mọi thay đổi phải qua yêu cầu thay đổi chính thức (change request)",
-"Lẽ ra phải dùng bút chì"
+"Lẽ ra phải dùng bút chì để sau này có thể tẩy đi nếu cần đổi lại giá trị cũ"
 ],
 "a": 2,
 "e": "Sửa tay trên bản in = <b>uncontrolled change</b>. Người khác không biết, không có phê duyệt, không đào tạo. Mọi thay đổi phải qua <b>change request</b> → review → approve → ban hành revision mới.",
@@ -1738,10 +1738,10 @@ const LESSONS = [
 {
 "q": "Mục nào thuộc \"Lịch sử sửa đổi\" (Revision history)?",
 "o": [
-"\"Công nhân: An, Bình, Chi.\"",
-"\"Nắp màu xanh.\"",
+"\"Công nhân thực hiện: An, Bình, Chi – Chuyền 2 – Ca A và ca B.\"",
+"\"Nắp màu xanh dương, logo in ở giữa, dùng cho dòng RC-500 bản xuất khẩu.\"",
 "\"Rev 02 – 15/11 – Đổi lực siết từ 1,0 lên 1,2 N·m do khiếu nại nắp lỏng – Duyệt bởi Quality Lead\"",
-"\"Ăn trưa lúc 11:30.\""
+"\"Ăn trưa lúc 11:30, nghỉ giữa ca 15 phút lúc 15:00 tại khu vực chung.\""
 ],
 "a": 2,
 "e": "Revision history ghi: <b>số revision, ngày, nội dung thay đổi, lý do, người duyệt</b>. Giúp truy vết khi có sự cố: \"lỗi bắt đầu từ khi đổi thông số nào?\".",
@@ -1755,9 +1755,9 @@ const LESSONS = [
 {
 "q": "Khác biệt giữa \"Biểu mẫu\" (Form) và \"Hồ sơ\" (Record) là gì?",
 "o": [
-"Không có khác biệt",
-"Biểu mẫu là bản điện tử; hồ sơ là bản giấy",
-"Hồ sơ là mẫu trống; biểu mẫu là bản đã điền",
+"Không có khác biệt, hai tên gọi dùng thay thế cho nhau",
+"Biểu mẫu là bản điện tử trên hệ thống; hồ sơ là bản giấy lưu trong tủ",
+"Hồ sơ là mẫu trống được kiểm soát; biểu mẫu là bản đã điền làm bằng chứng",
 "Biểu mẫu là mẫu trống (được kiểm soát như tài liệu); hồ sơ là biểu mẫu đã điền (bằng chứng)"
 ],
 "a": 3,
@@ -1773,7 +1773,7 @@ const LESSONS = [
 "q": "Cách làm nào giúp SOP dễ làm theo hơn tại hiện trường?",
 "o": [
 "Đoạn văn dài, ngôn ngữ pháp lý",
-"Chỉ viết bằng tiếng Anh cho công nhân Việt Nam",
+"Chỉ viết bằng tiếng Anh cho công nhân Việt Nam cho đúng thuật ngữ",
 "Cất SOP trong phòng quản lý",
 "Các bước ngắn, đánh số, kèm ảnh ví dụ đúng và sai"
 ],
@@ -1789,10 +1789,10 @@ const LESSONS = [
 {
 "q": "Client hỏi: \"Làm sao các bạn bảo đảm công nhân làm theo SOP mới nhất?\" Câu trả lời tốt nhất:",
 "o": [
-"\"Chúng tôi tin họ.\"",
+"\"Chúng tôi tin công nhân của mình, họ đều có nhiều năm kinh nghiệm và luôn làm đúng hướng dẫn của trưởng chuyền.\"",
 "\"Tại vị trí làm việc chỉ có phiên bản hiện hành, bản cũ được thu hồi, và công nhân được đào tạo có ký hồ sơ trước mỗi lần thay đổi.\"",
-"\"Chúng tôi có rất nhiều SOP.\"",
-"\"Năm sau chúng tôi sẽ kiểm tra.\""
+"\"Chúng tôi có rất nhiều SOP cho mọi công đoạn, tất cả đều được lưu đầy đủ trên ổ chung của phòng chất lượng.\"",
+"\"Năm sau chúng tôi sẽ kiểm tra lại toàn bộ trong kỳ đánh giá nội bộ, mọi sai lệch sẽ được ghi nhận và xử lý.\""
 ],
 "a": 1,
 "e": "Câu trả lời mạnh = <b>cơ chế + bằng chứng</b>: kiểm soát phiên bản, thu hồi bản cũ, đào tạo có hồ sơ, và kiểm tra tuân thủ (layered process audit).",
@@ -1806,10 +1806,10 @@ const LESSONS = [
 {
 "q": "Trong mục \"Trách nhiệm\" (Responsibilities), câu nào rõ ràng nhất?",
 "o": [
-"\"Mọi người đều chịu trách nhiệm về chất lượng.\"",
+"\"Mọi người trong nhà máy đều chịu trách nhiệm về chất lượng của nắp, từ công nhân đến ban giám đốc.\"",
 "\"Trưởng chuyền: đào tạo công nhân và kiểm lực siết mỗi giờ. Nhân viên QC: kiểm ngoại quan cuối. Quality Lead: duy trì SOP này.\"",
-"\"Quản lý xử lý các vấn đề.\"",
-"\"Chưa xác định\""
+"\"Quản lý xử lý các vấn đề phát sinh; công nhân làm theo SOP; các phòng ban liên quan phối hợp khi cần.\"",
+"\"Chưa xác định, sẽ được bổ sung sau khi SOP chạy thử ổn định tại chuyền trong khoảng một tháng.\""
 ],
 "a": 1,
 "e": "Mỗi vai trò phải gắn với <b>hành động cụ thể</b>. Ở Mô-đun 4 bạn sẽ dùng <b>RACI</b> để làm rõ hơn nữa.",
@@ -1823,9 +1823,9 @@ const LESSONS = [
 {
 "q": "Nhận định nào mô tả đúng nhất giá trị tổng thể của SOP trong dự án?",
 "o": [
-"Không bao giờ được thay đổi sau khi viết",
-"Thay thế cho việc đào tạo",
-"Chỉ cần cho đánh giá ISO",
+"Cố định cách làm mãi mãi: SOP không bao giờ được thay đổi sau khi viết để tránh nhầm lẫn",
+"Thay thế cho việc đào tạo trực tiếp, vì công nhân chỉ cần đọc SOP là làm đúng được",
+"Chủ yếu để đáp ứng đánh giá ISO, vì chuyên gia sẽ kiểm tra có đủ SOP cho mỗi công đoạn hay không",
 "Giảm biến động bằng cách biến cách làm tốt nhất hiện tại thành chuẩn lặp lại được, và là nền tảng cho cải tiến tiếp theo"
 ],
 "a": 3,
@@ -1873,10 +1873,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) \"Cách thực hiện chính xác công việc tại một vị trí\" được mô tả trong:",
 "o": [
-"Chính sách chất lượng",
+"Chính sách chất lượng (Quality Policy) của công ty",
 "Hướng dẫn công việc (Work Instruction)",
-"Hồ sơ",
-"SIPOC"
+"Hồ sơ chất lượng (Quality Record)",
+"Bảng SIPOC của quá trình"
 ],
 "a": 1,
 "e": "<b>Work Instruction</b> trả lời \"How\" chi tiết tại vị trí.",
@@ -1908,9 +1908,9 @@ const LESSONS = [
 "q": "(Ôn bài) Các bản SOP lỗi thời tại vị trí làm việc nên được:",
 "o": [
 "Thu hồi hoặc đóng dấu OBSOLETE rõ ràng",
-"Giữ làm dự phòng cạnh bản mới",
-"Phát cho công nhân mới",
-"Bỏ qua"
+"Giữ làm dự phòng ngay cạnh bản mới để tiện tra cứu",
+"Phát cho công nhân mới để tập đọc",
+"Bỏ qua, miễn bản mới cũng có mặt"
 ],
 "a": 0,
 "e": "Chỉ bản hiện hành được ở điểm sử dụng.",
@@ -1924,9 +1924,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Bước SOP nào được viết tốt nhất?",
 "o": [
-"\"Siết cho đúng.\"",
-"\"Hỏi ai đó.\"",
-"\"Hãy cẩn thận.\"",
+"\"Siết 4 vít cho đúng như trước đây.\"",
+"\"Hỏi ai đó trên chuyền nếu chưa chắc.\"",
+"\"Hãy cẩn thận khi siết vít vào nắp.\"",
 "\"Siết 4 vít đến 1,2 ± 0,1 N·m bằng tô vít TD-03.\""
 ],
 "a": 3,
@@ -1942,9 +1942,9 @@ const LESSONS = [
 "q": "(Ôn bài) Thay đổi SOP phải đi qua:",
 "o": [
 "Yêu cầu thay đổi chính thức, xem xét và phê duyệt, rồi ban hành phiên bản mới",
-"Một nét bút trên bản in",
-"Một thoả thuận miệng",
-"Không cần, SOP không bao giờ thay đổi"
+"Một nét bút sửa trực tiếp trên bản in ở chuyền là đủ",
+"Một thoả thuận miệng giữa trưởng chuyền và kỹ sư",
+"Không cần qua đâu cả, vì SOP không bao giờ thay đổi"
 ],
 "a": 0,
 "e": "Mọi thay đổi qua <b>change control</b>.",
@@ -1961,9 +1961,9 @@ const LESSONS = [
 "q": "Mục đích chính của Cổng chất lượng (Quality Gate) là gì?",
 "o": [
 "Bảo đảm các tiêu chí đã thống nhất trước được đáp ứng rồi dự án mới chuyển sang giai đoạn tiếp theo",
-"Làm chậm dự án",
-"Thay thế quản lý dự án",
-"Đánh giá từng nhân viên"
+"Làm chậm dự án để đội có thêm thời gian hoàn thiện các hạng mục còn dang dở",
+"Thay thế vai trò quản lý dự án bằng một hội đồng chất lượng ra mọi quyết định",
+"Đánh giá hiệu suất từng nhân viên trong giai đoạn vừa qua trước khi giao việc mới"
 ],
 "a": 0,
 "e": "Quality Gate ngăn rủi ro \"trôi\" sang giai đoạn sau, nơi sửa lỗi đắt hơn nhiều lần. Nguyên tắc chi phí lỗi: lỗi phát hiện ở thiết kế rẻ hơn rất nhiều so với khi đã sản xuất hàng loạt hoặc đến tay khách.",
@@ -1977,9 +1977,9 @@ const LESSONS = [
 {
 "q": "Dựa vào bảng G2, tiêu chí nào CHƯA đạt?",
 "o": [
-"Thời gian sôi và Cpk",
-"Tất cả đều đạt",
-"An toàn và lỗi ngoại quan",
+"Thời gian sôi và Cpk của khe hở nắp",
+"Tất cả đều đạt, có thể chuyển giai đoạn",
+"An toàn điện và lỗi ngoại quan của nắp",
 "Tỉ lệ đạt ngay lần đầu (FPY) và hồ sơ đào tạo công nhân"
 ],
 "a": 3,
@@ -1994,10 +1994,10 @@ const LESSONS = [
 {
 "q": "Bộ phận Sales nhất quyết muốn \"Go\" để kịp mùa Tết. Khuyến nghị phù hợp nhất là gì?",
 "o": [
-"Go, vì mục tiêu doanh số quan trọng hơn",
+"Go, vì mục tiêu doanh số mùa Tết quan trọng hơn; hai tiêu chí chưa đạt sẽ được xử lý dần trong lúc sản xuất hàng loạt",
 "Conditional Go: chỉ đi tiếp sau khi thay đồ gá mòn và đào tạo đủ 100%, có người phụ trách và hạn 5 ngày, rồi kiểm lại FPY ở các lô đầu",
-"No-Go và huỷ dự án",
-"Giấu kết quả FPY với Client"
+"No-Go và huỷ dự án, vì sản phẩm đã không qua được cổng G2 thì không nên tiếp tục đầu tư thêm",
+"Go nội bộ nhưng giấu kết quả FPY với Client, chỉ báo các tiêu chí đã đạt để giữ niềm tin"
 ],
 "a": 1,
 "e": "<b>Conditional Go</b> phù hợp khi: không có rủi ro an toàn (safety = 0 lỗi), nguyên nhân rõ, có kế hoạch khắc phục cụ thể. Điều kiện phải có <b>owner, deadline và cách kiểm chứng</b>. Nếu lỗi an toàn thất bại, câu trả lời sẽ là No-Go dứt khoát.",
@@ -2011,10 +2011,10 @@ const LESSONS = [
 {
 "q": "Nếu bài test an toàn có 2 lỗi trên 500 mẫu, quyết định tại cổng nên là gì?",
 "o": [
-"Go, 2 trên 500 chỉ là 0,4%",
-"Conditional Go",
+"Go, vì 2 trên 500 mẫu chỉ là 0,4%, nằm trong mức cho phép",
+"Conditional Go, kèm điều kiện kiểm 100% bài test an toàn",
 "No-Go cho đến khi xử lý xong nguyên nhân gốc và bài test an toàn đạt",
-"Để Client quyết định sau"
+"Để Client quyết định sau khi xem báo cáo test an toàn"
 ],
 "a": 2,
 "e": "Tiêu chí <b>safety-critical</b> không có thoả hiệp. Bất kỳ lỗi an toàn nào cũng là <b>No-Go</b>. Đây là ranh giới mà Quality Lead phải giữ dù chịu áp lực thương mại.",
@@ -2029,9 +2029,9 @@ const LESSONS = [
 "q": "Đâu là một tiêu chí nghiệm thu (acceptance criterion) được viết tốt?",
 "o": [
 "\"Cho 1,8 L nước ở 25 °C, khi chạy chế độ Cook, nước sôi trong vòng 18 phút ở 5/5 mẫu.\"",
-"\"Nồi phải nấu ngon.\"",
-"\"Khách hàng sẽ hài lòng với thời gian sôi.\"",
-"\"Thời gian sôi nhanh như đối thủ.\""
+"\"Nồi phải nấu cơm ngon, chín đều và giữ được hương vị gạo như các dòng cao cấp.\"",
+"\"Khách hàng sẽ hài lòng với thời gian sôi của nồi khi dùng hằng ngày ở nhà.\"",
+"\"Thời gian sôi phải nhanh như sản phẩm của đối thủ cùng phân khúc đang bán trên thị trường hiện nay.\""
 ],
 "a": 0,
 "e": "Tiêu chí tốt: <b>điều kiện</b> (Given), <b>hành động</b> (When), <b>kết quả đo được</b> (Then), kèm <b>cỡ mẫu</b>. Không ai có thể tranh cãi khi nghiệm thu.",
@@ -2046,9 +2046,9 @@ const LESSONS = [
 "q": "Ai nên ra quyết định tại Cổng chất lượng?",
 "o": [
 "Người giữ cổng (gatekeeper) hoặc ban chỉ đạo được chỉ định, dựa trên bằng chứng khách quan",
-"Người trực tiếp làm công việc",
-"Người nói to nhất",
-"Thành viên mới nhất của nhóm"
+"Người trực tiếp làm công việc, vì họ hiểu rõ nhất hạng mục đã đạt hay chưa",
+"Người nói to nhất trong cuộc họp, để cuộc họp kết thúc đúng giờ",
+"Thành viên mới nhất của nhóm, vì họ có góc nhìn khách quan nhất"
 ],
 "a": 0,
 "e": "<b>Gatekeeper</b> độc lập, có thẩm quyền, quyết định dựa trên <b>evidence</b>. Quality Lead trình bày dữ liệu và khuyến nghị; quyết định cuối thuộc gatekeeper.",
@@ -2062,10 +2062,10 @@ const LESSONS = [
 {
 "q": "Khi nào nên thống nhất tiêu chí nghiệm thu với Client?",
 "o": [
-"Sau khi sản xuất, dựa trên kết quả đã đạt",
-"Không bao giờ, Client tin tưởng chúng ta",
+"Sau khi sản xuất, dựa trên kết quả thực tế đã đạt được",
+"Không bao giờ cần, vì Client đã tin tưởng chúng ta từ trước",
 "Trước khi bắt đầu công việc, có văn bản và ký xác nhận",
-"Chỉ khi có tranh chấp"
+"Chỉ khi có tranh chấp về chất lượng lúc giao hàng"
 ],
 "a": 2,
 "e": "Tiêu chí phải được <b>agreed upfront</b>. Nếu không, khi nghiệm thu mỗi bên hiểu một kiểu, dẫn đến tranh chấp và trễ thanh toán.",
@@ -2080,9 +2080,9 @@ const LESSONS = [
 "q": "FPY là Tỉ lệ đạt ngay lần đầu (First Pass Yield). Con số 93,4% trong đợt pilot này nghĩa là gì?",
 "o": [
 "93,4% sản phẩm đạt mọi bài kiểm tra ngay lần đầu, không cần làm lại",
-"93,4% sản phẩm đã được bán",
-"93,4% công nhân đã được đào tạo",
-"6,6% sản phẩm bị huỷ bỏ"
+"93,4% sản phẩm của đợt pilot đã được bán cho khách",
+"93,4% công nhân trên chuyền đã được đào tạo đầy đủ",
+"6,6% sản phẩm bị loại và phải huỷ bỏ, không dùng lại được"
 ],
 "a": 0,
 "e": "<b>FPY</b> = số sản phẩm đạt ngay lần đầu ÷ tổng số. Với 500 sản phẩm: 467 đạt ngay, 33 phải sửa hoặc loại. FPY thấp = chi phí làm lại cao, dù cuối cùng sản phẩm vẫn đạt.",
@@ -2113,10 +2113,10 @@ const LESSONS = [
 {
 "q": "Khác biệt giữa Định nghĩa hoàn thành (DoD) và Tiêu chí nghiệm thu (Acceptance Criteria) là gì?",
 "o": [
-"DoD dành cho Client; Acceptance Criteria dành cho nội bộ",
-"Hai khái niệm giống hệt nhau",
+"DoD dành cho Client ký nhận; Acceptance Criteria chỉ dùng trong nội bộ đội dự án",
+"Hai khái niệm giống hệt nhau, chỉ khác tên gọi theo từng phương pháp quản lý",
 "DoD là danh sách kiểm tra chung cho mọi hạng mục; Acceptance Criteria là riêng cho từng hạng mục",
-"Acceptance Criteria là không bắt buộc"
+"Acceptance Criteria là không bắt buộc nếu đã có DoD cho toàn bộ dự án"
 ],
 "a": 2,
 "e": "<b>DoD</b> áp dụng chung (ví dụ: \"đã test, đã cập nhật SOP, đã đào tạo\"). <b>Acceptance Criteria</b> riêng cho từng hạng mục (\"boil ≤ 18 phút\"). Một hạng mục \"done\" khi đạt cả hai.",
@@ -2131,9 +2131,9 @@ const LESSONS = [
 "q": "Một quyết định Conditional Go đã được duyệt. Cần ghi lại những gì?",
 "o": [
 "Các điều kiện còn mở, người phụ trách, hạn chót, rủi ro được chấp nhận và cách kiểm chứng việc hoàn tất",
-"Không cần gì, đó là thoả thuận miệng",
-"Chỉ dự báo doanh số",
-"Tên những người phản đối"
+"Không cần ghi gì, đó là thoả thuận miệng giữa người giữ cổng và trưởng dự án",
+"Chỉ cần dự báo doanh số và ngày giao hàng dự kiến cho Client",
+"Tên những người phản đối quyết định để theo dõi trách nhiệm sau này"
 ],
 "a": 0,
 "e": "Conditional Go không có tài liệu = Go trá hình. Phải ghi: <b>điều kiện, owner, deadline, rủi ro được chấp nhận, cách kiểm chứng</b> và người phê duyệt. Đây là căn cứ để truy trách nhiệm khi có sự cố.",
@@ -2147,9 +2147,9 @@ const LESSONS = [
 {
 "q": "Vì sao hồ sơ đào tạo là một phần của cổng G2?",
 "o": [
-"Chúng không liên quan đến chất lượng",
-"Để tính lương",
-"Vì phòng nhân sự yêu cầu",
+"Chúng không liên quan đến chất lượng, chỉ là hồ sơ quản lý nhân sự",
+"Để tính lương và phụ cấp tay nghề cho công nhân mới",
+"Vì phòng nhân sự yêu cầu đủ hồ sơ trước khi chuyển giai đoạn",
 "Công nhân chưa được đào tạo là nguồn gây biến động và lỗi lớn khi sản xuất hàng loạt"
 ],
 "a": 3,
@@ -2164,10 +2164,10 @@ const LESSONS = [
 {
 "q": "Câu nào trình bày kết quả G2 với ban chỉ đạo chuyên nghiệp nhất?",
 "o": [
-"\"Mọi thứ ổn, đi thôi.\"",
-"\"Sản xuất không qua được cổng, lỗi là do công nhân.\"",
+"\"Mọi thứ cơ bản đã ổn, chỉ còn vài việc nhỏ ở chuyền sẽ tự xử lý trong lúc sản xuất. Khuyến nghị: Go ngay để kịp tiến độ mùa Tết như kế hoạch ban đầu.\"",
+"\"Sản xuất không qua được cổng G2, lỗi chủ yếu là do công nhân chưa cẩn thận. Khuyến nghị: nhắc nhở toàn chuyền, phạt các trường hợp làm sai, rồi họp lại sau.\"",
 "\"Đạt 4/6 tiêu chí. FPY 93,4% so với 95% do một đồ gá bị mòn; đào tạo đạt 85%. Khuyến nghị: Conditional Go, thay đồ gá và đào tạo đủ trong 5 ngày, kiểm lại FPY ở 3 lô đầu.\"",
-"\"Chúng tôi cần thêm thời gian, có lẽ một tháng.\""
+"\"Chúng tôi cần thêm thời gian để xem xét kỹ lưỡng mọi tiêu chí, có lẽ khoảng một tháng nữa. Sau đó sẽ báo lại kết quả cho ban chỉ đạo trong buổi họp kế tiếp.\""
 ],
 "a": 2,
 "e": "Cấu trúc chuẩn: <b>status → gap + root cause → recommendation → conditions + timeline</b>. Ngắn, có số, có hành động.",
@@ -2181,10 +2181,10 @@ const LESSONS = [
 {
 "q": "\"Chốt thiết kế\" (Design Freeze) ở cổng G1 nghĩa là gì?",
 "o": [
-"Đội thiết kế ngừng làm việc mãi mãi",
+"Đội thiết kế ngừng làm việc mãi mãi và chuyển sang dự án khác",
 "Thiết kế được chốt làm mốc chuẩn; mọi thay đổi sau đó phải qua kiểm soát thay đổi chính thức",
-"Sản phẩm được cất trong tủ đông",
-"Có thể bắt đầu sản xuất ngay"
+"Mẫu sản phẩm được cất trong tủ đông để giữ nguyên trạng thái",
+"Có thể bắt đầu sản xuất hàng loạt ngay mà không cần qua thêm bước nào"
 ],
 "a": 1,
 "e": "<b>Design freeze</b> = chốt thiết kế làm baseline. Sau đó mọi thay đổi phải qua <b>change control</b> (đánh giá tác động chi phí, tiến độ, chất lượng), tránh thay đổi liên tục làm dự án mất kiểm soát.",
@@ -2199,9 +2199,9 @@ const LESSONS = [
 "q": "Client muốn thêm tính năng \"giữ ấm 24 giờ\" sau khi đã chốt thiết kế. Phản hồi đúng là gì?",
 "o": [
 "Lập yêu cầu thay đổi (change request), đánh giá tác động đến chi phí, tiến độ và chất lượng, rồi thống nhất trước khi thực hiện",
-"Từ chối mà không trao đổi",
-"Đồng ý ngay để làm hài lòng Client",
-"Làm âm thầm"
+"Từ chối mà không trao đổi, vì thiết kế đã chốt thì không được thay đổi",
+"Đồng ý ngay để làm hài lòng Client, đội kỹ thuật sẽ tự sắp xếp bổ sung vào thiết kế mà không cần lập hồ sơ",
+"Làm âm thầm trong bản cập nhật tới để không làm chậm tiến độ đã thống nhất"
 ],
 "a": 0,
 "e": "Đây là tình huống <b>scope change</b>. Câu tiếng Anh: <i>\"We'll raise a change request and come back with the impact on cost, timeline and validation before committing.\"</i> Vừa hợp tác vừa bảo vệ dự án.",
@@ -2215,10 +2215,10 @@ const LESSONS = [
 {
 "q": "Tiêu chí nào là dạng \"nhị phân\" (Đạt/Không đạt rõ ràng)?",
 "o": [
-"\"Phần lớn là an toàn\"",
-"\"Cách điện tốt\"",
+"\"Phần lớn sản phẩm là an toàn khi test\"",
+"\"Cách điện tốt, an toàn khi sử dụng\"",
 "\"0 lỗi trong bài test cách điện 1.500 V trên 500 sản phẩm\"",
-"\"Cách điện tương tự năm ngoái\""
+"\"Cách điện tương tự năm ngoái trên dòng RC-400\""
 ],
 "a": 2,
 "e": "Tiêu chí <b>binary</b> cho phép quyết định Pass/Fail không tranh cãi. Mọi tiêu chí ở gate nên viết theo dạng này.",
@@ -2232,10 +2232,10 @@ const LESSONS = [
 {
 "q": "Cpk của khe hở nắp là 1,41 so với mục tiêu 1,33. Điều này cho biết gì (chi tiết ở Mô-đun 2)?",
 "o": [
-"Quá trình đang mất kiểm soát",
-"Mọi khe hở nắp đều giống hệt nhau",
+"Quá trình đang mất kiểm soát, cần dừng chuyền để điều chỉnh",
+"Mọi khe hở nắp đều giống hệt nhau, không còn biến động nào",
 "Quá trình có năng lực tạo ra khe hở nắp nằm trong giới hạn kỹ thuật với biên an toàn",
-"Giới hạn kỹ thuật của khe hở nắp bị sai"
+"Giới hạn kỹ thuật của khe hở nắp bị đặt sai và cần nới rộng"
 ],
 "a": 2,
 "e": "<b>Cpk ≥ 1.33</b> là ngưỡng phổ biến cho \"quá trình có năng lực\" (capable). 1,41 nghĩa là quá trình nằm trong giới hạn kỹ thuật với khoảng an toàn. Mô-đun 2 sẽ học cách tính.",
@@ -2250,9 +2250,9 @@ const LESSONS = [
 "q": "Một dự án không có cổng chất lượng và phát hiện lỗi thiết kế sau khi đã sản xuất 50.000 sản phẩm. Điều này minh hoạ nguyên tắc nào?",
 "o": [
 "Chi phí sửa lỗi tăng vọt khi lỗi được phát hiện càng muộn",
-"Cổng chất lượng là không cần thiết",
-"Lỗi luôn là do sản xuất",
-"Client không quan tâm thiết kế"
+"Cổng chất lượng là không cần thiết nếu đội sản xuất làm đúng",
+"Lỗi luôn là do khâu sản xuất, không phải do thiết kế",
+"Client không quan tâm thiết kế, chỉ quan tâm số lượng giao"
 ],
 "a": 0,
 "e": "Nguyên tắc <b>cost of quality</b> (quy tắc 1-10-100): sửa ở thiết kế tốn 1, ở sản xuất tốn 10, khi đến khách tốn 100 (thu hồi, bồi thường, mất uy tín). Quality gates là \"lưới chặn\" sớm.",
@@ -2266,10 +2266,10 @@ const LESSONS = [
 {
 "q": "\"Ký nghiệm thu\" (sign-off) trong nghiệm thu dự án là gì?",
 "o": [
-"Một câu \"OK\" tuỳ tiện trong tin nhắn chat",
-"Lúc kết thúc ngày làm việc",
+"Một câu \"OK\" trong tin nhắn chat của trưởng nhóm sau khi xem qua kết quả",
+"Thời điểm kết thúc ngày làm việc, khi mọi người ký sổ ra về",
 "Sự phê duyệt chính thức, có văn bản, của người có thẩm quyền xác nhận hạng mục đạt tiêu chí nghiệm thu",
-"Loại một thành viên khỏi nhóm"
+"Việc loại một thành viên khỏi nhóm dự án sau khi hoàn thành giai đoạn"
 ],
 "a": 2,
 "e": "<b>Sign-off</b> là bằng chứng nghiệm thu chính thức, thường là biên bản ký hoặc phê duyệt trên hệ thống. Nó chuyển trách nhiệm và thường là điều kiện thanh toán.",
@@ -2283,10 +2283,10 @@ const LESSONS = [
 {
 "q": "Tổng kết Mô-đun 1: trình tự nào phản ánh đúng nhất việc xây hệ thống chất lượng cho Project Lotus?",
 "o": [
-"Kiểm tra gắt hơn → cầu mong mọi thứ ổn",
-"Viết SOP → bỏ qua vẽ quy trình → lấy chứng nhận → ngừng cải tiến",
+"Kiểm tra gắt hơn ở cuối chuyền → tăng thêm nhân viên QC → phạt các lỗi phát hiện được → cầu mong mọi thứ ổn",
+"Viết SOP cho mọi công đoạn → bỏ qua vẽ quy trình → lấy chứng nhận ISO 9001 → ngừng cải tiến vì đã đạt chuẩn",
 "Xác định phạm vi QMS &amp; chính sách (ISO 9001) → mô tả quá trình (SIPOC) → chuẩn hoá (SOP) → kiểm soát giai đoạn bằng cổng chất lượng &amp; tiêu chí nghiệm thu → cải tiến bằng PDCA",
-"Mua phần mềm → xong"
+"Mua phần mềm quản lý chất lượng → nhập toàn bộ tài liệu cũ → đào tạo dùng phần mềm → coi như đã xong hệ thống dù quy trình thực tế chưa đổi"
 ],
 "a": 2,
 "e": "Đây là \"bộ khung\" Mô-đun 1: <b>ISO 9001</b> làm khung, <b>SIPOC</b> hiểu quá trình, <b>SOP</b> chuẩn hoá, <b>Quality Gates</b> kiểm soát giai đoạn, <b>PDCA</b> cải tiến liên tục. Mô-đun 2 sẽ chuyển sang kiểm soát chất lượng khi vận hành hằng ngày.",
@@ -2333,10 +2333,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Mục đích chính của Cổng chất lượng (Quality Gate) là gì?",
 "o": [
-"Trì hoãn sản xuất cho an toàn hơn",
-"Đánh giá hiệu suất từng nhân viên",
+"Trì hoãn sản xuất cho an toàn hơn cho đến khi mọi rủi ro bằng 0",
+"Đánh giá hiệu suất từng nhân viên trước khi chuyển giai đoạn",
 "Bảo đảm các tiêu chí đã thống nhất được đáp ứng trước khi sang giai đoạn tiếp theo",
-"Thay thế tiêu chí nghiệm thu"
+"Thay thế tiêu chí nghiệm thu bằng một cuộc họp đánh giá chung"
 ],
 "a": 2,
 "e": "Gate kiểm soát việc chuyển giai đoạn dựa trên tiêu chí đã thống nhất.",
@@ -2367,9 +2367,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Một quyết định Conditional Go phải ghi lại:",
 "o": [
-"Chỉ ngày tháng",
-"Không cần gì",
-"Chỉ dự báo doanh số",
+"Chỉ ngày tháng ra quyết định và chữ ký",
+"Không cần ghi gì thêm, vì Conditional Go cũng là Go nên dự án cứ tiếp tục như bình thường",
+"Chỉ dự báo doanh số của giai đoạn sau",
 "Điều kiện, người phụ trách, hạn chót, rủi ro được chấp nhận và cách kiểm chứng"
 ],
 "a": 3,
@@ -2401,9 +2401,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Tiêu chí nghiệm thu nào là dạng nhị phân (Đạt/Không đạt)?",
 "o": [
-"\"Sôi nhanh\"",
-"\"Khách hàng hài lòng\"",
-"\"Tốt hơn trước\"",
+"\"Sôi nhanh, đạt yêu cầu khách\"",
+"\"Khách hàng hài lòng khi dùng thử sản phẩm\"",
+"\"Tốt hơn trước ở mọi mẫu thử\"",
 "\"Sôi trong vòng 18 phút ở 5/5 mẫu\""
 ],
 "a": 3,
@@ -2420,10 +2420,10 @@ const LESSONS = [
 {
 "q": "Kiểm tra nồi lõi của Supplier A trước khi nhập kho được gọi là:",
 "o": [
-"OQC",
-"IPQC",
+"OQC (Kiểm soát chất lượng đầu ra)",
+"IPQC (Kiểm soát chất lượng trong quá trình)",
 "IQC (Kiểm soát chất lượng đầu vào)",
-"FAI"
+"FAI (Kiểm tra sản phẩm đầu tiên)"
 ],
 "a": 2,
 "e": "<b>IQC</b> (Incoming) chặn lỗi từ nhà cung cấp ngay tại cửa. Lỗi lọt qua IQC sẽ bị \"nhân lên\" vì linh kiện đã được lắp vào sản phẩm có giá trị cao hơn.",
@@ -2439,7 +2439,7 @@ const LESSONS = [
 "o": [
 "Không chấp nhận lô (loại, trả lô)",
 "Chấp nhận lô",
-"Chấp nhận nhưng kiểm thêm 10 nồi",
+"Chấp nhận nhưng kiểm thêm 10 nồi cho chắc",
 "Chấp nhận vì 9/3.000 chỉ là 0,3%"
 ],
 "a": 0,
@@ -2454,9 +2454,9 @@ const LESSONS = [
 {
 "q": "Tiếp theo cần làm gì với lô nồi lõi bị loại (không chấp nhận)?",
 "o": [
-"Vẫn dùng để sản xuất không bị gián đoạn",
-"Giấu kết quả để tránh va chạm với nhà cung cấp",
-"Vứt bỏ ngay, không cần hồ sơ",
+"Vẫn đưa vào sản xuất để chuyền không bị gián đoạn, rồi tăng cường kiểm tra ở công đoạn cuối",
+"Giấu kết quả để tránh va chạm với nhà cung cấp, chỉ nhắc họ chú ý hơn ở các lô sau",
+"Vứt bỏ ngay toàn bộ lô, không cần lập hồ sơ vì hàng đã không đạt",
 "Dán tem và cách ly lô hàng, lập NCR, và để MRB quyết định cách xử lý (ví dụ trả nhà cung cấp hoặc phân loại 100%)"
 ],
 "a": 3,
@@ -2472,9 +2472,9 @@ const LESSONS = [
 "q": "Vì sao lần FAI đầu ca B lại đặc biệt quan trọng ở đây?",
 "o": [
 "Nó phát hiện lỗi cài đặt máy (đường kính lệch 0,4 mm) trước khi hàng trăm mâm nhiệt lỗi bị ép ra",
-"Để đếm số công nhân đi làm",
-"Nó thay thế cho OQC",
-"Chỉ cần FAI cho sản phẩm mới"
+"Để đếm số công nhân đi làm đầu ca và phân công vị trí cho từng người trên chuyền",
+"Vì FAI thay thế cho OQC, nên đạt FAI thì cả ca không cần kiểm thành phẩm nữa",
+"Không đặc biệt quan trọng, vì chỉ cần FAI cho sản phẩm mới, còn sản phẩm đang chạy ổn định thì không cần"
 ],
 "a": 0,
 "e": "<b>FAI</b> phát hiện lỗi cài đặt ngay từ sản phẩm đầu tiên. Lệch 0,4 mm vượt dung sai ±0,2 mm → dừng, chỉnh máy, làm lại FAI đến khi đạt mới chạy hàng loạt.",
@@ -2488,9 +2488,9 @@ const LESSONS = [
 {
 "q": "FAI không đạt. Hành động đúng là gì?",
 "o": [
-"Tiếp tục sản xuất và kiểm 100% ở OQC",
-"Chấp nhận sai lệch bằng lời nói",
-"Nhờ ca sau sửa",
+"Tiếp tục sản xuất cho kịp kế hoạch và kiểm 100% ở OQC để lọc lại các mâm lỗi",
+"Chấp nhận sai lệch bằng lời nói của trưởng ca vì lệch 0,4 mm là không đáng kể",
+"Ghi chú lại và nhờ ca sau sửa cài đặt máy khi có thời gian",
 "Dừng lại, chỉnh lại cài đặt máy ép, làm lại FAI đến khi đạt rồi mới cho chạy hàng loạt"
 ],
 "a": 3,
@@ -2522,10 +2522,10 @@ const LESSONS = [
 {
 "q": "Với lỗi nghiêm trọng (Critical, ví dụ nguy cơ điện giật), thường dùng mức AQL nào?",
 "o": [
-"4.0",
+"4.0 (cho phép tới 4% lỗi)",
 "0 (không chấp nhận lỗi nào)",
-"2.5",
-"10"
+"2.5 (mức phổ biến nhất)",
+"10 (lấy mẫu rộng cho đỡ tốn)"
 ],
 "a": 1,
 "e": "Lỗi <b>Critical</b> ảnh hưởng an toàn → <b>AQL 0</b>: phát hiện 1 lỗi là từ chối cả lô. Thường kèm kiểm 100% với các phép thử an toàn.",
@@ -2540,9 +2540,9 @@ const LESSONS = [
 "q": "Nói đơn giản, AQL 2.5 nghĩa là gì?",
 "o": [
 "Mức lỗi trung bình của quá trình tới 2,5% được coi là chấp nhận được khi lấy mẫu",
-"2,5% của mọi lô bắt buộc phải có lỗi",
-"Cỡ mẫu bằng 2,5% của lô",
-"Cần 2,5 nhân viên kiểm tra"
+"2,5% của mọi lô bắt buộc phải có lỗi thì mẫu mới được coi là đại diện",
+"Cỡ mẫu bằng đúng 2,5% số sản phẩm của lô hàng cần kiểm tra",
+"Cần 2,5 nhân viên kiểm tra cho mỗi lô hàng theo tiêu chuẩn lấy mẫu"
 ],
 "a": 0,
 "e": "AQL là <b>chất lượng tệ nhất vẫn chấp nhận được</b> theo trung bình quá trình. Lưu ý với Client: AQL 2.5 không có nghĩa bạn \"được phép\" giao 2,5% lỗi; mục tiêu vẫn là 0 lỗi. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>The process average of up to 2.5% defective is considered acceptable for sampling purposes</i></span>",
@@ -2573,9 +2573,9 @@ const LESSONS = [
 {
 "q": "Đâu là hoạt động IPQC điển hình?",
 "o": [
-"Kiểm tra chứng nhận của nhà cung cấp tại cổng kho",
-"Xử lý khiếu nại khách hàng",
-"Thử rơi thùng hàng cuối cùng trước khi xuất",
+"Kiểm tra chứng nhận và phiếu xuất xưởng của nhà cung cấp tại cổng kho",
+"Xử lý khiếu nại khách hàng và theo dõi hàng trả về từ đại lý",
+"Thử rơi thùng hàng cuối cùng và kiểm nhãn mác trước khi xuất cho khách hàng",
 "Tuần tra mỗi giờ các kích thước quan trọng và thông số máy trên chuyền"
 ],
 "a": 3,
@@ -2590,10 +2590,10 @@ const LESSONS = [
 {
 "q": "Để giảm chi phí, kiểm tra đặc tính then chốt (CTQ) nên diễn ra ở đâu là lý tưởng nhất?",
 "o": [
-"Chỉ ở OQC",
+"Chỉ ở OQC, vì đó là điểm cuối nhìn thấy sản phẩm hoàn chỉnh để kiểm",
 "Càng sớm càng tốt: IQC và IPQC, còn OQC là lưới an toàn cuối cùng",
-"Chỉ tại chỗ khách hàng",
-"Không ở đâu cả, tin vào nhà cung cấp"
+"Chỉ tại chỗ khách hàng, khi họ nhận và nghiệm thu sản phẩm",
+"Không ở đâu cả, vì nhà cung cấp đã cam kết chất lượng"
 ],
 "a": 1,
 "e": "Nguyên tắc <b>\"detect early\"</b>: lỗi bắt tại IQC chỉ tốn tiền linh kiện; tại OQC tốn công lắp ráp; tại khách tốn bảo hành, vận chuyển và uy tín.",
@@ -2608,9 +2608,9 @@ const LESSONS = [
 "q": "NCR là viết tắt của gì và dùng để làm gì?",
 "o": [
 "Báo cáo sự không phù hợp (Nonconformance Report) – ghi lại sản phẩm/quá trình không phù hợp và cách xử lý",
-"New Customer Request – ghi nhận đơn hàng mới",
-"Normal Control Range – xác định giới hạn kiểm soát",
-"No Change Required – phê duyệt thiết kế"
+"New Customer Request (Yêu cầu khách hàng mới) – ghi nhận đơn hàng và yêu cầu đặc biệt của khách hàng mới trong hệ thống",
+"Normal Control Range (Vùng kiểm soát bình thường) – xác định giới hạn kiểm soát của một quá trình",
+"No Change Required (Không cần thay đổi) – phê duyệt thiết kế hoặc tài liệu được giữ nguyên"
 ],
 "a": 0,
 "e": "<b>NCR</b> ghi: mô tả lỗi, số lượng, lô, nơi phát hiện, cách cách ly, quyết định xử lý, người phê duyệt. NCR là đầu vào cho phân tích Pareto và CAPA sau này.",
@@ -2624,10 +2624,10 @@ const LESSONS = [
 {
 "q": "Cách xử lý nào cần mức phê duyệt chặt nhất, có thể cần cả sự đồng ý của Client?",
 "o": [
-"Huỷ bỏ (Scrap)",
-"Trả nhà cung cấp (Return to vendor)",
+"Huỷ bỏ toàn bộ sản phẩm lỗi (Scrap) và ghi nhận chi phí",
+"Trả lại nhà cung cấp (Return to vendor) kèm biên bản",
 "Dùng nguyên trạng (Use-as-is – chấp nhận sản phẩm lệch thông số kỹ thuật)",
-"Làm lại cho đạt thông số (Rework)"
+"Làm lại cho đạt thông số kỹ thuật (Rework) tại xưởng"
 ],
 "a": 2,
 "e": "<b>Use-as-is</b> nghĩa là giao sản phẩm không đúng spec. Thường cần phê duyệt <b>deviation/concession</b> từ kỹ thuật, chất lượng và nhiều khi cả Client. Không bao giờ dùng với lỗi an toàn.",
@@ -2641,9 +2641,9 @@ const LESSONS = [
 {
 "q": "Lô của Supplier A đã bị loại (không chấp nhận). Hành động tiếp theo nào phòng ngừa tái diễn tốt nhất?",
 "o": [
-"Đổi nhà cung cấp ngay, không cần trao đổi",
-"Gọi điện cho nhà cung cấp và quát tháo",
-"Chấp nhận lô sau không kiểm tra để xây lại niềm tin",
+"Đổi sang nhà cung cấp khác ngay, không cần trao đổi gì thêm với Supplier A vì họ đã giao lô hàng không đạt",
+"Gọi điện cho nhà cung cấp và quát tháo để họ hiểu mức độ nghiêm trọng, rồi chờ họ tự cải thiện",
+"Chấp nhận các lô sau mà không kiểm tra để xây lại niềm tin, vì lô bị loại có thể chỉ là sự cố một lần",
 "Gửi Yêu cầu hành động khắc phục cho nhà cung cấp (SCAR) để họ tìm nguyên nhân gốc và khắc phục, đồng thời tăng mức lấy mẫu IQC đến khi có 3 lô đạt"
 ],
 "a": 3,
@@ -2658,10 +2658,10 @@ const LESSONS = [
 {
 "q": "Một nhân viên kiểm tra cho lô đạt vì \"lỗi trông nhỏ\". Điểm yếu mang tính hệ thống là gì?",
 "o": [
-"Nhân viên đó cẩu thả",
+"Nhân viên đó cẩu thả và cần được nhắc nhở, kỷ luật, vì người khác cùng kiểm vẫn loại lô đó",
 "Không có phân loại lỗi rõ ràng và mẫu giới hạn, nên đánh giá mang tính chủ quan",
-"Bảng AQL bị sai",
-"Có quá nhiều nhân viên kiểm tra"
+"Bảng AQL bị sai nên cho phép quá nhiều lỗi nhỏ",
+"Có quá nhiều nhân viên kiểm tra nên ai cũng ỷ lại"
 ],
 "a": 1,
 "e": "Kiểm ngoại quan cần <b>defect classification</b> (Critical/Major/Minor) và <b>boundary samples</b> (mẫu giới hạn OK/NG). Không có chúng, mỗi người một tiêu chuẩn, kết quả không lặp lại được.",
@@ -2675,9 +2675,9 @@ const LESSONS = [
 {
 "q": "Client hỏi vì sao không kiểm 100% mọi lô. Câu trả lời tốt nhất?",
 "o": [
-"\"Vì nhiều việc quá.\"",
-"\"Chúng tôi tin công nhân.\"",
-"\"Lấy mẫu luôn tốt hơn kiểm 100%.\"",
+"\"Vì nhiều việc quá, đội kiểm tra không đủ người; chúng tôi đang tuyển thêm để sớm kiểm được 100% mọi lô hàng.\"",
+"\"Chúng tôi tin công nhân của mình, họ tự kiểm sản phẩm trên chuyền nên không cần kiểm lại toàn bộ ở cuối.\"",
+"\"Lấy mẫu luôn tốt hơn kiểm 100% cho mọi đặc tính, kể cả an toàn, vì kiểm toàn bộ dễ làm nhân viên mệt và bỏ sót.\"",
 "\"Chúng tôi lấy mẫu theo ISO 2859-1 cho các đặc tính không trọng yếu, và kiểm 100% cho đặc tính an toàn, cân bằng giữa rủi ro và chi phí.\""
 ],
 "a": 3,
@@ -2692,9 +2692,9 @@ const LESSONS = [
 {
 "q": "Khác biệt cốt lõi giữa IPQC và OQC là gì?",
 "o": [
-"IPQC do Client thực hiện",
-"Không có khác biệt",
-"OQC diễn ra trước khi sản xuất",
+"IPQC do Client thực hiện tại nhà máy; OQC do nhà sản xuất tự làm",
+"Không có khác biệt, chỉ là hai tên gọi của cùng một bước kiểm tra",
+"OQC diễn ra trước khi sản xuất, còn IPQC diễn ra sau khi đóng gói",
 "IPQC giám sát quá trình trong lúc sản xuất; OQC xác nhận thành phẩm trước khi xuất hàng"
 ],
 "a": 3,
@@ -2710,9 +2710,9 @@ const LESSONS = [
 "q": "Tỉ lệ OQC từ chối tăng từ 1% lên 6% trong tuần này. Bạn nên xem xét ở đâu trước?",
 "o": [
 "Phía thượng nguồn: kết quả IQC của các lô vật liệu mới và hồ sơ IPQC (cài đặt máy, FAI, thay đổi thông số) trong tuần đó",
-"Chỉ ở các nhân viên OQC",
-"Ở công ty vận chuyển",
-"Chỉ ở dữ liệu năm ngoái"
+"Chỉ ở các nhân viên OQC, vì tỉ lệ từ chối tăng có thể do họ kiểm quá khắt khe trong tuần này",
+"Ở công ty vận chuyển, vì hàng có thể bị va đập trong lúc bốc xếp và chờ xuất",
+"Chỉ ở dữ liệu năm ngoái, để xem tuần này có phải là mùa cao điểm lỗi như mọi năm không"
 ],
 "a": 0,
 "e": "Lỗi phát hiện ở OQC thường sinh ra ở <b>thượng nguồn</b>. Truy ngược: lô vật liệu mới? setup mới? thay người? Đây là bước đầu của Root Cause Analysis (Mô-đun 3).",
@@ -2726,10 +2726,10 @@ const LESSONS = [
 {
 "q": "Câu nào mô tả hệ thống kiểm tra của bạn với Client tốt nhất?",
 "o": [
-"\"Chúng tôi có kiểm tra.\"",
+"\"Chúng tôi có kiểm tra ở mọi công đoạn, từ lúc nhận vật liệu đến lúc xuất hàng, nên khách hàng hoàn toàn yên tâm.\"",
 "\"Chúng tôi vận hành 3 điểm kiểm soát: IQC cho vật liệu đầu vào, IPQC với FAI và tuần tra mỗi giờ, và OQC lấy mẫu AQL theo ISO 2859-1.\"",
-"\"Nhân viên kiểm tra của chúng tôi rất kinh nghiệm.\"",
-"\"Chúng tôi không bao giờ có lỗi.\""
+"\"Nhân viên kiểm tra của chúng tôi rất kinh nghiệm, nhiều người đã làm hơn 10 năm và nhìn qua là biết lỗi.\"",
+"\"Chúng tôi không bao giờ có lỗi, vì mọi sản phẩm đều được kiểm tra kỹ trước khi rời khỏi nhà máy.\""
 ],
 "a": 1,
 "e": "Mô tả theo <b>cấu trúc + tiêu chuẩn tham chiếu</b> giúp Client tin tưởng hệ thống, không phụ thuộc vào cá nhân. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>We operate three control points: IQC for incoming materials, IPQC with FAI and hourly patrols, and OQC with AQL sampling per ISO 2859-1.</i></span>",
@@ -2743,9 +2743,9 @@ const LESSONS = [
 {
 "q": "Nhận định nào về kiểm tra là ĐÚNG?",
 "o": [
-"Bản thân việc kiểm tra làm chất lượng tốt lên",
-"Có OQC thì không cần IQC",
-"Càng nhiều nhân viên kiểm tra thì càng ít lỗi được sinh ra",
+"Bản thân việc kiểm tra kỹ càng làm chất lượng sản phẩm tốt lên",
+"Có OQC kiểm kỹ ở cuối thì không cần IQC và IPQC nữa",
+"Càng nhiều nhân viên kiểm tra thì quá trình càng ít sinh ra lỗi",
 "Kiểm tra giúp phát hiện và chặn lỗi; chất lượng được tạo ra từ chính quá trình"
 ],
 "a": 3,
@@ -2827,10 +2827,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Sản phẩm đầu tiên sau khi cài đặt máy được kiểm trong:",
 "o": [
-"Đánh giá cuối",
-"Đánh giá nhà cung cấp",
+"Đánh giá cuối ca (End-of-shift audit)",
+"Đánh giá nhà cung cấp (Supplier audit)",
 "Kiểm tra sản phẩm đầu tiên (FAI)",
-"OQC"
+"Kiểm tra đầu ra (OQC)"
 ],
 "a": 2,
 "e": "<b>FAI</b> kiểm sản phẩm đầu tiên sau setup.",
@@ -2861,10 +2861,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) \"Chất lượng không thể được tạo ra chỉ bằng cách kiểm tra\" nghĩa là:",
 "o": [
-"Kiểm tra là vô ích",
+"Kiểm tra là vô ích, nên bỏ hẳn các chốt kiểm tra",
 "Chất lượng phải được tạo ra từ quá trình; kiểm tra chỉ phát hiện lỗi",
-"Chỉ Client mới được kiểm tra",
-"Chất lượng là điều không thể"
+"Chỉ Client mới được kiểm tra sản phẩm khi nhận hàng",
+"Chất lượng hoàn hảo là điều không thể đạt được trong sản xuất dù cố gắng"
 ],
 "a": 1,
 "e": "Chất lượng được tạo ra bởi <b>quá trình</b>.",
@@ -2880,10 +2880,10 @@ const LESSONS = [
 {
 "q": "Thước cặp CAL-07 đã quá hạn hiệu chuẩn. Hành động đúng ngay lập tức là gì?",
 "o": [
-"Vẫn dùng, hôm qua trông nó vẫn ổn",
-"Chỉ dùng cho chi tiết quan trọng",
+"Vẫn dùng bình thường, vì hôm qua đo thử thấy nó vẫn cho kết quả ổn định",
+"Chỉ dùng cho các chi tiết quan trọng để bảo đảm có người đo cẩn thận",
 "Ngừng sử dụng, dán nhãn \"Không sử dụng – quá hạn hiệu chuẩn\" và gửi đi hiệu chuẩn",
-"Tự viết nhãn mới để gia hạn"
+"Tự viết nhãn mới để gia hạn thêm 1 tháng trong lúc chờ gửi hiệu chuẩn"
 ],
 "a": 2,
 "e": "Thiết bị quá hạn = <b>không có bằng chứng</b> đo đúng → phải <b>cách ly</b>. Đây là lỗi audit kinh điển. Phòng ngừa: hệ thống nhắc hạn tự động (calibration schedule) trước 2–4 tuần.",
@@ -2898,9 +2898,9 @@ const LESSONS = [
 "q": "\"Liên kết chuẩn đo lường\" (metrological traceability) nghĩa là gì?",
 "o": [
 "Chuỗi hiệu chuẩn không đứt đoạn liên kết phép đo với chuẩn quốc gia hoặc quốc tế",
-"Theo dõi ai đã mượn dụng cụ đo",
-"Gắn thiết bị định vị GPS cho dụng cụ",
-"Lưu hoá đơn mua hàng"
+"Theo dõi ai đã mượn dụng cụ đo, mượn khi nào và trả lại lúc nào",
+"Gắn thiết bị định vị GPS cho dụng cụ đo để biết nó đang ở đâu",
+"Lưu hoá đơn mua hàng và phiếu bảo hành của thiết bị đo"
 ],
 "a": 0,
 "e": "Traceability bảo đảm \"1 mm\" của bạn bằng \"1 mm\" của Client ở châu Âu. Vì vậy chứng chỉ hiệu chuẩn nên từ phòng lab đạt <b>ISO/IEC 17025</b>.",
@@ -2915,9 +2915,9 @@ const LESSONS = [
 "q": "Máy thử cao áp HP-01 đo lệch −8%, vượt dung sai ±3%. Vì sao việc này đặc biệt nghiêm trọng?",
 "o": [
 "Đây là bài test an toàn; điện áp thực thấp hơn có thể đã cho qua những sản phẩm lẽ ra không đạt ở 1.500 V thật",
-"Nó chỉ ảnh hưởng chất lượng ngoại quan",
-"Máy còn mới",
-"Máy đo cao hơn thực tế nên càng an toàn"
+"Không quá nghiêm trọng, vì nó chỉ ảnh hưởng các chỉ tiêu ngoại quan của sản phẩm",
+"Không nghiêm trọng, vì máy còn mới và vẫn trong thời gian bảo hành của hãng",
+"Máy đo cao hơn thực tế nên các sản phẩm đã test lại càng an toàn hơn mức yêu cầu"
 ],
 "a": 0,
 "e": "Điện áp thử thấp hơn yêu cầu → bài test \"dễ\" hơn → có thể đã cho qua sản phẩm cách điện kém. Đây là rủi ro <b>an toàn</b> với khách hàng.",
@@ -2932,9 +2932,9 @@ const LESSONS = [
 "q": "Bước đầu tiên của việc đánh giá tác động (impact assessment) cho HP-01 là gì?",
 "o": [
 "Xác định tất cả các lô đã test từ lần hiệu chuẩn đạt gần nhất (05/7): 18.000 sản phẩm thuộc 12 lô",
-"Hiệu chuẩn lại rồi quên chuyện cũ",
-"Chỉ test hàng sản xuất ngày mai",
-"Hỏi công nhân xem có thấy gì lạ không"
+"Hiệu chuẩn lại máy cho đạt rồi tiếp tục sản xuất, các lô cũ coi như đã kiểm xong",
+"Chỉ test lại hàng sản xuất từ ngày mai bằng máy đã hiệu chuẩn",
+"Hỏi công nhân vận hành máy xem gần đây có thấy gì bất thường không"
 ],
 "a": 0,
 "e": "Phạm vi ảnh hưởng = từ <b>lần hiệu chuẩn đạt gần nhất</b> tới nay, vì không biết thiết bị bắt đầu lệch khi nào. Đây gọi là <b>suspect product</b>.",
@@ -2949,9 +2949,9 @@ const LESSONS = [
 "q": "8 lô vẫn còn trong kho và 4 lô đã giao. Hành động phù hợp là gì?",
 "o": [
 "Giữ lại và test lại 8 lô bằng máy đã hiệu chuẩn; đánh giá rủi ro cho 4 lô đã giao và thông báo minh bạch cho Client",
-"Giao 8 lô theo kế hoạch",
-"Thu hồi mọi sản phẩm từng sản xuất",
-"Không làm gì vì chưa có khiếu nại"
+"Giao 8 lô theo kế hoạch vì đã qua test, chỉ theo dõi thêm khiếu nại từ 4 lô đã giao",
+"Thu hồi mọi sản phẩm từng sản xuất trên chuyền, kể cả các lô trước lần hiệu chuẩn đạt",
+"Không làm gì vì chưa có khiếu nại nào, chỉ cần hiệu chuẩn lại máy là đủ"
 ],
 "a": 0,
 "e": "<b>Contain</b> hàng còn trong tầm kiểm soát (hold + re-test). Với hàng đã giao: đánh giá rủi ro, thông báo Client, thống nhất phương án (re-test tại kho Client, recall nếu cần). Minh bạch sớm luôn tốt hơn để Client phát hiện.",
@@ -2965,10 +2965,10 @@ const LESSONS = [
 {
 "q": "Độ chính xác và độ chụm: một dụng cụ đo chuẩn 10,00 mm cho kết quả 10,21; 10,22; 10,21. Dụng cụ này:",
 "o": [
-"Vừa chính xác vừa chụm",
+"Vừa chính xác vừa chụm (accurate and precise)",
 "Chụm (precise) nhưng không chính xác (not accurate)",
-"Chính xác nhưng không chụm",
-"Không chính xác cũng không chụm"
+"Chính xác nhưng không chụm (accurate, not precise) ở mức tốt",
+"Không chính xác cũng không chụm (neither)"
 ],
 "a": 1,
 "e": "Các lần đo <b>sát nhau</b> (precise) nhưng <b>lệch xa giá trị thật</b> (bias 0,21 mm → not accurate). Loại lỗi này thường sửa được bằng hiệu chuẩn/offset.",
@@ -2982,9 +2982,9 @@ const LESSONS = [
 {
 "q": "Dung sai mâm nhiệt là ±0,20 mm (khoảng 0,40 mm). Thước cặp độ phân giải 0,01 mm có đủ theo quy tắc 10:1 không?",
 "o": [
-"Độ phân giải không quan trọng",
-"Không, cần 0,0001 mm",
-"Không, độ phân giải phải bằng dung sai",
+"Độ phân giải không quan trọng, miễn thước còn hạn hiệu chuẩn theo quy định",
+"Không, cần độ phân giải 0,0001 mm cho dung sai này",
+"Không, vì độ phân giải phải bằng đúng dung sai ±0,20 mm",
 "Có, 0,01 mm nhỏ hơn nhiều so với 1/10 của khoảng dung sai 0,40 mm"
 ],
 "a": 3,
@@ -2999,10 +2999,10 @@ const LESSONS = [
 {
 "q": "Nhiệt kế TM-02 có độ phân giải 1 °C cho thông số 72 ± 2 °C (khoảng 4 °C). Vấn đề là gì?",
 "o": [
-"Không có vấn đề gì",
-"Thông số nên là ±20 °C",
+"Không có vấn đề gì, vì nhiệt kế vẫn còn hạn hiệu chuẩn và đọc được số nguyên",
+"Thông số nên được nới thành 72 ± 20 °C cho phù hợp với nhiệt kế hiện có",
 "Độ phân giải (1 °C) bằng 1/4 khoảng dung sai, kém hơn quy tắc 10:1; nên dùng nhiệt kế 0,1 °C",
-"Nhiệt kế không thể hiệu chuẩn"
+"Nhiệt kế loại này không thể hiệu chuẩn được nên phải thay ngay"
 ],
 "a": 2,
 "e": "1/10 của 4 °C = 0,4 °C. Thiết bị 1 °C quá thô: đọc \"74\" có thể là 73,6 hay 74,4. Đây là ví dụ thiết bị \"đạt hiệu chuẩn\" nhưng <b>không phù hợp mục đích</b> (not fit for purpose).",
@@ -3017,9 +3017,9 @@ const LESSONS = [
 "q": "Gage R&amp;R đo lường điều gì?",
 "o": [
 "Biến động đến từ hệ thống đo: độ lặp lại (thiết bị) và độ tái lập (người đo)",
-"Giá của dụng cụ đo",
-"Hạn hiệu chuẩn",
-"Số lượng sản phẩm đã sản xuất"
+"Giá của dụng cụ đo so với ngân sách được duyệt",
+"Hạn hiệu chuẩn và lịch gửi hiệu chuẩn tiếp theo theo quy định của phòng thí nghiệm",
+"Số lượng sản phẩm đã sản xuất trong kỳ đo"
 ],
 "a": 0,
 "e": "<b>Gage R&amp;R</b> cho biết bao nhiêu % biến động quan sát được là do <b>hệ thống đo</b>, không phải do sản phẩm. Nếu %GRR lớn, bạn đang \"điều khiển quá trình bằng nhiễu\".",
@@ -3034,9 +3034,9 @@ const LESSONS = [
 "q": "Một nghiên cứu Gage R&amp;R cho %GRR = 35%. Theo hướng dẫn phổ biến của AIAG, kết quả này:",
 "o": [
 "Không chấp nhận được; phải cải thiện hệ thống đo",
-"Chấp nhận được không cần điều kiện",
-"Xuất sắc",
-"Không liên quan"
+"Chấp nhận được không cần điều kiện gì thêm, cứ tiếp tục dùng",
+"Xuất sắc, hệ thống đo rất ổn định",
+"Không liên quan đến chất lượng sản phẩm"
 ],
 "a": 0,
 "e": "&gt; 30% → <b>không chấp nhận</b>. Hành động: đào tạo người đo, làm đồ gá cố định vị trí đo, đổi thiết bị tốt hơn, chuẩn hoá phương pháp.",
@@ -3051,7 +3051,7 @@ const LESSONS = [
 "q": "Ba nhân viên đo cùng 10 chi tiết và cho kết quả khác nhau một cách có hệ thống. Đây là vấn đề về:",
 "o": [
 "Độ tái lập (Reproducibility)",
-"Độ lặp lại (Repeatability)",
+"Độ lặp lại (Repeatability) của thiết bị đo",
 "Độ phân giải (Resolution)",
 "Hạn hiệu chuẩn"
 ],
@@ -3067,10 +3067,10 @@ const LESSONS = [
 {
 "q": "Nhãn hiệu chuẩn nên thể hiện những gì?",
 "o": [
-"Lương của công nhân",
-"Chỉ tên hãng",
+"Tên và lương của công nhân sử dụng thiết bị",
+"Chỉ tên hãng sản xuất và số seri thiết bị để tra cứu khi cần bảo hành",
 "Mã thiết bị, ngày hiệu chuẩn, hạn hiệu chuẩn tiếp theo và tình trạng",
-"Không cần, nhãn là tuỳ chọn"
+"Không cần, nhãn hiệu chuẩn chỉ là tuỳ chọn"
 ],
 "a": 2,
 "e": "Người dùng phải nhìn nhãn là biết <b>thiết bị còn hạn hay không</b>. ISO 9001 yêu cầu thiết bị được nhận diện để xác định tình trạng hiệu chuẩn.",
@@ -3085,9 +3085,9 @@ const LESSONS = [
 "q": "Chu kỳ hiệu chuẩn của TD-03 nên được xác định thế nào?",
 "o": [
 "Dựa trên khuyến cáo nhà sản xuất, tần suất sử dụng, mức độ quan trọng và độ ổn định trong lịch sử",
-"Luôn là 5 năm",
-"Khi nào có người nhớ ra",
-"Chỉ khi máy hỏng"
+"Luôn là 5 năm cho mọi loại dụng cụ đo để thống nhất lịch quản lý và giảm chi phí",
+"Khi nào có người nhớ ra hoặc khi chuyên gia đánh giá hỏi đến",
+"Chỉ khi máy hỏng hoặc cho kết quả bất thường rõ rệt"
 ],
 "a": 0,
 "e": "Chu kỳ dựa trên <b>rủi ro và dữ liệu lịch sử</b>. Nếu nhiều lần hiệu chuẩn thấy lệch, rút ngắn chu kỳ; nếu luôn ổn định, có thể kéo dài có căn cứ.",
@@ -3101,10 +3101,10 @@ const LESSONS = [
 {
 "q": "Vì sao phòng hiệu chuẩn nên được công nhận ISO/IEC 17025?",
 "o": [
-"Vì rẻ hơn",
-"Nó thay thế ISO 9001",
+"Vì chi phí hiệu chuẩn ở đó rẻ hơn các phòng lab khác",
+"Vì chứng nhận ISO/IEC 17025 thay thế được ISO 9001 của nhà máy",
 "Nó bảo đảm độc lập về năng lực kỹ thuật của phòng lab và kết quả truy xuất được chuẩn",
-"Bắt buộc cho mọi cây thước trong văn phòng"
+"Vì đó là yêu cầu bắt buộc cho mọi cây thước, kể cả thước kẻ trong văn phòng"
 ],
 "a": 2,
 "e": "<b>ISO/IEC 17025</b> là chuẩn năng lực phòng thử nghiệm/hiệu chuẩn. Chứng chỉ từ lab được công nhận giúp Client quốc tế tin kết quả đo của bạn.",
@@ -3119,9 +3119,9 @@ const LESSONS = [
 "q": "Sau khi phát hiện HP-01 ngoài dung sai, câu hỏi tìm nguyên nhân gốc nào phù hợp nhất?",
 "o": [
 "\"Vì sao máy bị trôi: hư hỏng, môi trường hay chu kỳ hiệu chuẩn quá dài, và làm sao phát hiện trôi sớm hơn?\"",
-"\"Ai có lỗi?\"",
-"\"Có thể mua máy rẻ hơn không?\"",
-"\"Có thể hạ tiêu chuẩn không?\""
+"\"Ai đã để máy bị trôi, và người đó cần bị xử lý thế nào để không lặp lại?\"",
+"\"Có thể mua một máy rẻ hơn để thay thế, đỡ tốn chi phí hiệu chuẩn không?\"",
+"\"Có thể hạ tiêu chuẩn test xuống 1.400 V để máy hiện tại vẫn dùng được không?\""
 ],
 "a": 0,
 "e": "Hỏi về <b>quá trình</b>: vì sao lệch, vì sao không phát hiện sớm. Giải pháp phòng ngừa: <b>daily verification</b> bằng mẫu chuẩn (golden sample) đầu mỗi ca để phát hiện trôi trong ngày thay vì chờ 6 tháng.",
@@ -3135,9 +3135,9 @@ const LESSONS = [
 {
 "q": "Việc \"kiểm tra hằng ngày bằng mẫu chuẩn\" trên máy thử cao áp được mô tả đúng nhất là:",
 "o": [
-"Hiệu chuẩn đầy đủ",
-"Giấy tờ không cần thiết",
-"Thay thế cho hiệu chuẩn",
+"Hiệu chuẩn đầy đủ có chứng chỉ, thay cho lần gửi lab hằng năm",
+"Giấy tờ không cần thiết, chỉ làm tốn thời gian đầu ca của công nhân",
+"Thay thế cho hiệu chuẩn định kỳ, nên có thể kéo dài chu kỳ hiệu chuẩn",
 "Một lần kiểm tra trung gian giúp phát hiện sự trôi giữa các lần hiệu chuẩn chính thức"
 ],
 "a": 3,
@@ -3152,10 +3152,10 @@ const LESSONS = [
 {
 "q": "Nếu đã có kiểm tra hằng ngày và phát hiện trôi ngay hôm sau, phạm vi sản phẩm bị nghi ngờ sẽ thu hẹp bao nhiêu?",
 "o": [
-"Không thu hẹp",
+"Không thu hẹp, vẫn phải xem lại toàn bộ 12 lô",
 "Từ 12 lô (~18.000 sản phẩm) xuống còn khoảng một ngày sản xuất",
-"Về 0 sản phẩm",
-"Tăng gấp đôi"
+"Về 0 sản phẩm, vì phát hiện ngay nên không lô nào bị ảnh hưởng cả",
+"Tăng gấp đôi do phải kiểm thêm cả mẫu chuẩn"
 ],
 "a": 1,
 "e": "Phạm vi nghi ngờ luôn tính từ <b>lần xác nhận tốt gần nhất</b>. Kiểm hằng ngày → tối đa 1 ngày sản xuất. Đây là lập luận thuyết phục Management đầu tư vài phút mỗi ca.",
@@ -3170,9 +3170,9 @@ const LESSONS = [
 "q": "Câu nào thông báo cho Client về sự cố HP-01 tốt nhất?",
 "o": [
 "\"Máy thử cao áp của chúng tôi bị phát hiện đo thấp 8% khi hiệu chuẩn. 4 lô đã giao có thể bị ảnh hưởng; chúng tôi đề xuất test lại tại kho của quý vị trong 48 giờ. Nguyên nhân gốc và CAPA sẽ gửi trước thứ Sáu.\"",
-"\"Máy có chút vấn đề, đừng lo.\"",
-"\"Lỗi là do công ty hiệu chuẩn.\"",
-"\"Chúng tôi sẽ báo nếu có khách hàng bị thương.\""
+"\"Máy thử cao áp có chút vấn đề nhỏ khi hiệu chuẩn, nhưng quý vị đừng lo, chúng tôi đã xử lý xong và mọi thứ đều ổn.\"",
+"\"Lỗi là do công ty hiệu chuẩn bên ngoài đã không phát hiện sớm; chúng tôi đang yêu cầu họ chịu trách nhiệm toàn bộ.\"",
+"\"Chúng tôi đang theo dõi tình hình và sẽ báo lại cho quý vị nếu có khách hàng nào bị thương hoặc khiếu nại về an toàn. Hiện chưa có báo cáo nào như vậy.\""
 ],
 "a": 0,
 "e": "Thông báo chuẩn: <b>sự việc + phạm vi + hành động ngay + thời hạn + cam kết CAPA</b>. Minh bạch sớm giữ được niềm tin. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Our hi-pot tester was found 8% low during calibration. 4 shipped lots are potentially affected; we propose re-testing them at your warehouse within 48 hours. Root cause and CAPA will follow by Friday.</i></span>",
@@ -3186,10 +3186,10 @@ const LESSONS = [
 {
 "q": "Tô vít lực TD-03 đã đạt hiệu chuẩn. Nhận định nào vẫn đúng?",
 "o": [
-"Kết quả của nó không thể sai cho đến lần hiệu chuẩn sau",
+"Kết quả của nó không thể sai cho đến lần hiệu chuẩn sau, kể cả khi bị rơi",
 "Vẫn phải sử dụng cẩn thận; nếu bị rơi hoặc hư hỏng, phải kiểm tra lại trước khi dùng tiếp",
-"Công nhân được tự do điều chỉnh",
-"Không cần dán nhãn nữa"
+"Công nhân được tự do điều chỉnh lực siết trên tô vít khi cần",
+"Không cần dán nhãn nữa vì đã có chứng chỉ hiệu chuẩn lưu ở phòng QA"
 ],
 "a": 1,
 "e": "ISO 9001 yêu cầu thiết bị đo được <b>bảo vệ khỏi hư hỏng và điều chỉnh làm sai kết quả</b>. Thiết bị bị rơi phải được kiểm tra lại.",
@@ -3204,9 +3204,9 @@ const LESSONS = [
 "q": "Tổng kết: vì sao đo lường quan trọng với toàn bộ QMS?",
 "o": [
 "Mọi quyết định tại cổng, biểu đồ SPC và KPI đều dựa vào dữ liệu; đo lường không đáng tin dẫn đến quyết định sai",
-"Nó chỉ quan trọng với đội phòng lab",
-"Client không bao giờ hỏi về việc này",
-"Chỉ cần cho chứng chỉ ISO"
+"Nó chỉ quan trọng với đội phòng lab và nhân viên hiệu chuẩn thiết bị",
+"Không quá quan trọng, vì Client hầu như không bao giờ hỏi về hồ sơ đo lường trong các kỳ đánh giá nhà cung cấp",
+"Chủ yếu để có đủ hồ sơ khi xin và duy trì chứng chỉ ISO 9001"
 ],
 "a": 0,
 "e": "\"Garbage in, garbage out\": Control chart, Cpk, KPI ở các bài sau đều vô nghĩa nếu hệ thống đo sai. Calibration và MSA là <b>nền móng</b> của evidence-based decision making.",
@@ -3248,10 +3248,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Thước cặp quá hạn hiệu chuẩn nên được:",
 "o": [
-"Để công nhân tự dán nhãn mới",
-"Dùng cẩn thận",
+"Để công nhân tự dán nhãn mới gia hạn thêm",
+"Dùng cẩn thận cho đến khi có lịch gửi đi",
 "Ngừng sử dụng và dán nhãn cho đến khi hiệu chuẩn xong",
-"Chỉ dùng cho chi tiết quan trọng"
+"Chỉ dùng cho chi tiết quan trọng cho chắc chắn hơn"
 ],
 "a": 2,
 "e": "Thiết bị quá hạn phải <b>cách ly</b>.",
@@ -3266,7 +3266,7 @@ const LESSONS = [
 "q": "(Ôn bài) Kết quả 10,21; 10,22; 10,21 cho chuẩn 10,00 là:",
 "o": [
 "Chính xác và chụm",
-"Chính xác nhưng không chụm",
+"Chính xác nhưng không chụm (accurate, not precise)",
 "Chụm nhưng không chính xác",
 "Ngẫu nhiên"
 ],
@@ -3282,10 +3282,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) %GRR = 35% nghĩa là:",
 "o": [
-"Xuất sắc",
+"Xuất sắc, rất ổn định",
 "Hệ thống đo không chấp nhận được",
-"Chấp nhận được",
-"Quá trình có năng lực"
+"Chấp nhận được, không cần làm gì",
+"Quá trình sản xuất có năng lực tốt"
 ],
 "a": 1,
 "e": "&gt; 30% → không chấp nhận.",
@@ -3299,7 +3299,7 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Khác biệt giữa những người đo cùng các chi tiết là:",
 "o": [
-"Độ lặp lại (Repeatability)",
+"Độ lặp lại (Repeatability) của thiết bị đo",
 "Độ phân giải (Resolution)",
 "Độ chính xác (Accuracy)",
 "Độ tái lập (Reproducibility)"
@@ -3316,10 +3316,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Phạm vi sản phẩm nghi ngờ sau khi phát hiện thiết bị ngoài dung sai được tính từ:",
 "o": [
-"Hôm nay",
+"Hôm nay, lúc phát hiện thiết bị lệch",
 "Lần hiệu chuẩn hoặc kiểm tra đạt gần nhất",
-"Ngày mua thiết bị",
-"Tháng sau"
+"Ngày mua thiết bị về nhà máy",
+"Tháng sau, khi có kết quả hiệu chuẩn mới từ bên ngoài"
 ],
 "a": 1,
 "e": "Tính từ lần xác nhận tốt gần nhất.",
@@ -3352,9 +3352,9 @@ const LESSONS = [
 {
 "q": "Tỉ lệ lỗi tổng của chuyền 3 trong tuần 2 là bao nhiêu?",
 "o": [
-"1,3%",
-"13%",
-"8,7%",
+"Khoảng 1,3%",
+"Khoảng 13%",
+"Khoảng 8,7%",
 "Khoảng 0,87%"
 ],
 "a": 3,
@@ -3386,9 +3386,9 @@ const LESSONS = [
 {
 "q": "Phân tầng (stratification) theo ca cho thấy điều gì?",
 "o": [
-"Các ca có kết quả tương tự nhau",
-"Dữ liệu vô dụng",
-"Lỗi màn hình là vấn đề chính",
+"Các ca có kết quả tương tự nhau, không có ca nào nổi bật về tỉ lệ lỗi",
+"Dữ liệu vô dụng vì số lỗi mỗi ca quá nhỏ để so sánh",
+"Lỗi màn hình không sáng là vấn đề chính của cả 3 ca",
 "Ca C có số lỗi gấp khoảng 3 lần, chủ yếu là trầy nắp và vít lỏng"
 ],
 "a": 3,
@@ -3403,10 +3403,10 @@ const LESSONS = [
 {
 "q": "Ca C có 40% công nhân mới. Kết luận nào phù hợp nhất ở giai đoạn này?",
 "o": [
-"Công nhân mới chắc chắn là nguyên nhân gốc",
+"Công nhân mới chắc chắn là nguyên nhân gốc, cần đào tạo lại toàn bộ ca C ngay trong tuần này",
 "Đây là một giả thuyết mạnh cần kiểm chứng, ví dụ so sánh tỉ lệ lỗi của công nhân mới và công nhân lâu năm trong ca C",
-"Sa thải công nhân mới",
-"Bỏ qua thông tin này"
+"Sa thải bớt công nhân mới và thay bằng công nhân lâu năm từ các ca khác chuyển sang",
+"Bỏ qua thông tin này vì tỉ lệ công nhân mới không liên quan đến lỗi trầy nắp và vít lỏng"
 ],
 "a": 1,
 "e": "Dữ liệu gợi ý <b>giả thuyết</b>, không phải kết luận. Phân tầng tiếp theo người vận hành (mới/cũ) sẽ xác nhận. Đồng thời xem xét các yếu tố ca đêm khác: ánh sáng, giám sát, mệt mỏi.",
@@ -3420,9 +3420,9 @@ const LESSONS = [
 {
 "q": "85% vết trầy nằm ở góc trước bên phải của nắp. Công cụ nào đã ghi nhận điều này?",
 "o": [
-"Phiếu đếm (Tally check sheet)",
-"Biểu đồ kiểm soát",
-"Biểu đồ Pareto",
+"Phiếu đếm theo loại lỗi (Tally check sheet)",
+"Biểu đồ kiểm soát theo vị trí (Control Chart)",
+"Biểu đồ Pareto theo loại lỗi",
 "Phiếu ghi vị trí lỗi (Defect location / concentration check sheet)"
 ],
 "a": 3,
@@ -3437,9 +3437,9 @@ const LESSONS = [
 {
 "q": "Dựa trên dữ liệu vị trí lỗi, hướng điều tra nào hứa hẹn nhất?",
 "o": [
-"Đào tạo lại mọi người về ý thức chất lượng nói chung",
-"Tăng mức lấy mẫu OQC",
-"Đổi màu nắp",
+"Đào tạo lại mọi người về ý thức chất lượng nói chung và cách cầm nắp cẩn thận khi lắp ráp",
+"Tăng mức lấy mẫu OQC để chặn nắp trầy trước khi giao cho khách",
+"Đổi màu nắp sang màu tối hơn để vết trầy khó nhìn thấy",
 "Kiểm tra đồ gá, thanh dẫn băng tải và dụng cụ chạm vào góc trước bên phải của nắp"
 ],
 "a": 3,
@@ -3454,10 +3454,10 @@ const LESSONS = [
 {
 "q": "Cột nào quan trọng nhất cần thêm vào phiếu kiểm tra để sau này có thể phân tầng?",
 "o": [
-"Màu mực của bút",
-"Sở thích của nhân viên kiểm tra",
+"Màu mực của bút dùng để ghi phiếu",
+"Sở thích và thâm niên của nhân viên kiểm tra ở từng ca",
 "Ca, chuyền, ngày/giờ và người vận hành hoặc máy",
-"Chỉ cột tổng"
+"Chỉ cột tổng số lỗi của cả ngày"
 ],
 "a": 2,
 "e": "Thiết kế check sheet có <b>các chiều phân tầng</b> ngay từ đầu. Nếu chỉ ghi tổng, dữ liệu không thể tách lại.",
@@ -3471,10 +3471,10 @@ const LESSONS = [
 {
 "q": "Vì sao phiếu kiểm tra cần định nghĩa rõ từng loại lỗi?",
 "o": [
-"Để biểu mẫu dài hơn",
+"Để biểu mẫu dài hơn và trông chuyên nghiệp hơn khi audit",
 "Để những người kiểm tra khác nhau phân loại cùng một lỗi giống nhau",
-"Vì ISO yêu cầu 20 loại lỗi",
-"Để giảm số lỗi"
+"Vì ISO 9001 yêu cầu phiếu phải có ít nhất 20 loại lỗi",
+"Để công nhân thấy rõ mà giảm số lỗi ngay trên chuyền"
 ],
 "a": 1,
 "e": "Nếu \"scratch\" của người này là \"dent\" của người kia, dữ liệu sai lệch. Định nghĩa + ảnh mẫu giúp dữ liệu <b>nhất quán</b>, giống như MSA cho kiểm ngoại quan.",
@@ -3488,10 +3488,10 @@ const LESSONS = [
 {
 "q": "Mục \"Khác\" (Other) có 5 lỗi. Khi nào nên xem xét lại mục này?",
 "o": [
-"Không bao giờ",
+"Không bao giờ, vì \"Khác\" chỉ chứa các lỗi lặt vặt",
 "Định kỳ; nếu \"Khác\" tăng lớn, tách thành các loại lỗi mới được định nghĩa",
-"Chỉ khi nó đạt 50%",
-"Xoá đi cho biểu mẫu gọn"
+"Chỉ khi \"Khác\" chiếm tới 50% tổng số lỗi",
+"Xoá mục này đi cho biểu mẫu gọn và dễ điền"
 ],
 "a": 1,
 "e": "\"Other\" lớn là dấu hiệu danh mục lỗi đã lỗi thời. Thông lệ: nếu \"Other\" vượt ~10% tổng, phân tích lại và tạo hạng mục mới.",
@@ -3522,10 +3522,10 @@ const LESSONS = [
 {
 "q": "Bạn sẽ dùng công cụ nào để kiểm tra xem nhiệt độ môi trường có liên quan đến số vít lỏng không?",
 "o": [
-"Phiếu kiểm tra (Check Sheet)",
-"Biểu đồ Pareto",
+"Phiếu kiểm tra (Check Sheet) theo nhiệt độ",
+"Biểu đồ Pareto theo loại lỗi",
 "Biểu đồ phân tán (Scatter Diagram)",
-"Biểu đồ xương cá (Fishbone)"
+"Biểu đồ xương cá (Fishbone) với nhánh Môi trường"
 ],
 "a": 2,
 "e": "<b>Scatter diagram</b> đặt nhiệt độ ở trục X, số vít lỏng ở trục Y để xem có tương quan. Nhớ: tương quan chưa chắc là nhân quả.",
@@ -3540,9 +3540,9 @@ const LESSONS = [
 "q": "Công cụ nào thể hiện tốt nhất lỗi vít lỏng đang ổn định hay xấu đi trong 30 ngày qua?",
 "o": [
 "Biểu đồ kiểm soát (Control Chart)",
-"Biểu đồ tròn",
-"Chỉ Phiếu kiểm tra",
-"Biểu đồ xương cá"
+"Biểu đồ tròn theo loại lỗi",
+"Chỉ cần Phiếu kiểm tra (Check Sheet)",
+"Biểu đồ xương cá (Fishbone)"
 ],
 "a": 0,
 "e": "<b>Control chart</b> theo dõi biến động <b>theo thời gian</b> với giới hạn kiểm soát. Bài 5 sẽ học chi tiết.",
@@ -3573,10 +3573,10 @@ const LESSONS = [
 {
 "q": "Trầy nắp và vít lỏng cộng lại chiếm bao nhiêu phần trăm tổng số lỗi?",
 "o": [
-"51%",
+"Khoảng 51%",
 "Khoảng 83%",
-"65%",
-"100%"
+"Khoảng 65%",
+"Đúng 100%"
 ],
 "a": 1,
 "e": "(66 + 42) ÷ 130 = 108 ÷ 130 ≈ <b>83%</b>. Hai loại lỗi chiếm phần lớn: đúng tinh thần 80/20.",
@@ -3590,9 +3590,9 @@ const LESSONS = [
 {
 "q": "Một công nhân điền phiếu kiểm tra vào cuối ca dựa trên trí nhớ. Rủi ro là gì?",
 "o": [
-"Không có, trí nhớ đáng tin",
-"Tiết kiệm quá nhiều thời gian",
-"Biểu mẫu sẽ quá chính xác",
+"Không có rủi ro, trí nhớ của công nhân lâu năm đủ đáng tin cho số liệu một ca",
+"Tiết kiệm quá nhiều thời gian nên công nhân dễ bỏ qua các bước kiểm tra khác",
+"Biểu mẫu sẽ quá chính xác so với thực tế, vì công nhân có thời gian nghĩ kỹ",
 "Sai lệch do nhớ lại và thiếu dữ liệu; phải ghi ngay tại thời điểm phát hiện"
 ],
 "a": 3,
@@ -3607,10 +3607,10 @@ const LESSONS = [
 {
 "q": "Vì sao lỗi \"Màn hình không sáng\" (12) phân bố khá đều giữa các ca, trong khi trầy nắp thì không?",
 "o": [
-"Nó chứng minh lỗi màn hình không quan trọng",
+"Nó chứng minh lỗi màn hình không quan trọng bằng trầy nắp, nên có thể tạm bỏ qua",
 "Nó gợi ý lỗi màn hình có thể đến từ một nguồn chung (ví dụ một lô linh kiện) hơn là do thao tác riêng của từng ca",
-"Nó cho thấy ca C làm màn hình giỏi hơn",
-"Đó là nhiễu ngẫu nhiên, nên xoá"
+"Nó cho thấy ca C làm màn hình giỏi hơn các ca khác, nên cần học hỏi cách làm của ca C",
+"Đó là nhiễu ngẫu nhiên giữa các ca, nên xoá khỏi dữ liệu để phân tích cho gọn"
 ],
 "a": 1,
 "e": "Lỗi <b>phân bố đều</b> giữa các ca thường do nguyên nhân chung (vật liệu, thiết kế), còn lỗi <b>tập trung</b> ở một ca thường do yếu tố của ca đó (con người, phương pháp, điều kiện). Phân tầng giúp chọn hướng điều tra.",
@@ -3625,9 +3625,9 @@ const LESSONS = [
 "q": "Câu tóm tắt nào phù hợp nhất cho cuộc họp chất lượng hằng tuần?",
 "o": [
 "\"Tỉ lệ lỗi chuyền 3 là 0,87%, nhưng ca C ở mức 1,6%, chủ yếu do trầy nắp ở góc trước bên phải và vít lỏng. Tuần này chúng tôi sẽ đánh giá đồ gá và việc đào tạo công nhân mới ở ca C.\"",
-"\"Chuyền 3 có một số lỗi.\"",
-"\"Ca C kém.\"",
-"\"Chúng ta cần nhà máy mới.\""
+"\"Chuyền 3 có một số lỗi trong tuần, chủ yếu ở ca C. Chúng tôi sẽ tiếp tục theo dõi và nhắc nhở các ca chú ý hơn khi thao tác với nắp và vít.\"",
+"\"Ca C làm kém hơn hẳn hai ca còn lại. Tuần này chúng tôi sẽ họp kỷ luật ca C và yêu cầu trưởng ca cam kết giảm lỗi xuống ngang các ca khác.\"",
+"\"Chuyền 3 đã quá cũ và chật, nên lỗi tăng là điều khó tránh. Chúng ta cần một nhà máy mới với chuyền hiện đại hơn để giải quyết triệt để.\""
 ],
 "a": 0,
 "e": "Mẫu chuẩn: <b>tổng quan → phân tầng → điểm nóng → hành động tuần này</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Line 3 defect rate was 0.87%, but shift C ran at 1.6%, driven by lid scratches at the front-right corner and loose screws. We'll audit fixtures and new-operator training on shift C this week.</i></span>",
@@ -3641,10 +3641,10 @@ const LESSONS = [
 {
 "q": "Lợi ích chính của bộ 7 công cụ QC đối với đội vận hành là gì?",
 "o": [
-"Cần phần mềm thống kê cao cấp",
-"Thay thế quyết định của quản lý",
+"Hiệu quả cao nhưng cần phần mềm thống kê cao cấp và chuyên gia hướng dẫn",
+"Thay thế quyết định của quản lý bằng kết quả tính toán khách quan",
 "Đủ đơn giản để đội tuyến đầu dùng hằng ngày nhằm tìm và giải quyết phần lớn vấn đề chất lượng",
-"Chỉ dành cho chuyên gia đánh giá"
+"Chỉ dành cho chuyên gia đánh giá dùng khi audit hệ thống chất lượng"
 ],
 "a": 2,
 "e": "Ishikawa cho rằng <b>khoảng 95% vấn đề chất lượng</b> có thể giải quyết bằng 7 công cụ đơn giản này. Sức mạnh nằm ở việc ai cũng dùng được.",
@@ -3658,9 +3658,9 @@ const LESSONS = [
 {
 "q": "Sau khi triển khai giải pháp, bạn sẽ xác nhận ca C đã cải thiện như thế nào?",
 "o": [
-"Hỏi trưởng ca",
-"Chờ khiếu nại của khách hàng",
-"Ngừng thu thập dữ liệu",
+"Hỏi trưởng ca C xem công nhân có thấy dễ làm hơn và ít lỗi hơn không",
+"Chờ khiếu nại của khách hàng trong quý tới, nếu ít đi là đã cải thiện",
+"Ngừng thu thập dữ liệu vì giải pháp đã được triển khai đúng kế hoạch",
 "Tiếp tục dùng cùng phiếu kiểm tra và so tỉ lệ của ca C với baseline 1,6% và với các ca khác"
 ],
 "a": 3,
@@ -3703,9 +3703,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Công cụ nào thu thập dữ liệu ngay tại nguồn?",
 "o": [
-"Scatter",
-"Pareto",
-"Histogram",
+"Biểu đồ phân tán",
+"Biểu đồ Pareto",
+"Biểu đồ Histogram theo ca của chuyền",
 "Phiếu kiểm tra (Check Sheet)"
 ],
 "a": 3,
@@ -3737,10 +3737,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Lỗi tập trung ở một vị trí trên nắp được phát hiện nhờ:",
 "o": [
-"Phiếu đếm",
-"Biểu đồ kiểm soát",
+"Phiếu đếm theo loại lỗi",
+"Biểu đồ kiểm soát theo giờ",
 "Phiếu ghi vị trí lỗi",
-"Biểu đồ Gantt"
+"Biểu đồ Gantt của chuyền"
 ],
 "a": 2,
 "e": "<b>Defect location sheet</b> cho thấy vị trí lỗi.",
@@ -3771,9 +3771,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Để xem nhiệt độ có liên quan đến vít lỏng không, dùng:",
 "o": [
-"Biểu đồ Pareto",
-"Biểu đồ xương cá",
-"Phiếu kiểm tra",
+"Biểu đồ Pareto (xếp hạng)",
+"Biểu đồ xương cá (Fishbone)",
+"Phiếu kiểm tra theo giờ",
 "Biểu đồ phân tán (Scatter)"
 ],
 "a": 3,
@@ -3790,10 +3790,10 @@ const LESSONS = [
 {
 "q": "Histogram chủ yếu thể hiện điều gì?",
 "o": [
-"Xu hướng của số đo theo thời gian",
+"Xu hướng của số đo theo thời gian, ca này so với ca khác trong cùng ngày",
 "Hình dạng, vị trí trung tâm và độ trải rộng của một tập số đo",
-"Thứ hạng các loại lỗi",
-"Mối quan hệ giữa hai biến"
+"Thứ hạng các loại lỗi từ nhiều đến ít trong một kỳ",
+"Mối quan hệ giữa hai biến số đo trên cùng một sản phẩm"
 ],
 "a": 1,
 "e": "Histogram trả lời: dữ liệu <b>tập trung ở đâu</b>, <b>trải rộng bao nhiêu</b>, <b>hình dạng gì</b>. Nhưng nó mất thông tin thời gian.",
@@ -3808,9 +3808,9 @@ const LESSONS = [
 "q": "Histogram của chuyền 3 có hai đỉnh tại 1,38 và 1,62 mm. Giải thích khả dĩ nhất là gì?",
 "o": [
 "Dữ liệu từ hai nguồn khác nhau (máy ép M1 và M2) với cài đặt khác nhau bị trộn lẫn",
-"Quá trình hoàn toàn bình thường",
-"Giới hạn kỹ thuật bị sai",
-"Dụng cụ đo có độ phân giải quá nhỏ"
+"Quá trình hoàn toàn bình thường, hai đỉnh là đặc điểm của phân phối chuẩn",
+"Giới hạn kỹ thuật bị đặt sai nên dữ liệu dồn về hai phía",
+"Dụng cụ đo có độ phân giải quá nhỏ nên số đo bị tách thành hai nhóm"
 ],
 "a": 0,
 "e": "<b>Bimodal</b> = 2 nguồn trộn lẫn. Hành động: <b>phân tầng</b> theo máy, vẽ 2 histogram riêng, rồi chỉnh M1 và M2 về cùng tâm 1,50 mm.",
@@ -3875,9 +3875,9 @@ const LESSONS = [
 {
 "q": "Chuyền 2 có Cp = 2,0 nhưng Cpk = 0,8. Điều này nghĩa là gì?",
 "o": [
-"Dụng cụ đo bị hỏng",
-"Biến động quá lớn",
-"Quá trình hoàn hảo",
+"Dụng cụ đo bị hỏng nên hai chỉ số không khớp nhau",
+"Biến động quá lớn so với khoảng dung sai cho phép của khách hàng",
+"Quá trình hoàn hảo, không cần điều chỉnh gì thêm",
 "Biến động đủ nhỏ, nhưng quá trình bị lệch tâm về phía USL"
 ],
 "a": 3,
@@ -3893,9 +3893,9 @@ const LESSONS = [
 "q": "Hành động nào cải thiện Cpk của chuyền 2 nhiều nhất?",
 "o": [
 "Chỉnh trung bình quá trình từ 1,68 mm về giá trị danh định 1,50 mm",
-"Mua máy mới chính xác hơn",
-"Nới rộng giới hạn kỹ thuật",
-"Kiểm 100% mãi mãi"
+"Mua máy ép mới chính xác hơn để giảm biến động của chuyền",
+"Nới rộng giới hạn kỹ thuật để quá trình nằm gọn bên trong",
+"Kiểm 100% mãi mãi để loại toàn bộ chi tiết vượt USL"
 ],
 "a": 0,
 "e": "Chỉnh về tâm → Cpk ≈ Cp = 2,0. Đây là ví dụ cải tiến <b>rẻ và nhanh</b> nhờ đọc đúng chỉ số.",
@@ -3926,9 +3926,9 @@ const LESSONS = [
 {
 "q": "Vì sao chỉ nên tính năng lực quá trình khi quá trình đã ổn định (trong kiểm soát)?",
 "o": [
-"Vì nếu không công thức sẽ sai về mặt toán học",
-"Vì không vẽ được histogram",
-"Vì Client cấm",
+"Vì nếu quá trình không ổn định thì công thức Cp/Cpk sẽ sai về mặt toán học",
+"Vì khi chưa ổn định thì không vẽ được histogram của dữ liệu",
+"Vì Client cấm báo cáo Cpk khi quá trình chưa ổn định",
 "Vì quá trình không ổn định thì không dự báo được, nên Cpk hôm nay không dự báo được kết quả tương lai"
 ],
 "a": 3,
@@ -3944,9 +3944,9 @@ const LESSONS = [
 "q": "Khác biệt giữa giới hạn kỹ thuật và độ trải rộng của quá trình là gì?",
 "o": [
 "Giới hạn kỹ thuật do khách hàng/thiết kế đặt ra (tiếng nói khách hàng); độ trải rộng là những gì quá trình thực sự tạo ra (tiếng nói quá trình)",
-"Chúng là một",
-"Giới hạn kỹ thuật được tính từ dữ liệu",
-"Độ trải rộng do cấp quản lý đặt ra"
+"Chúng là một, chỉ khác cách gọi giữa phòng thiết kế và phòng sản xuất",
+"Giới hạn kỹ thuật được tính từ dữ liệu quá trình; độ trải rộng do khách hàng quy định trong hợp đồng",
+"Độ trải rộng do cấp quản lý đặt ra làm mục tiêu; giới hạn kỹ thuật do công nhân tự đo"
 ],
 "a": 0,
 "e": "Capability so sánh <b>Voice of the Customer</b> (LSL/USL) với <b>Voice of the Process</b> (6σ). Đây là cách nói rất được ưa chuộng khi trình bày với Management quốc tế.",
@@ -3960,10 +3960,10 @@ const LESSONS = [
 {
 "q": "Một histogram bị \"cắt cụt\" đột ngột tại USL, không có giá trị nào vượt qua. Điều này thường cho thấy gì?",
 "o": [
-"Quá trình xuất sắc",
-"USL quá rộng",
+"Quá trình xuất sắc, mọi chi tiết đều nằm trong giới hạn kỹ thuật của khách hàng",
+"USL được đặt quá rộng so với khả năng của quá trình",
 "Các chi tiết ngoài thông số đã bị lọc bỏ trước khi thu thập dữ liệu, che giấu năng lực thật của quá trình",
-"Dữ liệu có phân phối chuẩn"
+"Dữ liệu có phân phối chuẩn và quá trình đang đúng tâm"
 ],
 "a": 2,
 "e": "Histogram <b>cụt</b> (truncated) thường là dữ liệu sau khi đã lọc. Năng lực thật của quá trình tệ hơn hình ảnh. Cần đo dữ liệu <b>trước</b> khi phân loại.",
@@ -4011,9 +4011,9 @@ const LESSONS = [
 {
 "q": "Cách chọn độ rộng cột nào giúp histogram hữu ích nhất?",
 "o": [
-"Chỉ một cột duy nhất",
-"500 cột cho 125 điểm dữ liệu",
-"Độ rộng cột không quan trọng",
+"Chỉ một cột duy nhất cho toàn bộ dữ liệu",
+"Khoảng 500 cột cho 125 điểm dữ liệu",
+"Độ rộng cột không quan trọng với cách đọc của biểu đồ, chọn tuỳ ý",
 "Khoảng 7–12 cột cho khoảng 100–125 điểm dữ liệu"
 ],
 "a": 3,
@@ -4029,9 +4029,9 @@ const LESSONS = [
 "q": "Client hỏi: \"Cpk khe hở nắp của các bạn là bao nhiêu?\" Bạn có chuyền 1 = 2,0, chuyền 2 = 0,8. Câu trả lời tốt nhất?",
 "o": [
 "\"Chuyền 1 là 2,0. Chuyền 2 là 0,8 do cài đặt lệch tâm; tuần này chúng tôi chỉnh lại tâm và sẽ gửi kết quả nghiên cứu mới.\"",
-"\"Trung bình khoảng 1,4.\"",
-"\"Cpk của chúng tôi là 2,0.\"",
-"\"Chúng tôi không đo chỉ số đó.\""
+"\"Trung bình hai chuyền khoảng 1,4, trên mức 1,33 mà quý vị yêu cầu, nên năng lực quá trình đạt yêu cầu chung.\"",
+"\"Cpk của chúng tôi là 2,0, quá trình rất ổn định và vượt xa yêu cầu 1,33 của quý vị.\"",
+"\"Chúng tôi không đo chỉ số đó, nhưng tỉ lệ lỗi khe hở nắp ở OQC luôn dưới 1%.\""
 ],
 "a": 0,
 "e": "Minh bạch theo <b>từng chuyền</b> và đưa ra <b>nguyên nhân + hành động</b>. Lấy trung bình Cpk giữa các chuyền là sai về thống kê và dễ làm mất niềm tin khi Client tự kiểm chứng.",
@@ -4065,7 +4065,7 @@ const LESSONS = [
 "Một hình chuông đối xứng duy nhất",
 "Hình chuông hẹp nằm đúng mục tiêu",
 "Có hai đỉnh trở lên (bimodal/multimodal)",
-"Bất kỳ histogram nào có hơn 100 điểm"
+"Bất kỳ histogram nào có hơn 100 điểm trở lên"
 ],
 "a": 2,
 "e": "Nhiều đỉnh = nhiều nguồn. <b>Phân tầng</b> (máy, ca, vật liệu) để tìm nguồn nào lệch.",
@@ -4079,9 +4079,9 @@ const LESSONS = [
 {
 "q": "Cpk = 1,33 có giống với \"không có lỗi\" không?",
 "o": [
-"Có",
-"Có, nếu Client đồng ý",
-"Không, nó nghĩa là 1,33% lỗi",
+"Có, Cpk từ 1,33 trở lên nghĩa là quá trình bảo đảm 0 lỗi tuyệt đối",
+"Có, nếu Client đồng ý coi 1,33 là mức không lỗi trong hợp đồng",
+"Không, nó nghĩa là khoảng 1,33% sản phẩm sẽ nằm ngoài giới hạn kỹ thuật trong mỗi lô sản xuất",
 "Không; nó nghĩa là tỉ lệ lỗi kỳ vọng rất thấp (khoảng 32 ppm vượt giới hạn gần nhất, tổng khoảng 63 ppm nếu đúng tâm), chứ không phải bằng 0"
 ],
 "a": 3,
@@ -4096,10 +4096,10 @@ const LESSONS = [
 {
 "q": "Câu nào giải thích Cpk cho một quản lý không chuyên kỹ thuật đúng nhất?",
 "o": [
-"\"Cpk là chi phí trên mỗi kilôgam.\"",
-"\"Cpk là số lỗi mỗi ngày.\"",
+"\"Cpk là chi phí chất lượng trên mỗi kilôgam sản phẩm, gồm chi phí kiểm tra và chi phí làm lại. Dưới 1,33 là tốt.\"",
+"\"Cpk là số lỗi trung bình mỗi ngày của chuyền; con số càng cao nghĩa là chuyền càng ít lỗi. Trên 1,33 là tốt.\"",
 "\"Cpk cho biết quá trình của chúng ta nằm thoải mái đến mức nào trong giới hạn của khách hàng, xét cả độ trải rộng lẫn vị trí tâm. Trên 1,33 là tốt.\"",
-"\"Cpk là một chứng chỉ hiệu chuẩn.\""
+"\"Cpk là một chứng chỉ hiệu chuẩn cho thiết bị đo trên chuyền, cho biết thiết bị còn dùng được bao lâu nữa.\""
 ],
 "a": 2,
 "e": "Giải thích cho người không chuyên: \"<b>how comfortably</b> the process fits within limits\". Hình ảnh hay dùng: chiếc xe (process) đi trong gara (spec): xe nhỏ và đỗ giữa thì an toàn. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Cpk tells us how comfortably our process fits within the customer's limits, considering both spread and centering. Above 1.33 is good.</i></span>",
@@ -4113,10 +4113,10 @@ const LESSONS = [
 {
 "q": "Tổng kết: trình tự hành động đúng cho một đặc tính mới là gì?",
 "o": [
-"Tính Cpk → kiểm tra độ ổn định → thẩm định hệ thống đo",
-"Chỉ tính Cp",
+"Tính Cpk ngay từ dữ liệu đầu tiên → kiểm tra độ ổn định bằng biểu đồ kiểm soát → thẩm định hệ thống đo",
+"Chỉ tính Cp từ 30 mẫu đầu tiên → báo cáo Client → chuyển sang đặc tính khác",
 "Thẩm định hệ thống đo → xác nhận ổn định bằng biểu đồ kiểm soát → nghiên cứu năng lực (Cp/Cpk) → cải thiện vị trí tâm/biến động",
-"Bỏ qua thẩm định hệ thống đo"
+"Bỏ qua thẩm định hệ thống đo → tính Cpk → cải thiện vị trí tâm nếu cần"
 ],
 "a": 2,
 "e": "Thứ tự chuẩn: <b>MSA → Stability → Capability → Improvement</b>. Mỗi bước là nền cho bước sau. Bài tiếp theo: Control Chart.",
@@ -4180,10 +4180,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Cp = 2,0 và Cpk = 0,8 cho thấy:",
 "o": [
-"Quá trình hoàn hảo",
-"Biến động lớn",
+"Quá trình hoàn hảo, không cần chỉnh",
+"Biến động lớn nhưng đúng tâm",
 "Biến động nhỏ nhưng lệch tâm",
-"Dụng cụ đo hỏng"
+"Dụng cụ đo hỏng, cần hiệu chuẩn"
 ],
 "a": 2,
 "e": "Lệch tâm → chỉnh về tâm.",
@@ -4215,9 +4215,9 @@ const LESSONS = [
 "q": "(Ôn bài) Histogram có hai đỉnh gợi ý:",
 "o": [
 "Dữ liệu trộn từ hai nguồn; cần phân tầng",
-"Một quá trình đơn lẻ ổn định",
-"Giới hạn kỹ thuật sai",
-"Phân phối chuẩn hoàn hảo"
+"Một quá trình đơn lẻ, ổn định, đúng tâm trong suốt kỳ đo",
+"Giới hạn kỹ thuật bị đặt sai, cần sửa",
+"Phân phối chuẩn hoàn hảo của quá trình"
 ],
 "a": 0,
 "e": "Bimodal → <b>phân tầng</b>.",
@@ -4231,10 +4231,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Năng lực quá trình nên được tính:",
 "o": [
-"Chỉ khi Client đến thăm",
-"Trước khi thu thập dữ liệu",
+"Chỉ khi Client đến thăm hoặc yêu cầu",
+"Trước khi thu thập dữ liệu, dựa vào thông số máy",
 "Sau khi đã xác nhận quá trình ổn định",
-"Thay cho hiệu chuẩn"
+"Thay cho hiệu chuẩn thiết bị đo định kỳ"
 ],
 "a": 2,
 "e": "Ổn định trước, năng lực sau.",
@@ -4251,9 +4251,9 @@ const LESSONS = [
 "q": "Khác biệt cốt lõi giữa giới hạn kiểm soát và giới hạn kỹ thuật là gì?",
 "o": [
 "Giới hạn kiểm soát tính từ dữ liệu quá trình (tiếng nói quá trình); giới hạn kỹ thuật đến từ yêu cầu của khách hàng/thiết kế (tiếng nói khách hàng)",
-"Chúng luôn giống nhau",
-"Giới hạn kiểm soát do Client đặt ra",
-"Giới hạn kỹ thuật được tính bằng trung bình ± 3σ"
+"Chúng luôn giống nhau, chỉ khác tên gọi giữa phòng chất lượng và phòng sản xuất",
+"Giới hạn kiểm soát do Client đặt ra trong hợp đồng; giới hạn kỹ thuật do công nhân tự điều chỉnh theo ca",
+"Giới hạn kỹ thuật được tính bằng trung bình ± 3σ của dữ liệu; giới hạn kiểm soát lấy từ bản vẽ thiết kế"
 ],
 "a": 0,
 "e": "Đây là câu hỏi phỏng vấn kinh điển. Nhầm lẫn hai loại giới hạn dẫn tới phản ứng sai: hoặc bỏ qua tín hiệu bất thường, hoặc chỉnh máy vô ích.",
@@ -4268,9 +4268,9 @@ const LESSONS = [
 "q": "Lúc 13h, X̄ = 3,08 mm (UCL 3,06) nhưng vẫn trong thông số kỹ thuật (3,15). Điều này nghĩa là gì?",
 "o": [
 "Một tín hiệu mất kiểm soát (nguyên nhân đặc biệt) cần điều tra, dù chi tiết vẫn đạt thông số",
-"Không có gì, vẫn trong thông số",
-"Phải đổi thông số kỹ thuật",
-"Biểu đồ bị sai"
+"Không có gì đáng lo, vì chi tiết vẫn trong thông số kỹ thuật nên cứ tiếp tục chạy",
+"Phải đổi thông số kỹ thuật cho khớp với giới hạn kiểm soát mới",
+"Biểu đồ bị vẽ sai, cần tính lại giới hạn kiểm soát"
 ],
 "a": 0,
 "e": "Điểm vượt UCL = <b>special cause</b>. SPC giúp phát hiện <b>trước khi</b> ra hàng ngoài spec. Manh mối: vừa nạp cuộn thép lô mới. Hành động: kiểm tra độ dày thép lô mới, báo IQC.",
@@ -4284,10 +4284,10 @@ const LESSONS = [
 {
 "q": "Từ 14h đến 21h, 8 điểm liên tiếp nằm trên đường tâm nhưng vẫn trong giới hạn. Điều này cho thấy gì?",
 "o": [
-"Biến động ngẫu nhiên bình thường",
+"Biến động ngẫu nhiên bình thường, vì các điểm vẫn nằm trong giới hạn kiểm soát",
 "Trung bình quá trình đã dịch chuyển (vi phạm quy tắc \"run\"), nhiều khả năng liên quan đến cuộn thép mới",
-"Quá trình đang cải thiện",
-"Giới hạn kiểm soát quá rộng"
+"Quá trình đang cải thiện dần nhờ công nhân đã quen tay hơn",
+"Giới hạn kiểm soát đang quá rộng, cần tính lại cho hẹp hơn"
 ],
 "a": 1,
 "e": "Xác suất 8 điểm liên tiếp cùng phía nếu ngẫu nhiên ≈ (1/2)⁸ ≈ 0,4%. Đây là tín hiệu <b>dịch chuyển trung bình</b>. Control chart bắt được thay đổi nhỏ mà kiểm Pass/Fail bỏ qua.",
@@ -4301,9 +4301,9 @@ const LESSONS = [
 {
 "q": "Hôm qua p-chart ở mức 1,9% (CL 1,0%, UCL 2,2%), và trưởng ca muốn chỉnh máy. Lời khuyên của bạn là gì?",
 "o": [
-"Chỉnh ngay, 1,9% là cao",
-"Đổi UCL thành 1,5%",
-"Dừng chuyền",
+"Chỉnh máy ngay, vì 1,9% đã gần UCL và cao gần gấp đôi đường tâm; chờ thêm sẽ có nhiều lỗi hơn",
+"Đổi UCL thành 1,5% để biểu đồ nhạy hơn và công nhân phản ứng sớm hơn với các ngày lỗi cao",
+"Dừng chuyền để kiểm tra toàn bộ máy móc, vì tỉ lệ lỗi 1,9% là cao bất thường so với mọi ngày",
 "Đừng chỉnh dựa trên một điểm vẫn trong kiểm soát; đó là biến động do nguyên nhân thông thường. Tiếp tục theo dõi các vi phạm quy tắc"
 ],
 "a": 3,
@@ -4318,10 +4318,10 @@ const LESSONS = [
 {
 "q": "\"Chỉnh máy quá mức\" (tampering) là gì?",
 "o": [
-"Ăn cắp sản phẩm",
-"Hiệu chuẩn dụng cụ đo",
+"Lấy cắp sản phẩm hoặc linh kiện trong ca làm việc",
+"Hiệu chuẩn lại dụng cụ đo nhiều lần trong một ca",
 "Điều chỉnh một quá trình ổn định theo biến động do nguyên nhân thông thường, khiến biến động tăng lên",
-"Ghi dữ liệu vào phiếu kiểm tra"
+"Ghi dữ liệu vào phiếu kiểm tra khi chưa có số đo thực tế để kịp nộp báo cáo cuối ca"
 ],
 "a": 2,
 "e": "Thí nghiệm phễu (funnel experiment) của Deming cho thấy chỉnh liên tục theo từng kết quả có thể làm biến động tăng gấp đôi. <b>Không phản ứng với nhiễu</b>.",
@@ -4335,9 +4335,9 @@ const LESSONS = [
 {
 "q": "Ai thường chịu trách nhiệm giảm biến động do nguyên nhân thông thường?",
 "o": [
-"Công nhân trong ca làm việc",
-"Không ai, không thể giảm được",
-"Client",
+"Công nhân trong ca làm việc, bằng cách chỉnh máy mỗi khi thấy lệch",
+"Không ai cả, vì biến động thông thường không thể giảm được",
+"Client, vì họ đặt ra yêu cầu kỹ thuật cho sản phẩm",
 "Cấp quản lý, thông qua thay đổi hệ thống (thiết bị, vật liệu, phương pháp, đào tạo)"
 ],
 "a": 3,
@@ -4372,7 +4372,7 @@ const LESSONS = [
 "Biểu đồ X̄–R",
 "p-chart",
 "c-chart",
-"Biểu đồ tròn"
+"Biểu đồ tròn theo ca"
 ],
 "a": 0,
 "e": "<b>X̄–R</b>: X̄ theo dõi trung bình nhóm con, R theo dõi độ rộng (biến động trong nhóm). Dùng cho dữ liệu đo liên tục có nhóm con.",
@@ -4387,9 +4387,9 @@ const LESSONS = [
 "q": "UCL và LCL thường được tính như thế nào?",
 "o": [
 "Đường tâm ± 3 độ lệch chuẩn của đại lượng được vẽ, dựa trên dữ liệu quá trình ổn định",
-"Do Client đặt trong hợp đồng",
-"Trung bình ± 1σ",
-"Trung bình ± 10%"
+"Do Client đặt trong hợp đồng dựa trên yêu cầu sử dụng và in sẵn trên biểu đồ",
+"Trung bình ± 1σ để phát hiện thay đổi sớm hơn",
+"Trung bình ± 10% theo kinh nghiệm của trưởng chuyền"
 ],
 "a": 0,
 "e": "<b>±3σ</b> cân bằng giữa báo động giả và bỏ sót tín hiệu. Khoảng 99,73% điểm nằm trong giới hạn nếu quá trình ổn định.",
@@ -4403,10 +4403,10 @@ const LESSONS = [
 {
 "q": "Kế hoạch phản ứng khi mất kiểm soát (OCAP) cần quy định những gì?",
 "o": [
-"Chỉ tên công nhân",
-"Ngân sách hằng năm",
+"Chỉ tên công nhân trực ca và số điện thoại trưởng ca, dán cạnh máy để gọi khi có sự cố",
+"Ngân sách hằng năm cho việc sửa chữa máy",
 "Ai phản ứng, kiểm tra gì, có dừng máy không, cách ly sản phẩm nghi ngờ thế nào, và ghi nhận sự việc ra sao",
-"Chỉ giá trị UCL"
+"Chỉ giá trị UCL, LCL và đường tâm của biểu đồ"
 ],
 "a": 2,
 "e": "OCAP biến tín hiệu thành <b>hành động chuẩn</b> để không phụ thuộc kinh nghiệm cá nhân. Thiếu OCAP, nhiều chuyền \"có chart treo tường nhưng không ai phản ứng\".",
@@ -4420,10 +4420,10 @@ const LESSONS = [
 {
 "q": "Sau tín hiệu lúc 13h, những sản phẩm nào bị nghi ngờ và cần kiểm tra?",
 "o": [
-"Không sản phẩm nào, vì vẫn trong thông số",
-"Mọi sản phẩm trong năm nay",
+"Không sản phẩm nào, vì các chi tiết vẫn nằm trong thông số kỹ thuật",
+"Mọi sản phẩm làm ra trong năm nay trên chuyền ép này",
 "Sản phẩm làm ra từ nhóm mẫu trong kiểm soát gần nhất (12h) cho đến khi nguyên nhân được khắc phục",
-"Chỉ 5 chi tiết trong nhóm mẫu"
+"Chỉ 5 chi tiết trong nhóm mẫu lúc 13h đã đo vượt UCL"
 ],
 "a": 2,
 "e": "Giống nguyên tắc ở bài Calibration: phạm vi nghi ngờ tính từ <b>điểm tốt gần nhất</b>. Kiểm tra 100% hoặc lấy mẫu tăng cường theo OCAP.",
@@ -4437,10 +4437,10 @@ const LESSONS = [
 {
 "q": "Cuộn thép mới đã được xác nhận là nguyên nhân đặc biệt. Hành động lâu dài tốt nhất là gì?",
 "o": [
-"Tiếp tục chỉnh máy ép mỗi giờ",
-"Nới rộng giới hạn kiểm soát",
+"Tiếp tục chỉnh máy ép mỗi giờ theo độ dày đo được để giữ đường tâm",
+"Nới rộng giới hạn kiểm soát để không còn báo động khi đổi cuộn thép",
 "Phản hồi cho IQC và nhà cung cấp: thêm kiểm độ dày cuộn thép vào kiểm tra đầu vào và gửi SCAR; điều chỉnh thông số máy ép theo từng cuộn nếu có căn cứ",
-"Bỏ qua, vì vẫn trong thông số"
+"Bỏ qua, vì các chi tiết vẫn nằm trong thông số kỹ thuật của khách hàng và chưa có khiếu nại nào"
 ],
 "a": 2,
 "e": "Kết nối hệ thống: <b>SPC phát hiện → IQC chặn → nhà cung cấp khắc phục</b>. Đây là cách các công cụ Mô-đun 2 liên kết thành một hệ thống kiểm soát vận hành.",
@@ -4454,10 +4454,10 @@ const LESSONS = [
 {
 "q": "Một quá trình có thể \"trong kiểm soát\" nhưng không \"có năng lực\" không?",
 "o": [
-"Không, trong kiểm soát luôn có nghĩa là có năng lực",
+"Không, trong kiểm soát luôn có nghĩa là có năng lực, vì quá trình đã ổn định và dự báo được",
 "Có: ổn định và dự báo được, nhưng liên tục tạo ra quá nhiều sản phẩm ngoài thông số",
-"Không, có năng lực luôn có nghĩa là trong kiểm soát",
-"Chỉ đúng với p-chart"
+"Không, có năng lực luôn có nghĩa là trong kiểm soát, nên hai khái niệm là một",
+"Chỉ đúng với p-chart, còn với biểu đồ X̄–R thì không thể xảy ra"
 ],
 "a": 1,
 "e": "Ổn định (in control) = <b>dự báo được</b>. Năng lực (capable) = <b>đạt yêu cầu</b>. Quá trình ổn định với Cpk 0,8 thì \"ổn định sản xuất lỗi\". Cần cải tiến hệ thống.",
@@ -4472,9 +4472,9 @@ const LESSONS = [
 "q": "Kiểm soát giao hàng: đơn hàng 20.000 sản phẩm, năng lực 1.500/ngày, còn 14 ngày sản xuất. Kế hoạch có khả thi nếu không hao hụt?",
 "o": [
 "Có, sản xuất được 21.000 sản phẩm, dư 1.000 (5%)",
-"Không, năng lực chỉ 15.000",
-"Có, dư 10.000 sản phẩm",
-"Không tính được"
+"Không, năng lực chỉ khoảng 15.000 sản phẩm",
+"Có, sản xuất được 30.000, dư 10.000 sản phẩm để dự phòng",
+"Không tính được vì thiếu dữ liệu hao hụt"
 ],
 "a": 0,
 "e": "1.500 × 14 = <b>21.000</b> ≥ 20.000 → khả thi, dư <b>1.000</b> (5%). Nhưng biên an toàn mỏng: chỉ cần FPY giảm hoặc 1 ngày dừng máy là rủi ro trễ hàng.",
@@ -4488,9 +4488,9 @@ const LESSONS = [
 {
 "q": "Nếu tỉ lệ đạt ngay lần đầu giảm xuống 93% và hàng lỗi không kịp làm lại, có thể giao bao nhiêu sản phẩm đạt?",
 "o": [
-"21.000",
-"14.000",
-"Đúng 20.000",
+"21.000, dư 1.000 so với đơn hàng, vẫn đủ giao đúng hạn",
+"Khoảng 14.000, thiếu 6.000",
+"Đúng 20.000, vừa đủ đơn hàng",
 "Khoảng 19.530, thiếu so với đơn 20.000"
 ],
 "a": 3,
@@ -4506,9 +4506,9 @@ const LESSONS = [
 "q": "Với rủi ro giao hàng này, bạn nên trao đổi gì với Client?",
 "o": [
 "Cảnh báo sớm kèm rủi ro, kế hoạch khôi phục (ví dụ tăng ca thứ Bảy, hành động cải thiện FPY) và mức độ tự tin giao đúng hạn",
-"Không nói gì cho đến ngày giao",
-"Hứa giao đúng hạn 100% mà không có kế hoạch",
-"Đề nghị Client chấp nhận hàng lỗi"
+"Không nói gì cho đến ngày giao, vì có thể xưởng vẫn kịp nếu mọi việc thuận lợi trong 2 tuần tới",
+"Hứa giao đúng hạn 100% để giữ niềm tin, rồi nội bộ tự tìm cách tăng sản lượng sau",
+"Đề nghị Client chấp nhận một phần hàng lỗi nhẹ để đủ số lượng 20.000 đúng hạn"
 ],
 "a": 0,
 "e": "<b>Early warning</b> là nguyên tắc vàng khi làm với Client quốc tế: <i>\"No surprises.\"</i> Đưa rủi ro + kế hoạch khôi phục + mức độ tự tin.",
@@ -4539,9 +4539,9 @@ const LESSONS = [
 {
 "q": "Một quản lý đề nghị thay giới hạn kiểm soát bằng giới hạn kỹ thuật trên biểu đồ X̄ \"để công nhân chỉ phản ứng với lỗi thật\". Vấn đề là gì?",
 "o": [
-"Không vấn đề gì, biểu đồ đơn giản hơn",
-"Công nhân thích nhiều báo động hơn",
-"Giới hạn kỹ thuật quá hẹp",
+"Không vấn đề gì, biểu đồ đơn giản hơn và công nhân chỉ phải dừng máy khi thật sự có lỗi",
+"Công nhân thích có nhiều báo động hơn để yên tâm, nên đổi như vậy sẽ làm họ mất động lực và sự tập trung",
+"Giới hạn kỹ thuật quá hẹp nên biểu đồ sẽ báo động liên tục và làm chậm chuyền",
 "Tín hiệu sẽ đến quá muộn; giá trị X̄ của nhóm mẫu hẹp hơn giá trị đơn lẻ, nên nhiều sự dịch chuyển sẽ bị bỏ sót cho đến khi đã có lỗi"
 ],
 "a": 3,
@@ -4556,10 +4556,10 @@ const LESSONS = [
 {
 "q": "Câu nào báo cáo kết quả SPC hôm nay tốt nhất?",
 "o": [
-"\"Mọi thứ trong thông số, không có vấn đề gì.\"",
-"\"Biểu đồ báo đỏ, chúng tôi đã dừng mọi thứ.\"",
+"\"Mọi chi tiết hôm nay đều nằm trong thông số kỹ thuật, không có vấn đề gì về chất lượng. Một vài điểm trên biểu đồ vượt UCL nhưng không ảnh hưởng đến khách hàng nên không cần xử lý.\"",
+"\"Biểu đồ độ dày báo đỏ lúc 13h nên chúng tôi đã dừng mọi chuyền ép để kiểm tra toàn bộ máy móc. Sản xuất sẽ chạy lại khi có kết quả kiểm tra, dự kiến trong 2–3 ngày tới.\"",
 "\"Biểu đồ độ dày có tín hiệu nguyên nhân đặc biệt lúc 13h sau khi nạp cuộn thép mới, tiếp theo là sự dịch chuyển kéo dài trên đường tâm. Chi tiết vẫn đạt thông số; các lô nghi ngờ đang được giữ lại để xác minh và đã gửi SCAR.\"",
-"\"Công nhân đã làm sai.\""
+"\"Công nhân ca chiều đã chỉnh máy sai sau giờ nghỉ trưa, làm độ dày tăng. Chúng tôi đã nhắc nhở ca chiều và sẽ đào tạo lại cách chỉnh máy trong tuần này để tránh lặp lại.\""
 ],
 "a": 2,
 "e": "Báo cáo SPC chuẩn: <b>tín hiệu → nguyên nhân khả dĩ → tình trạng sản phẩm → hành động khoanh vùng → hành động với nguồn gốc</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>The thickness chart showed a special-cause signal at 13h after a new steel coil was loaded, followed by a sustained shift above center. Parts remain in spec; suspect lots are on hold for verification and a SCAR has been issued.</i></span>",
@@ -4573,9 +4573,9 @@ const LESSONS = [
 {
 "q": "Tổng kết Mô-đun 2: các công cụ vận hành kết nối với nhau như thế nào?",
 "o": [
-"Chúng độc lập và mỗi phòng ban dùng riêng",
-"Biểu đồ kiểm soát thay thế hoàn toàn việc kiểm tra",
-"Chỉ OQC là quan trọng với Client",
+"Chúng độc lập và mỗi phòng ban dùng riêng: QC dùng kiểm tra, lab dùng hiệu chuẩn, kỹ sư dùng biểu đồ, không cần kết nối với nhau vì mỗi công cụ đã đủ để ra quyết định trong phạm vi của nó",
+"Biểu đồ kiểm soát thay thế hoàn toàn việc kiểm tra: khi mọi đặc tính đều có SPC thì bỏ được IQC, IPQC và OQC, còn hiệu chuẩn và phiếu kiểm tra chỉ cần làm mỗi năm một lần",
+"Chỉ OQC là quan trọng với Client vì đó là bằng chứng cuối cùng; các công cụ khác chỉ phục vụ nội bộ nhà máy nên có thể dùng khi có thời gian, miễn OQC lấy mẫu đúng AQL",
 "IQC/IPQC/OQC kiểm soát dòng chảy, hiệu chuẩn giúp dữ liệu đáng tin, phiếu kiểm tra thu thập dữ liệu, histogram và Cpk đánh giá năng lực, còn biểu đồ kiểm soát phát hiện thay đổi sớm để bảo vệ chất lượng và tiến độ giao hàng"
 ],
 "a": 3,
@@ -4623,10 +4623,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Giới hạn kiểm soát (control limits) được tính từ:",
 "o": [
-"Yêu cầu của khách hàng",
+"Yêu cầu của khách hàng (tiếng nói của khách hàng) trong hợp đồng",
 "Dữ liệu của chính quy trình (tiếng nói của quy trình)",
-"Mục tiêu do quản lý đặt ra",
-"Chứng chỉ của nhà cung cấp"
+"Mục tiêu do quản lý đặt ra cho từng ca",
+"Chứng chỉ chất lượng của nhà cung cấp"
 ],
 "a": 1,
 "e": "Control limits = <b>voice of the process</b>.",
@@ -4658,9 +4658,9 @@ const LESSONS = [
 "q": "(Ôn bài) 8 điểm liên tiếp nằm trên đường trung tâm cho thấy:",
 "o": [
 "Giá trị trung bình của quy trình đã dịch chuyển (shift)",
-"Nhiễu ngẫu nhiên",
-"Một sự cải tiến",
-"Đến hạn hiệu chuẩn"
+"Nhiễu ngẫu nhiên bình thường của quy trình",
+"Một sự cải tiến nhờ công nhân quen tay",
+"Dụng cụ đo đã đến hạn hiệu chuẩn lại"
 ],
 "a": 0,
 "e": "Vi phạm quy tắc <b>run</b> → trung bình đã dịch chuyển.",
@@ -4710,9 +4710,9 @@ const LESSONS = [
 {
 "q": "Đâu là mô tả vấn đề (Problem Statement) tốt nhất cho lỗi E3?",
 "o": [
-"\"Nhà cung cấp B giao cầu chì kém chất lượng.\"",
-"\"Khách hàng đang dùng nồi sai cách.\"",
-"\"Dạo này chất lượng kém.\"",
+"\"Nhà cung cấp B giao cầu chì kém chất lượng cho các lô 2411–2414, khiến nhiều nồi RC-500 bị lỗi E3 không nóng sau vài tuần sử dụng.\"",
+"\"Khách hàng đang dùng nồi sai cách, nấu liên tục nhiều giờ nên nồi RC-500 báo lỗi E3 sau 2–6 tuần, cần hướng dẫn lại người dùng.\"",
+"\"Dạo này chất lượng nồi RC-500 kém hẳn, khách trả về rất nhiều vì lỗi E3 không nóng, cần xử lý gấp trước Tết.\"",
 "\"Từ ngày 3/11, 46 trên 5.100 nồi RC-500 thuộc lô 2411–2414 (0,9%) bị trả về với lỗi E3 không nóng sau 2–6 tuần sử dụng, so với 0,1% ở các lô 2401–2410.\""
 ],
 "a": 3,
@@ -4727,9 +4727,9 @@ const LESSONS = [
 {
 "q": "Tỷ lệ lỗi E3 của các lô 2411–2414 là bao nhiêu?",
 "o": [
-"0,1%",
-"9%",
-"4,6%",
+"Khoảng 0,1%",
+"Khoảng 9%",
+"Khoảng 4,6%",
 "Khoảng 0,9%"
 ],
 "a": 3,
@@ -4744,10 +4744,10 @@ const LESSONS = [
 {
 "q": "Việc gì cần làm TRƯỚC khi phân tích nguyên nhân gốc rễ?",
 "o": [
-"Viết báo cáo 8D cuối cùng",
+"Viết báo cáo 8D cuối cùng gửi khách hàng để cho thấy công ty phản ứng nhanh, rồi bổ sung số liệu sau",
 "Khoanh vùng (Containment): giữ lại 2.400 sản phẩm tại nhà máy và thống nhất với khách hàng để cách ly, sàng lọc 1.800 sản phẩm trong kho của họ",
-"Đổi nhà cung cấp ngay lập tức",
-"Chờ thêm khiếu nại để có dữ liệu tốt hơn"
+"Đổi nhà cung cấp cầu chì ngay lập tức, vì lỗi E3 nhiều khả năng đến từ linh kiện mua ngoài",
+"Chờ thêm khiếu nại trong vài tuần để có đủ dữ liệu, tránh hành động vội khi chưa rõ nguyên nhân"
 ],
 "a": 1,
 "e": "<b>D3 Containment</b> bảo vệ khách hàng ngay, trong khi điều tra. Nguyên tắc: <i>\"Stop the bleeding first.\"</i> Lưu ý containment phải bao trùm mọi vị trí có hàng nghi ngờ: nhà máy, đang vận chuyển, kho Client.",
@@ -4778,10 +4778,10 @@ const LESSONS = [
 {
 "q": "Nếu phân tích chứng minh cầu chì của nhà cung cấp B ngắt sớm, đâu là hành động khắc phục (Corrective Action)?",
 "o": [
-"Đổi sản phẩm cho khách hàng",
-"Xin lỗi khách hàng",
+"Đổi nồi mới cho tất cả khách hàng đã khiếu nại lỗi E3 trong lô 2411–2414 và kiểm tra lại toàn bộ hàng tồn",
+"Gửi thư xin lỗi khách hàng kèm phiếu giảm giá cho lần mua sau",
 "Yêu cầu nhà cung cấp B sửa thông số/quy trình làm cầu chì và xác nhận bằng kiểm tra đầu vào trước khi dùng lại",
-"Giữ hàng tồn kho lại"
+"Giữ toàn bộ hàng tồn kho của các lô nghi ngờ lại tại nhà máy"
 ],
 "a": 2,
 "e": "<b>Corrective action</b> tấn công <b>nguyên nhân gốc</b>. Phải được xác minh hiệu quả (D6) bằng dữ liệu, không chỉ \"đã gửi yêu cầu\".",
@@ -4795,9 +4795,9 @@ const LESSONS = [
 {
 "q": "Áp dụng cùng cách kiểm tra cầu chì cho dòng RC-300 (năm sau có thể dùng nhà cung cấp B) là ví dụ của:",
 "o": [
-"Khắc phục tức thời (Correction)",
-"Khoanh vùng (Containment)",
-"Nguyên nhân gốc rễ",
+"Khắc phục tức thời (Correction) cho dòng RC-300 năm sau",
+"Khoanh vùng (Containment) cho sản phẩm tương tự",
+"Nguyên nhân gốc rễ (Root cause) của lỗi E3",
 "Hành động phòng ngừa (nhân rộng theo chiều ngang)"
 ],
 "a": 3,
@@ -4812,10 +4812,10 @@ const LESSONS = [
 {
 "q": "So sánh \"Là / Không phải là\" (Is / Is-Not) nào chỉ rõ nhất về loại cầu chì mới?",
 "o": [
-"Là: châu Âu / Không phải: châu Á",
+"Là: hàng bán ở châu Âu / Không phải: hàng bán ở châu Á và các thị trường khác",
 "Là: lô 2411–2414 (cầu chì nhà cung cấp B) / Không phải: lô 2401–2410 (cầu chì cũ) và dòng RC-300",
-"Là: ngày thường / Không phải: cuối tuần",
-"Là: màu đỏ / Không phải: màu trắng"
+"Là: nồi dùng vào ngày thường / Không phải: nồi dùng vào cuối tuần, ngày lễ",
+"Là: nồi màu đỏ / Không phải: nồi màu trắng, cùng dòng RC-500 và cùng tháng"
 ],
 "a": 1,
 "e": "Ranh giới \"is / is-not\" trùng khớp với <b>thời điểm thay đổi nhà cung cấp</b>: đó là manh mối mạnh. Tuy nhiên vẫn phải <b>kiểm chứng</b> (phân tích fuse hỏng, test so sánh) trước khi kết luận.",
@@ -4830,9 +4830,9 @@ const LESSONS = [
 "q": "Vì sao 8D yêu cầu hai nguyên nhân gốc ở bước D4: nguyên nhân phát sinh (occurrence) VÀ nguyên nhân lọt lỗi (escape)?",
 "o": [
 "Vì phải sửa cả lý do lỗi được tạo ra lẫn lý do các bước kiểm soát không phát hiện được lỗi trước khi giao hàng",
-"Để tăng gấp đôi giấy tờ",
-"Vì ISO 9001 cấm chỉ có một nguyên nhân",
-"Vì khách hàng trả tiền theo số nguyên nhân gốc"
+"Để tăng gấp đôi hồ sơ, giúp báo cáo 8D trông đầy đủ và thuyết phục khách hàng hơn",
+"Vì ISO 9001 cấm báo cáo chỉ có một nguyên nhân gốc cho mỗi sự không phù hợp",
+"Vì khách hàng trả phí xử lý khiếu nại theo số nguyên nhân gốc được tìm ra"
 ],
 "a": 0,
 "e": "<b>Occurrence root cause:</b> vì sao fuse ngắt sớm. <b>Escape root cause:</b> vì sao IQC/OQC không phát hiện (ví dụ không test nhiệt độ ngắt của fuse lô mới). Chỉ sửa một nửa thì lỗi tương tự sẽ lại lọt.",
@@ -4846,9 +4846,9 @@ const LESSONS = [
 {
 "q": "Đội D1 nên gồm những ai?",
 "o": [
-"Chỉ Trưởng nhóm Chất lượng",
-"Chỉ lãnh đạo cấp cao",
-"Chỉ nhà cung cấp",
+"Chỉ Trưởng nhóm Chất lượng, để bảo đảm một đầu mối duy nhất chịu trách nhiệm và ra quyết định nhanh",
+"Chỉ lãnh đạo cấp cao của các phòng ban, vì 8D cần người có thẩm quyền quyết định",
+"Chỉ đại diện nhà cung cấp B, vì cầu chì là linh kiện của họ nên họ hiểu rõ nhất",
 "Một đội liên phòng ban: chất lượng, kỹ thuật thiết kế, mua hàng/chất lượng nhà cung cấp, sản xuất, và một người bảo trợ có thẩm quyền"
 ],
 "a": 3,
@@ -4863,10 +4863,10 @@ const LESSONS = [
 {
 "q": "Khách hàng yêu cầu phản hồi ban đầu trong 24 giờ. Phản hồi đó nên có gì?",
 "o": [
-"Toàn bộ nguyên nhân gốc và giải pháp lâu dài",
-"Chỉ một lời xin lỗi",
+"Toàn bộ nguyên nhân gốc đã được kiểm chứng và giải pháp lâu dài, kèm ngày áp dụng cho mọi lô hàng",
+"Một lời xin lỗi chân thành và cam kết sẽ xử lý vấn đề sớm nhất có thể",
 "Xác nhận vấn đề, thành phần đội xử lý, các biện pháp khoanh vùng kèm số lượng và vị trí, và mốc thời gian có nguyên nhân gốc",
-"Đề nghị khách ngừng gửi khiếu nại"
+"Đề nghị khách tạm ngừng gửi khiếu nại mới cho đến khi đội có kết luận"
 ],
 "a": 2,
 "e": "Thông lệ quốc tế: <b>24h</b> cho D1–D3 (containment), <b>khoảng 10 ngày</b> cho D4–D5, <b>30–60 ngày</b> để đóng 8D (tuỳ Client). Phản hồi nhanh, rõ ràng giữ niềm tin.",
@@ -4880,10 +4880,10 @@ const LESSONS = [
 {
 "q": "Câu nào là phản hồi ban đầu chuyên nghiệp nhất?",
 "o": [
-"\"Chúng tôi sẽ kiểm tra và phản hồi sau.\"",
+"\"Chúng tôi đã nhận được thông tin về lỗi E3 và rất coi trọng vấn đề này. Đội kỹ thuật sẽ kiểm tra kỹ lưỡng và phản hồi lại quý vị sau khi có đầy đủ kết quả phân tích nguyên nhân.\"",
 "\"Chúng tôi xác nhận lỗi E3 trên các lô 2411–2414. Một đội liên phòng ban đã được phân công. 2.400 sản phẩm đang bị giữ tại nhà máy, và chúng tôi đề xuất sàng lọc 1.800 sản phẩm tại kho của quý công ty từ ngày mai. Kết quả phân tích nguyên nhân gốc sẽ được gửi trước 30/11.\"",
-"\"Đây là lỗi của nhà cung cấp, không phải của chúng tôi.\"",
-"\"Chỉ có 46 sản phẩm hỏng, không nhiều đâu.\""
+"\"Qua kiểm tra sơ bộ, đây là lỗi cầu chì của nhà cung cấp B, không phải lỗi lắp ráp của chúng tôi. Chúng tôi đã yêu cầu nhà cung cấp B làm việc trực tiếp với quý vị để xử lý các sản phẩm bị ảnh hưởng.\"",
+"\"Chỉ có 46 trên hơn 5.000 sản phẩm bị lỗi, tức dưới 1%, nằm trong mức chấp nhận thông thường của ngành. Chúng tôi sẽ đổi mới cho các khách hàng khiếu nại và tiếp tục theo dõi.\""
 ],
 "a": 1,
 "e": "Cấu trúc: <b>acknowledge → team → containment (số lượng, vị trí) → timeline</b>. Với Client, nhà cung cấp của bạn là trách nhiệm của bạn. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>We acknowledge the E3 issue on lots 2411–2414. A cross-functional team is assigned. 2,400 units are on hold at our plant, and we propose screening the 1,800 units at your warehouse from tomorrow. Root cause analysis will be shared by 30 Nov.</i></span>",
@@ -4897,9 +4897,9 @@ const LESSONS = [
 {
 "q": "Rủi ro của việc nhảy ngay đến \"đổi nhà cung cấp\" mà không phân tích là gì?",
 "o": [
-"Không có, như vậy là quyết đoán",
-"Khách hàng thích đổi nhà cung cấp nhanh",
-"Lỗi luôn do nhà cung cấp",
+"Không có rủi ro, như vậy là quyết đoán và cho khách hàng thấy công ty hành động nhanh",
+"Khách hàng sẽ không hài lòng vì họ thích công ty đổi nhà cung cấp ngay lập tức hơn",
+"Không có rủi ro, vì lỗi linh kiện mua ngoài luôn do nhà cung cấp gây ra",
 "Nếu nguyên nhân thật nằm ở chỗ khác (ví dụ quy trình lắp ráp hay biên độ thiết kế), vấn đề vẫn tiếp diễn và tốn tiền vô ích"
 ],
 "a": 3,
@@ -4914,10 +4914,10 @@ const LESSONS = [
 {
 "q": "Các biện pháp khoanh vùng (Containment) cần:",
 "o": [
-"Mang tính lâu dài và không bao giờ gỡ bỏ",
-"Chỉ áp dụng trong nhà máy",
+"Mang tính lâu dài và không bao giờ gỡ bỏ, kể cả khi đã có hành động khắc phục",
+"Chỉ áp dụng trong nhà máy, vì hàng đã giao thuộc trách nhiệm của khách hàng",
 "Làm ngay, bảo vệ khách hàng hiệu quả, và giữ nguyên cho đến khi hành động khắc phục lâu dài được xác nhận",
-"Không bắt buộc"
+"Không bắt buộc, chỉ làm khi khách hàng yêu cầu bằng văn bản"
 ],
 "a": 2,
 "e": "Containment thường tốn kém (kiểm 100%, sort), nên chỉ gỡ khi <b>D6 chứng minh</b> giải pháp lâu dài hiệu quả.",
@@ -4931,10 +4931,10 @@ const LESSONS = [
 {
 "q": "Dữ liệu nào giúp xác nhận việc khoanh vùng có hiệu quả?",
 "o": [
-"Số cuộc họp đã tổ chức",
-"Thư xin lỗi của nhà cung cấp",
+"Số cuộc họp đã tổ chức và số người tham gia của các phòng ban liên quan",
+"Thư xin lỗi và cam kết cải tiến của nhà cung cấp B gửi cho LotusHome",
 "Kết quả sàng lọc (số sản phẩm đã kiểm, số lỗi) và số hàng bị trả về mới từ các lô giao sau khi khoanh vùng",
-"Số email đã gửi"
+"Số email đã gửi cho khách hàng và thời gian phản hồi trung bình"
 ],
 "a": 2,
 "e": "Containment hiệu quả khi <b>không còn lỗi mới tới khách</b> từ hàng đã qua sàng lọc. Theo dõi số liệu sàng lọc giúp ước tính tỉ lệ lỗi thật.",
@@ -4948,10 +4948,10 @@ const LESSONS = [
 {
 "q": "Sàng lọc 2.400 sản phẩm phát hiện 21 cái có cầu chì ngắt dưới thông số. Tỷ lệ lỗi trong mẫu này là bao nhiêu?",
 "o": [
-"0,21%",
+"Khoảng 0,21%",
 "Khoảng 0,88%",
-"2,1%",
-"8,8%"
+"Khoảng 2,1%",
+"Khoảng 8,8%"
 ],
 "a": 1,
 "e": "21 ÷ 2.400 ≈ <b>0,88%</b>, khớp với tỉ lệ trả về từ thị trường (0,9%). Hai nguồn dữ liệu độc lập cùng chỉ một hướng → tăng độ tin cậy cho giả thuyết fuse.",
@@ -4966,9 +4966,9 @@ const LESSONS = [
 "q": "Trong 8D, khi nào đội cần cập nhật FMEA và các SOP?",
 "o": [
 "D7 – Ngăn tái diễn",
-"D3",
-"D1",
-"Không bao giờ"
+"D3 – Khoanh vùng tạm thời",
+"D1 – Lập đội xử lý",
+"Không bao giờ, FMEA chỉ lập một lần"
 ],
 "a": 0,
 "e": "<b>D7</b> \"khoá\" bài học vào hệ thống: FMEA, control plan, SOP, tiêu chí IQC, quy trình phê duyệt nhà cung cấp mới. Không có D7, tổ chức sẽ lặp lại lỗi tương tự với linh kiện khác.",
@@ -4982,10 +4982,10 @@ const LESSONS = [
 {
 "q": "Bước D6 \"xác nhận hiệu lực\" (validate) nghĩa là gì?",
 "o": [
-"Cả đội thấy hành động nghe có vẻ hợp lý",
-"Nhà cung cấp ký một lá thư",
+"Cả đội thống nhất rằng hành động nghe có vẻ hợp lý và đủ để xử lý vấn đề, nên có thể đóng 8D và báo cáo cho khách hàng",
+"Nhà cung cấp B ký một lá thư cam kết đã sửa quy trình làm cầu chì và sẽ không để lỗi lặp lại",
 "Dữ liệu cho thấy hành động khắc phục có tác dụng: ví dụ cầu chì từ quy trình đã sửa đạt kiểm tra và tỷ lệ trả về E3 ngoài thị trường giảm về khoảng 0,1%",
-"Báo cáo 8D được trình bày đẹp"
+"Báo cáo 8D được trình bày đẹp, đủ các bước D1–D8 và được khách hàng khen là chuyên nghiệp"
 ],
 "a": 2,
 "e": "<b>Validation</b> = bằng chứng dữ liệu, thường theo dõi 3 lô hoặc 1–3 tháng thị trường. Đây là bước Check của PDCA.",
@@ -5000,9 +5000,9 @@ const LESSONS = [
 "q": "Nhận định nào về việc đổ lỗi cho cá nhân trong 8D là đúng?",
 "o": [
 "8D tập trung vào nguyên nhân thuộc quy trình và hệ thống; chỉ ghi \"lỗi do người vận hành\" hiếm khi là nguyên nhân gốc chấp nhận được",
-"Mục tiêu chính là nêu tên người chịu trách nhiệm",
-"Đổ lỗi khiến mọi người chịu báo cáo vấn đề hơn",
-"Nguyên nhân gốc luôn phải là con người"
+"Mục tiêu chính của 8D là nêu tên người chịu trách nhiệm để xử lý kỷ luật và làm gương cho người khác",
+"Việc đổ lỗi cho cá nhân khiến mọi người cẩn thận và chủ động báo cáo vấn đề hơn trong tương lai",
+"Nguyên nhân gốc luôn phải là con người, vì máy móc và quy trình đều do con người vận hành và thiết kế"
 ],
 "a": 0,
 "e": "Nếu kết luận \"operator error\", hỏi tiếp: vì sao hệ thống cho phép lỗi đó xảy ra và lọt qua? Văn hoá <b>blame-free</b> khuyến khích báo cáo sớm.",
@@ -5016,10 +5016,10 @@ const LESSONS = [
 {
 "q": "8D và PDCA có liên quan với nhau. Cách ghép nào hợp lý?",
 "o": [
-"D8 = Plan",
+"D8 ≈ Plan, D1–D3 ≈ Do, D4–D7 ≈ Check",
 "D1–D5 ≈ Plan, D6 ≈ Do/Check, D7 ≈ Act (chuẩn hoá)",
-"8D không liên quan gì đến PDCA",
-"D3 = Act"
+"8D không liên quan gì đến PDCA, hai phương pháp dùng riêng",
+"D3 ≈ Act, D4–D8 ≈ Plan, D1–D2 ≈ Check"
 ],
 "a": 1,
 "e": "8D là một vòng <b>PDCA</b> chi tiết dành cho vấn đề khách hàng. Hiểu liên hệ giúp bạn dùng linh hoạt các khung.",
@@ -5033,10 +5033,10 @@ const LESSONS = [
 {
 "q": "Lộ trình Mô-đun 3: bạn sẽ dùng công cụ nào ở bước D4 để tìm nguyên nhân gốc?",
 "o": [
-"Biểu đồ Gantt và bảng ngân sách",
+"Biểu đồ Gantt để lên lịch xử lý và bảng ngân sách để ước tính chi phí khắc phục cho từng phương án của dự án",
 "Biểu đồ xương cá (Fishbone, 6M) để liệt kê nguyên nhân có thể, 5 Whys để đào sâu, và Pareto để xếp ưu tiên",
-"Chỉ dựa vào trực giác",
-"Chỉ dựa vào ý kiến khách hàng"
+"Chỉ dựa vào trực giác và kinh nghiệm của kỹ sư lâu năm nhất trong đội để chốt nguyên nhân nhanh",
+"Chỉ dựa vào ý kiến khách hàng, vì họ là người trực tiếp gặp lỗi E3 khi dùng nồi"
 ],
 "a": 1,
 "e": "Các bài tiếp theo: <b>Fishbone</b> (mở rộng), <b>5 Whys</b> (đào sâu), <b>Pareto</b> (ưu tiên), rồi <b>FMEA</b> để phòng ngừa rủi ro trước khi xảy ra.",
@@ -5073,9 +5073,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Khi phát hiện lỗi ngoài thị trường, việc ưu tiên đầu tiên là:",
 "o": [
-"Chờ thêm dữ liệu",
-"Viết báo cáo cuối cùng",
-"Đổi nhà cung cấp ngay",
+"Chờ thêm dữ liệu khiếu nại để chắc chắn",
+"Viết báo cáo 8D cuối cùng gửi khách hàng để kịp hạn",
+"Đổi nhà cung cấp linh kiện nghi ngờ ngay",
 "Khoanh vùng (Containment) để bảo vệ khách hàng"
 ],
 "a": 3,
@@ -5107,10 +5107,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Một mô tả vấn đề tốt cần có:",
 "o": [
-"Nguyên nhân gốc mà mình đoán",
+"Nguyên nhân gốc mà mình đoán được từ kinh nghiệm của đội",
 "Dữ kiện đo được: cái gì, ở đâu, khi nào, bao nhiêu",
-"Giải pháp",
-"Tên người cần bị đổ lỗi"
+"Giải pháp dự kiến và người phụ trách",
+"Tên người hoặc bộ phận cần bị đổ lỗi"
 ],
 "a": 1,
 "e": "Chỉ <b>sự việc đo được</b>.",
@@ -5125,9 +5125,9 @@ const LESSONS = [
 "q": "(Ôn bài) Trong 8D, phân tích nguyên nhân gốc bao gồm:",
 "o": [
 "Cả nguyên nhân phát sinh và nguyên nhân lọt lỗi (vì sao không phát hiện)",
-"Chỉ lý do lỗi xảy ra",
-"Chỉ ai đã mắc lỗi",
-"Chỉ góc nhìn của nhà cung cấp"
+"Chỉ lý do lỗi xảy ra trong quá trình sản xuất",
+"Chỉ việc xác định ai đã mắc lỗi và vì sao",
+"Chỉ góc nhìn và báo cáo phân tích của nhà cung cấp"
 ],
 "a": 0,
 "e": "<b>Occurrence + Escape</b>.",
@@ -5161,9 +5161,9 @@ const LESSONS = [
 "q": "Phần \"đầu cá\" của biểu đồ xương cá ghi gì?",
 "o": [
 "Vấn đề (hệ quả) đúng như trong mô tả vấn đề",
-"Giải pháp",
-"Tên trưởng nhóm",
-"Nguyên nhân có khả năng nhất"
+"Giải pháp mà đội đề xuất cho vấn đề",
+"Tên trưởng nhóm và ngày lập biểu đồ",
+"Nguyên nhân có khả năng nhất theo đội sau buổi họp"
 ],
 "a": 0,
 "e": "Đầu cá = <b>effect</b>, ví dụ \"E3 no-heating 0.9% on lots 2411–2414\". Problem statement mơ hồ dẫn tới brainstorm lan man.",
@@ -5178,7 +5178,7 @@ const LESSONS = [
 "q": "\"IQC chỉ kiểm tra ngoại quan cầu chì, không kiểm tra nhiệt độ ngắt\" thuộc nhóm M nào?",
 "o": [
 "Con người (Man)",
-"Vật liệu (Material)",
+"Vật liệu (Material) đầu vào",
 "Đo lường (Measurement)",
 "Máy móc (Machine)"
 ],
@@ -5212,9 +5212,9 @@ const LESSONS = [
 "q": "\"Bếp lạnh vào mùa đông châu Âu\" thuộc nhóm:",
 "o": [
 "Con người (Man)",
-"Đo lường (Measurement)",
+"Đo lường (Measurement) ngoài hiện trường",
 "Môi trường (Mother Nature)",
-"Máy móc (Machine)"
+"Phương pháp (Method)"
 ],
 "a": 2,
 "e": "<b>Mother Nature</b> = điều kiện môi trường: nhiệt độ, độ ẩm, bụi. Ý kiến này đáng ghi nhận nhưng cần kiểm chứng: lỗi có xuất hiện ở thị trường ấm không?",
@@ -5228,10 +5228,10 @@ const LESSONS = [
 {
 "q": "Nhận định nào về biểu đồ xương cá là đúng?",
 "o": [
-"Nó chứng minh được nguyên nhân gốc",
-"Nó chỉ dùng cho sản xuất",
+"Nó chứng minh được nguyên nhân gốc ngay khi cả đội đã điền đủ 6 nhóm",
+"Nó chỉ dùng được cho sản xuất, không dùng cho dịch vụ hay dự án",
 "Nó sắp xếp các nguyên nhân tiềm năng; mỗi nguyên nhân khả nghi phải được kiểm chứng bằng dữ liệu",
-"Nó phải có đúng 6 nguyên nhân"
+"Nó phải có đúng 6 nguyên nhân, mỗi nhóm M một nguyên nhân"
 ],
 "a": 2,
 "e": "Fishbone là công cụ <b>mở rộng tư duy</b> có cấu trúc. Bước kiểm chứng (verification) mới chuyển \"nghi ngờ\" thành \"nguyên nhân đã xác nhận\".",
@@ -5246,9 +5246,9 @@ const LESSONS = [
 "q": "Dữ liệu thử nghiệm: cầu chì nhà cung cấp B ngắt ở 168–176 °C; mâm nhiệt lên tới 172 °C khi nấu. Điều này cho thấy gì?",
 "o": [
 "Một số cầu chì ngắt ngay trong dải nhiệt hoạt động bình thường, giải thích lỗi E3 sau vài tuần sử dụng",
-"Cầu chì vẫn ổn",
-"Mâm nhiệt quá nguội",
-"Phép thử không hợp lệ"
+"Cầu chì vẫn ổn, vì nhiệt độ ngắt và nhiệt độ mâm gần như trùng nhau, chênh lệch vài độ là bình thường",
+"Mâm nhiệt quá nguội nên cầu chì phải ngắt để bảo vệ nồi",
+"Phép thử không hợp lệ vì nhiệt độ đo trong lab khác khi nấu thật"
 ],
 "a": 0,
 "e": "Fuse danh định 185 °C nhưng thực tế 168–176 °C, <b>chồng lấn</b> với nhiệt độ vận hành 172 °C → một số máy ngắt nhầm sau nhiều chu kỳ nấu. Đây là nguyên nhân <b>đã kiểm chứng bằng dữ liệu</b> (Material).",
@@ -5262,10 +5262,10 @@ const LESSONS = [
 {
 "q": "Cầu chì của nhà cung cấp cũ ngắt ở 183–188 °C. Điều này củng cố kết luận thế nào?",
 "o": [
-"Không củng cố gì",
-"Chứng minh nhà cung cấp cũ đắt hơn",
+"Không củng cố gì, vì đó là cầu chì của một nhà cung cấp khác",
+"Chứng minh cầu chì của nhà cung cấp cũ đắt hơn nhưng bền hơn",
 "Cho thấy khác biệt rõ giữa \"là\" (nhà cung cấp B) và \"không phải là\" (nhà cung cấp cũ), khớp với thời điểm các lô",
-"Nghĩa là thông số nên là 170 °C"
+"Nghĩa là thông số danh định nên được hạ xuống 170 °C cho phù hợp để khớp với linh kiện đang dùng"
 ],
 "a": 2,
 "e": "So sánh hai nhóm, khác biệt rõ ràng, khớp thời điểm → bằng chứng mạnh. Nguyên tắc: kết luận khi <b>nhiều dữ liệu độc lập cùng chỉ một hướng</b>.",
@@ -5279,10 +5279,10 @@ const LESSONS = [
 {
 "q": "Có ý kiến nêu người vận hành \"không đeo vòng chống tĩnh điện\". Đội nên xử lý thế nào?",
 "o": [
-"Kết luận đó là nguyên nhân gốc vì vi phạm quy định",
+"Kết luận đó là nguyên nhân gốc vì đây là vi phạm quy định an toàn tĩnh điện, rồi chuyển sang bước khắc phục",
 "Ghi nhận như một nguyên nhân tiềm năng, xem nó có thể ảnh hưởng đến cầu chì nhiệt hay không, và hạ ưu tiên nếu dữ liệu không ủng hộ",
-"Xoá khỏi biểu đồ",
-"Phạt người vận hành"
+"Xoá ý đó khỏi biểu đồ vì không liên quan đến cầu chì nhiệt và làm buổi phân tích bị loãng",
+"Phạt người vận hành ngay trong buổi họp để mọi người thấy quy định được thực thi nghiêm túc"
 ],
 "a": 1,
 "e": "Fuse nhiệt ít nhạy với tĩnh điện, nên khả năng thấp. Vẫn nên xử lý như một vấn đề tuân thủ riêng, nhưng <b>không nhầm</b> nó với nguyên nhân E3.",
@@ -5297,9 +5297,9 @@ const LESSONS = [
 "q": "Khi brainstorming, một quản lý nói: \"Rõ ràng là lỗi của công nhân mới.\" Người điều phối nên làm gì?",
 "o": [
 "Ghi nhận đó là một ý trong nhóm \"Con người\" và tiếp tục thu thập ý tưởng ở cả 6M mà không phán xét",
-"Đồng ý cho nhanh",
-"Mời quản lý ra khỏi cuộc họp",
-"Dừng buổi họp"
+"Đồng ý cho nhanh vì quản lý hiểu rõ chuyền, rồi tập trung phân tích nhóm \"Con người\"",
+"Mời quản lý ra khỏi cuộc họp để những người khác thoải mái góp ý hơn",
+"Dừng buổi họp và đề nghị quản lý tự đưa ra kết luận bằng văn bản"
 ],
 "a": 0,
 "e": "Nguyên tắc brainstorm: <b>tách giai đoạn tạo ý tưởng và đánh giá</b>. Ý kiến của sếp dễ làm cả nhóm im lặng. Facilitator giỏi giữ không gian an toàn để mọi người đóng góp.",
@@ -5313,10 +5313,10 @@ const LESSONS = [
 {
 "q": "Vì sao \"Máy móc: lực ép chưa được kiểm tra từ tháng 9\" đáng để kiểm chứng?",
 "o": [
-"Vì máy móc luôn là nguyên nhân",
-"Vì tháng 9 là tháng xui",
+"Vì máy móc luôn là nguyên nhân khi lỗi xuất hiện sau một thời gian dài",
+"Vì từ tháng 9 nhà máy đổi ca, nên mọi thứ liên quan tháng 9 đều đáng ngờ",
 "Lực ép quá lớn có thể làm hỏng cầu chì và hạ nhiệt độ ngắt, nên đây là một cơ chế vật lý hợp lý",
-"Không đáng để kiểm chứng"
+"Không đáng để kiểm chứng, vì đã có nguyên nhân từ cầu chì rồi"
 ],
 "a": 2,
 "e": "Chọn nguyên nhân để kiểm chứng dựa trên <b>cơ chế hợp lý</b> + <b>dữ liệu</b>. Có thể test: đo nhiệt độ ngắt của fuse chưa ép vs đã ép. Nếu giống nhau, loại nguyên nhân máy ép.",
@@ -5330,9 +5330,9 @@ const LESSONS = [
 {
 "q": "Cầu chì nhà cung cấp B khi thử trước lúc lắp ráp cũng ngắt ở 168–176 °C. Điều này nói gì về máy ép?",
 "o": [
-"Máy ép là nguyên nhân gốc",
-"Cả hai đều có lỗi như nhau",
-"Phép thử bị sai",
+"Máy ép vẫn là nguyên nhân gốc, vì lực ép làm nặng thêm lỗi của cầu chì đang có",
+"Cả hai đều có lỗi như nhau, nên cần sửa cả cầu chì lẫn máy ép",
+"Phép thử bị sai, vì cầu chì chưa lắp thì không thể ngắt đúng",
 "Không cần máy ép để giải thích lỗi; vấn đề đã có sẵn trong vật liệu đầu vào"
 ],
 "a": 3,
@@ -5364,10 +5364,10 @@ const LESSONS = [
 {
 "q": "Với quy trình dịch vụ (ví dụ sửa chữa bảo hành chậm), bộ nhóm nào thường phù hợp hơn 6M?",
 "o": [
-"Không cần nhóm nào",
+"Không cần nhóm nào, chỉ cần liệt kê tự do mọi ý kiến",
 "4P/8P (Chính sách, Thủ tục, Con người, Địa điểm/Nhà xưởng...) hoặc nhóm tự đặt",
-"Chỉ Máy móc",
-"Các cột Pareto"
+"Chỉ nhóm Máy móc, vì chậm thường do thiết bị sửa chữa",
+"Các cột Pareto theo loại khiếu nại của khách"
 ],
 "a": 1,
 "e": "Fishbone linh hoạt: chọn nhóm <b>phù hợp ngữ cảnh</b>. Với dịch vụ dùng Policies, Procedures, People, Place, Systems...",
@@ -5381,9 +5381,9 @@ const LESSONS = [
 {
 "q": "Biểu đồ xương cá có 40 ý tưởng. Đội nên chọn ý nào để kiểm chứng trước bằng cách nào?",
 "o": [
-"Kiểm chứng cả 40 cùng lúc",
-"Chọn ý của người cấp cao nhất",
-"Chọn ý rẻ nhất",
+"Kiểm chứng cả 40 ý tưởng cùng lúc để chắc chắn không bỏ sót nguyên nhân nào, dù mất nhiều thời gian",
+"Chọn ý của người cấp cao nhất trong đội, vì họ có nhiều kinh nghiệm nhất",
+"Chọn ý rẻ nhất để kiểm chứng trước, vì tiết kiệm chi phí cho dự án",
 "Dùng dữ liệu (là/không phải là, phiếu kiểm tra) và bỏ phiếu theo khả năng xảy ra để chọn vài ý hàng đầu, rồi kiểm chứng"
 ],
 "a": 3,
@@ -5398,10 +5398,10 @@ const LESSONS = [
 {
 "q": "Trong tình huống này, đâu là nguyên nhân lọt lỗi (escape cause)?",
 "o": [
-"Cầu chì ngắt dưới nhiệt độ danh định",
-"Bếp lạnh vào mùa đông",
+"Cầu chì của nhà cung cấp B ngắt dưới nhiệt độ danh định 185 °C khi nấu bình thường",
+"Bếp lạnh vào mùa đông châu Âu làm nồi phải chạy lâu hơn mức bình thường",
 "IQC không kiểm tra nhiệt độ ngắt với cầu chì của nhà cung cấp mới, nên sai lệch không bị phát hiện",
-"Công nhân mới"
+"Ca có nhiều công nhân mới chưa quen lắp cầu chì nhiệt"
 ],
 "a": 2,
 "e": "<b>Escape</b>: kiểm tra đầu vào không có phép thử phát hiện đặc tính quan trọng (trip temperature). Đặc biệt nghiêm trọng vì đây là <b>nhà cung cấp mới</b>, đáng lẽ cần PPAP/first article đầy đủ.",
@@ -5415,9 +5415,9 @@ const LESSONS = [
 {
 "q": "Hành động khắc phục nào xử lý nguyên nhân lọt lỗi?",
 "o": [
-"Nhắc công nhân cẩn thận hơn",
-"Đổi sản phẩm cho khách hàng",
-"Giữ hàng tồn kho",
+"Nhắc công nhân lắp ráp cẩn thận hơn khi thao tác với cầu chì nhiệt trên chuyền",
+"Đổi nồi mới cho tất cả khách hàng đã khiếu nại lỗi E3 trong các lô 2411–2414",
+"Giữ toàn bộ hàng tồn kho của các lô nghi ngờ lại tại nhà máy và kho khách hàng cho đến khi có kết quả phân tích",
 "Bổ sung kiểm tra lấy mẫu nhiệt độ ngắt tại IQC cho cầu chì nhiệt, và yêu cầu đánh giá đầy đủ mọi nhà cung cấp mới của linh kiện liên quan an toàn"
 ],
 "a": 3,
@@ -5433,9 +5433,9 @@ const LESSONS = [
 "q": "Câu nào tóm tắt tốt nhất kết quả biểu đồ xương cá để báo cho khách hàng?",
 "o": [
 "\"Trong 6 nhóm nguyên nhân tiềm năng, thử nghiệm đã xác nhận nguyên nhân thuộc vật liệu: cầu chì nhà cung cấp B ngắt ở 168–176 °C so với danh định 185 °C, chồng lấn với đỉnh nhiệt hoạt động 172 °C. IQC không kiểm tra nhiệt độ ngắt, đó là nguyên nhân lọt lỗi.\"",
-"\"Chúng tôi đã làm biểu đồ xương cá và thấy rất nhiều nguyên nhân.\"",
-"\"Do mùa đông.\"",
-"\"Công nhân của chúng tôi còn mới.\""
+"\"Chúng tôi đã làm biểu đồ xương cá cùng đội liên phòng ban và thấy rất nhiều nguyên nhân có thể dẫn đến lỗi E3, từ vật liệu, máy móc đến con người và môi trường. Chúng tôi sẽ tiếp tục xem xét từng nguyên nhân.\"",
+"\"Nguyên nhân chính là mùa đông châu Âu năm nay lạnh hơn bình thường, khiến người dùng nấu lâu hơn và cầu chì nhiệt phải làm việc nhiều hơn. Chúng tôi đề xuất bổ sung hướng dẫn sử dụng cho mùa lạnh.\"",
+"\"Chuyền lắp ráp các lô 2411–2414 có nhiều công nhân mới, nên khả năng cao là lỗi do thao tác lắp cầu chì chưa đúng. Chúng tôi đã đào tạo lại toàn bộ công nhân mới trong tuần này.\""
 ],
 "a": 0,
 "e": "Câu tóm tắt chuẩn: <b>phạm vi phân tích → nguyên nhân đã xác minh + dữ liệu → nguyên nhân lọt lưới</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Of 6 potential cause categories, testing confirmed a material cause: supplier B fuses trip at 168–176 °C vs 185 °C nominal, overlapping the 172 °C operating peak. IQC did not test trip temperature, which is the escape cause.</i></span>",
@@ -5449,10 +5449,10 @@ const LESSONS = [
 {
 "q": "Hạn chế chính của phân tích xương cá là gì?",
 "o": [
-"Quá nặng về toán học",
+"Quá nặng về toán học và thống kê, khó dùng cho đội tuyến đầu nếu không có chuyên gia hỗ trợ",
 "Phụ thuộc vào hiểu biết của đội và tự nó không kiểm chứng nguyên nhân hay cho thấy mức ảnh hưởng tương đối",
-"Chỉ thể hiện được 3 nguyên nhân",
-"Cần phần mềm chuyên dụng"
+"Chỉ thể hiện được tối đa 3 nguyên nhân cho mỗi nhóm M",
+"Cần phần mềm chuyên dụng mới vẽ và lưu trữ được"
 ],
 "a": 1,
 "e": "Fishbone cần đi kèm <b>dữ liệu kiểm chứng</b> và <b>Pareto</b> để biết nguyên nhân nào ảnh hưởng nhiều nhất.",
@@ -5466,9 +5466,9 @@ const LESSONS = [
 {
 "q": "Khi nào nên xem lại biểu đồ xương cá?",
 "o": [
-"Không bao giờ, vẽ xong là chốt",
-"Mỗi giờ một lần",
-"Chỉ khi đánh giá ISO",
+"Không bao giờ, vẽ xong là chốt để giữ nhất quán trong suốt dự án và tránh tranh cãi trong đội",
+"Mỗi giờ một lần trong suốt thời gian xử lý sự cố",
+"Chỉ khi có đánh giá ISO hoặc khi khách hàng yêu cầu xem lại",
 "Khi việc kiểm chứng loại bỏ hết các nguyên nhân khả nghi, hoặc khi có dữ liệu mới (ví dụ kiểu hỏng mới)"
 ],
 "a": 3,
@@ -5528,10 +5528,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Biểu đồ xương cá:",
 "o": [
-"Chứng minh nguyên nhân gốc",
+"Chứng minh được nguyên nhân gốc của vấn đề",
 "Sắp xếp các nguyên nhân tiềm năng, sau đó cần được kiểm chứng",
-"Xếp hạng nguyên nhân theo tần suất",
-"Thể hiện xu hướng theo thời gian"
+"Xếp hạng nguyên nhân theo tần suất xảy ra",
+"Thể hiện xu hướng của lỗi theo thời gian"
 ],
 "a": 1,
 "e": "Fishbone liệt kê nguyên nhân tiềm năng.",
@@ -5548,7 +5548,7 @@ const LESSONS = [
 "Con người (Man)",
 "Máy móc (Machine)",
 "Đo lường (Measurement)",
-"Vật liệu (Material)"
+"Vật liệu (Material) đầu vào"
 ],
 "a": 2,
 "e": "Phương pháp kiểm tra → <b>Measurement</b>.",
@@ -5562,10 +5562,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) 6M gồm:",
 "o": [
-"Tiền, Marketing, Truyền thông",
+"Tiền, Marketing, Truyền thông, Quản lý, Máy móc, Con người",
 "Con người, Máy móc, Phương pháp, Vật liệu, Đo lường, Môi trường",
-"Quản lý, Cuộc họp, Bản ghi nhớ",
-"Chỉ Con người và Máy móc"
+"Quản lý, Cuộc họp, Bản ghi nhớ, Mục tiêu, Đo lường, Môi trường của dự án",
+"Chỉ Con người và Máy móc, các nhóm khác là phụ"
 ],
 "a": 1,
 "e": "<b>6M</b> chuẩn.",
@@ -5579,9 +5579,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Khi brainstorming, người điều phối nên:",
 "o": [
-"Đánh giá ngay từng ý",
-"Giới hạn chỉ ba ý",
-"Để người cấp cao nhất quyết định",
+"Đánh giá ngay từng ý khi được nêu ra",
+"Giới hạn mỗi người chỉ nêu tối đa ba ý",
+"Để người cấp cao nhất quyết định ý nào được ghi",
 "Tách bước nêu ý tưởng khỏi bước đánh giá"
 ],
 "a": 3,
@@ -5616,9 +5616,9 @@ const LESSONS = [
 "q": "Why 1: \"Vì sao nồi RC-500 báo lỗi E3?\" Câu trả lời nào là dữ kiện đã được kiểm chứng?",
 "o": [
 "Vì cầu chì nhiệt ngắt khi nấu bình thường (đã thử: nhiệt độ ngắt 168–176 °C so với đỉnh hoạt động 172 °C)",
-"Vì châu Âu lạnh",
-"Vì người vận hành cẩu thả",
-"Vì xui xẻo"
+"Vì châu Âu lạnh nên người dùng nấu lâu hơn bình thường, làm nồi quá tải",
+"Vì người vận hành cẩu thả khi lắp cầu chì nhiệt trên chuyền lắp ráp",
+"Vì xui xẻo, các lô 2411–2414 trùng vào giai đoạn nhiều sự cố"
 ],
 "a": 0,
 "e": "Mỗi câu trả lời phải dựa trên <b>dữ liệu đã kiểm chứng</b>. Đây là cầu nối giữa kết quả fishbone và chuỗi 5 Whys.",
@@ -5633,9 +5633,9 @@ const LESSONS = [
 "q": "Why 2: \"Vì sao cầu chì ngắt dưới mức danh định 185 °C?\"",
 "o": [
 "Vì từ tháng 10 nhà cung cấp B đổi sang hợp kim nóng chảy mới có điểm nóng chảy thấp hơn",
-"Vì máy ép của LotusHome ép quá mạnh",
-"Vì khách hàng dùng sai cách",
-"Vì cầu chì lúc nào cũng dao động"
+"Vì máy ép của LotusHome ép quá mạnh làm hỏng cầu chì khi lắp ráp",
+"Vì khách hàng dùng sai cách, nấu nhiều lần liên tục không nghỉ",
+"Vì nhiệt độ ngắt của cầu chì lúc nào cũng dao động tự nhiên"
 ],
 "a": 0,
 "e": "Gemba visit tại nhà cung cấp xác nhận <b>đổi hợp kim</b>. Đây là sự việc có bằng chứng, không phải phỏng đoán.",
@@ -5649,10 +5649,10 @@ const LESSONS = [
 {
 "q": "Why 3: \"Vì sao nhà cung cấp B đổi hợp kim mà LotusHome không biết?\"",
 "o": [
-"Vì hợp kim đó rẻ hơn",
-"Vì email của LotusHome bị lỗi",
+"Vì hợp kim mới rẻ hơn nên B chủ động đổi để giảm giá thành",
+"Vì email thông báo của B gửi đến LotusHome bị lỗi",
 "Vì không có yêu cầu bắt buộc B gửi Thông báo thay đổi sản phẩm (PCN)",
-"Vì nhà cung cấp không bao giờ thông báo"
+"Vì nhà cung cấp không bao giờ thông báo khi đổi vật liệu"
 ],
 "a": 2,
 "e": "Câu hỏi tập trung vào <b>vì sao thay đổi không được kiểm soát</b>. Thiếu yêu cầu PCN = lỗ hổng hệ thống.",
@@ -5666,10 +5666,10 @@ const LESSONS = [
 {
 "q": "Why 4: \"Vì sao không có yêu cầu về PCN?\"",
 "o": [
-"Vì B không trung thực",
-"Vì PCN là bất hợp pháp",
+"Vì nhà cung cấp B không trung thực và cố tình giấu thay đổi để giữ đơn hàng",
+"Vì yêu cầu nhà cung cấp gửi PCN là trái với quy định pháp luật hiện hành",
 "Vì không có Thoả thuận chất lượng (Quality Agreement) với B; bộ phận mua hàng duyệt B chỉ dựa trên giá và mẫu",
-"Vì khách hàng không yêu cầu"
+"Vì khách hàng châu Âu không yêu cầu LotusHome quản lý thay đổi của nhà cung cấp"
 ],
 "a": 2,
 "e": "Đi tới <b>quy trình nội bộ</b> của LotusHome: phê duyệt nhà cung cấp chỉ dựa trên giá và mẫu, không có Quality Agreement.",
@@ -5683,9 +5683,9 @@ const LESSONS = [
 {
 "q": "Why 5: \"Vì sao bộ phận mua hàng duyệt B chỉ dựa trên giá và mẫu?\"",
 "o": [
-"Vì cầu chì rẻ",
-"Vì người mua hàng muốn có thưởng",
-"Vì Tổng giám đốc bảo vậy",
+"Vì cầu chì là linh kiện rẻ tiền, giá trị nhỏ trong tổng giá thành, nên không đáng tốn công đánh giá kỹ",
+"Vì người mua hàng muốn đạt thưởng tiết kiệm chi phí nên cố tình chọn nhà cung cấp rẻ nhất, bất chấp rủi ro chất lượng",
+"Vì Tổng giám đốc đã chỉ đạo chuyển sang nhà cung cấp B, nên phòng mua hàng chỉ làm theo mà không cần xem xét thêm",
 "Vì thủ tục phê duyệt nhà cung cấp không yêu cầu đánh giá chất lượng (ví dụ audit, PPAP, thoả thuận chất lượng) cho linh kiện an toàn trọng yếu"
 ],
 "a": 3,
@@ -5700,10 +5700,10 @@ const LESSONS = [
 {
 "q": "Hành động khắc phục nào khớp với nguyên nhân gốc tìm được ở Why 5?",
 "o": [
-"Yêu cầu nhà cung cấp B xin lỗi",
-"Sa thải người mua hàng",
+"Yêu cầu nhà cung cấp B gửi thư xin lỗi chính thức và cam kết bằng văn bản sẽ không tự ý đổi hợp kim lần nào nữa",
+"Sa thải người mua hàng đã duyệt nhà cung cấp B, rồi giao việc phê duyệt nhà cung cấp cho một nhân viên có kinh nghiệm hơn",
 "Sửa thủ tục phê duyệt nhà cung cấp: phân loại linh kiện an toàn trọng yếu và yêu cầu audit, PPAP/thử mẫu đầu tiên và thoả thuận chất lượng có điều khoản PCN trước khi phê duyệt",
-"Chỉ mua cầu chì đắt tiền"
+"Từ nay chỉ mua cầu chì loại đắt tiền nhất trên thị trường, vì linh kiện an toàn không nên tiết kiệm chi phí"
 ],
 "a": 2,
 "e": "Corrective action phải <b>khớp</b> với root cause. Đây là hành động <b>hệ thống</b>, có tác dụng phòng ngừa rộng.",
@@ -5717,9 +5717,9 @@ const LESSONS = [
 {
 "q": "Kiểm tra ngược bằng \"Vì vậy\" từ dưới lên. Chuỗi nào hợp logic?",
 "o": [
-"Không có thoả thuận chất lượng → vì vậy nồi nóng quá nhanh",
-"Hợp kim rẻ → vì vậy khách hàng phàn nàn về giá",
-"Lỗi E3 → vì vậy không có thoả thuận chất lượng",
+"Không có thoả thuận chất lượng → vì vậy nồi nóng quá nhanh → vì vậy cầu chì ngắt → vì vậy lỗi E3",
+"Hợp kim rẻ → vì vậy giá nồi giảm → vì vậy khách hàng phàn nàn về giá → vì vậy lỗi E3 bị báo nhiều",
+"Lỗi E3 → vì vậy cầu chì ngắt sớm → vì vậy đổi hợp kim → vì vậy không có thoả thuận chất lượng",
 "Không đánh giá chất lượng → vì vậy không có điều khoản PCN → vì vậy việc đổi hợp kim không ai biết → vì vậy cầu chì ngắt sớm → vì vậy lỗi E3"
 ],
 "a": 3,
@@ -5734,10 +5734,10 @@ const LESSONS = [
 {
 "q": "Một thành viên muốn dừng ở Why 2: \"Nhà cung cấp đã đổi hợp kim.\" Rủi ro là gì?",
 "o": [
-"Không có, đó chính là nguyên nhân gốc",
+"Không có rủi ro, vì việc đổi hợp kim chính là nguyên nhân gốc; hỏi thêm chỉ làm mất thời gian của đội",
 "Hành động chỉ sửa được nhà cung cấp này và linh kiện này; lỗ hổng hệ thống cho phép thay đổi không kiểm soát vẫn còn nguyên",
-"Khách hàng sẽ quá hài lòng",
-"5 Whys lúc nào cũng phải đủ đúng 5 tầng"
+"Khách hàng sẽ quá hài lòng vì có kết luận sớm, rồi bỏ qua bước xác nhận hiệu lực của hành động",
+"Phương pháp bị dùng sai, vì 5 Whys lúc nào cũng phải đi đủ đúng 5 tầng thì mới được chấp nhận"
 ],
 "a": 1,
 "e": "Dừng sớm = sửa <b>triệu chứng</b>. Câu hỏi kiểm tra: <i>\"If we fix this, would a similar problem be prevented elsewhere?\"</i> Nếu không, hỏi tiếp.",
@@ -5751,9 +5751,9 @@ const LESSONS = [
 {
 "q": "Chuỗi lọt lỗi: \"Vì sao lỗi không bị phát hiện?\" Nguyên nhân gốc nào mang tính hệ thống nhất?",
 "o": [
-"Nhân viên IQC bỏ sót",
-"Khách hàng kiểm tra quá kỹ",
-"Cầu chì trông vẫn bình thường",
+"Nhân viên IQC bỏ sót trong lúc kiểm, vì cùng lúc phải xử lý quá nhiều lô hàng của nhiều nhà cung cấp khác nhau, dẫn đến kiểm vội",
+"Khách hàng châu Âu kiểm tra quá kỹ nên phát hiện những lỗi mà các thị trường khác không để ý tới",
+"Cầu chì của nhà cung cấp B trông vẫn hoàn toàn bình thường khi kiểm ngoại quan, nên không ai nghi ngờ",
 "Kế hoạch kiểm tra IQC không có phép thử chức năng nhiệt độ ngắt cho cầu chì nhiệt, và kiểm tra xuất xưởng của nhà cung cấp B chỉ thử ngắt ở 185 °C, không thử ngưỡng dưới"
 ],
 "a": 3,
@@ -5768,10 +5768,10 @@ const LESSONS = [
 {
 "q": "\"Gemba\" là gì và vì sao nó quan trọng trong 5 Whys?",
 "o": [
-"Một phần mềm của Nhật",
+"Một phần mềm quản lý chất lượng của Nhật, giúp ghi lại từng câu trả lời \"Vì sao\"",
 "Là nơi công việc thực sự diễn ra; đến tận nơi giúp kiểm chứng câu trả lời bằng dữ kiện thay vì phỏng đoán",
-"Một loại cầu chì",
-"Phòng họp"
+"Một loại cầu chì nhiệt tiêu chuẩn của Nhật dùng để so sánh khi kiểm chứng",
+"Phòng họp chung nơi cả đội ngồi lại để đặt câu hỏi \"Vì sao\" cùng nhau"
 ],
 "a": 1,
 "e": "<b>Go to Gemba</b>: phần lớn câu trả lời \"why\" sai khi được đoán trong phòng họp. Chuyến thăm nhà cung cấp B là ví dụ: phát hiện đổi hợp kim mà không có trong tài liệu.",
@@ -5802,10 +5802,10 @@ const LESSONS = [
 {
 "q": "Khi nào thì nên dừng hỏi \"Vì sao\"?",
 "o": [
-"Sau đúng 5 câu hỏi",
-"Khi cả đội đã mệt",
+"Sau đúng 5 câu hỏi, vì phương pháp quy định cố định 5 tầng",
+"Khi cả đội đã mệt hoặc hết thời gian dành cho buổi họp",
 "Khi đến một nguyên nhân nằm trong tầm kiểm soát của mình và nếu sửa được thì sẽ ngăn lỗi tái diễn",
-"Khi lên đến Tổng giám đốc"
+"Khi câu trả lời đã lên đến cấp Tổng giám đốc hoặc Hội đồng quản trị"
 ],
 "a": 2,
 "e": "Dừng ở nguyên nhân <b>actionable</b> (hành động được) và <b>preventive</b> (ngăn tái diễn). Đi quá xa (\"vì kinh tế toàn cầu\") cũng không hữu ích.",
@@ -5819,10 +5819,10 @@ const LESSONS = [
 {
 "q": "Điểm yếu thường gặp của 5 Whys là gì?",
 "o": [
-"Quá phức tạp với các đội",
-"Luôn tìm ra đáp án đúng",
+"Quá phức tạp với các đội tuyến đầu vì cần nhiều bước tính toán",
+"Luôn tìm ra đáp án đúng nên dễ làm đội chủ quan, bỏ bước kiểm chứng và đóng hồ sơ quá sớm",
 "Có thể chỉ đi theo một nhánh và bỏ sót nguyên nhân góp phần khác nếu không kết hợp dữ liệu và công cụ khác",
-"Cần có chuyên gia thống kê"
+"Cần có chuyên gia thống kê dẫn dắt thì kết quả mới đáng tin"
 ],
 "a": 2,
 "e": "5 Whys dễ <b>đi theo một nhánh</b> theo thiên kiến của người dẫn dắt. Kết hợp với fishbone (bề rộng) và dữ liệu (kiểm chứng) để tránh.",
@@ -5836,10 +5836,10 @@ const LESSONS = [
 {
 "q": "Câu trả lời ở một tầng là \"Vì người vận hành quên.\" Câu \"Vì sao\" tiếp theo nên là gì?",
 "o": [
-"Không cần, đã tìm ra nguyên nhân gốc",
+"Không cần hỏi tiếp, vì đã tìm ra nguyên nhân gốc là lỗi của con người; chỉ cần nhắc nhở người đó",
 "\"Vì sao lại có thể quên? Điều gì trong quy trình khiến bước này dễ bị bỏ sót (không có checklist, không có poka-yoke)?\"",
-"\"Ai đã tuyển người vận hành này?\"",
-"\"Vì sao người vận hành lười?\""
+"\"Ai đã tuyển và đào tạo người vận hành này, và người đó có đủ năng lực cho vị trí này không?\"",
+"\"Vì sao người vận hành lại lười và thiếu tập trung trong ca làm việc hôm đó?\""
 ],
 "a": 1,
 "e": "Hỏi tiếp về <b>hệ thống</b>: thiếu checklist, thiếu cơ chế chống sai (poka-yoke), thiết kế khiến dễ quên. Hành động hệ thống bền vững hơn nhắc nhở cá nhân.",
@@ -5853,10 +5853,10 @@ const LESSONS = [
 {
 "q": "\"Poka-yoke\" là gì?",
 "o": [
-"Một giải thưởng chất lượng của Nhật",
-"Một loại đánh giá (audit)",
+"Một giải thưởng chất lượng của Nhật trao cho nhà máy không có lỗi trong năm",
+"Một loại đánh giá (audit) nội bộ theo tiêu chuẩn Nhật Bản",
 "Thiết bị hoặc cách làm chống sai lỗi, ngăn chặn hoặc phát hiện ngay lỗi",
-"Một video đào tạo"
+"Một video đào tạo an toàn cho công nhân mới vào nghề"
 ],
 "a": 2,
 "e": "<b>Poka-yoke</b>: ví dụ đồ gá chỉ cho lắp fuse đúng chiều, cảm biến báo khi thiếu vít. Đây là corrective action mạnh hơn \"đào tạo lại\" hay \"nhắc nhở\".",
@@ -5870,10 +5870,10 @@ const LESSONS = [
 {
 "q": "Xếp các hành động khắc phục từ yếu nhất đến mạnh nhất.",
 "o": [
-"Loại bỏ nguyên nhân bằng thiết kế → poka-yoke → đào tạo → biển cảnh báo",
-"Đào tạo luôn là mạnh nhất",
+"Loại bỏ nguyên nhân bằng thay đổi thiết kế/hệ thống → poka-yoke phát hiện → đào tạo → biển cảnh báo/nhắc nhở tại chuyền",
+"Đào tạo luôn là hành động mạnh nhất, rồi đến biển cảnh báo, poka-yoke và thay đổi thiết kế là yếu nhất",
 "Biển cảnh báo/nhắc nhở → đào tạo → poka-yoke phát hiện → loại bỏ nguyên nhân bằng thay đổi thiết kế/hệ thống",
-"Mọi hành động đều hiệu quả như nhau"
+"Mọi hành động đều hiệu quả như nhau, miễn là có người phụ trách và hạn hoàn thành rõ ràng"
 ],
 "a": 2,
 "e": "Thứ tự hiệu quả (hierarchy of controls): <b>loại bỏ nguyên nhân</b> &gt; <b>ngăn chặn tự động</b> &gt; <b>phát hiện tự động</b> &gt; đào tạo &gt; cảnh báo. Khi viết 8D cho Client, họ đánh giá cao hành động ở các cấp mạnh.",
@@ -5888,9 +5888,9 @@ const LESSONS = [
 "q": "Nên ghi lại kết quả 5 Whys trong báo cáo 8D gửi khách hàng thế nào?",
 "o": [
 "Toàn bộ chuỗi phát sinh và chuỗi lọt lỗi, mỗi câu trả lời kèm bằng chứng, các nguyên nhân gốc, và hành động khắc phục tương ứng có người phụ trách và hạn chót",
-"Chỉ nguyên nhân gốc cuối cùng",
-"Chỉ ảnh chụp bảng trắng",
-"Không cần, đây là việc nội bộ"
+"Chỉ ghi nguyên nhân gốc cuối cùng và hành động khắc phục, để báo cáo ngắn gọn, dễ đọc cho khách hàng và tập trung vào kết quả",
+"Chỉ đính kèm ảnh chụp bảng trắng của buổi họp 5 Whys, vì đó là bản gốc trung thực nhất",
+"Không cần đưa vào báo cáo, vì 5 Whys là việc phân tích nội bộ và khách hàng chỉ quan tâm kết quả"
 ],
 "a": 0,
 "e": "Client muốn thấy <b>chuỗi lập luận có bằng chứng</b>. Một 8D mạnh có 2 chuỗi Why (occurrence/escape), mỗi chuỗi dẫn tới root cause + action.",
@@ -5904,10 +5904,10 @@ const LESSONS = [
 {
 "q": "Câu nào nêu tốt nhất nguyên nhân gốc mang tính hệ thống?",
 "o": [
-"\"Cầu chì bị hỏng.\"",
-"\"Nhà cung cấp B đã lừa chúng tôi.\"",
+"\"Cầu chì nhiệt trong các lô 2411–2414 bị hỏng, ngắt ở 168–176 °C thay vì 185 °C. Chúng tôi đã thay toàn bộ cầu chì lỗi trong kho và sẽ kiểm tra kỹ hơn các lô tiếp theo.\"",
+"\"Nhà cung cấp B đã lừa chúng tôi khi tự ý đổi hợp kim mà không báo trước. Chúng tôi đang xem xét chấm dứt hợp đồng và chuyển sang nhà cung cấp khác có uy tín hơn trong tháng tới.\"",
 "\"Quy trình phê duyệt nhà cung cấp của chúng tôi không yêu cầu đánh giá chất lượng hay kiểm soát thông báo thay đổi đối với linh kiện an toàn trọng yếu, khiến một thay đổi hợp kim không được báo trước lọt vào sản xuất.\"",
-"\"Chất lượng là việc của tất cả mọi người.\""
+"\"Chất lượng là việc của tất cả mọi người. Sự cố lần này cho thấy toàn công ty cần nâng cao ý thức chất lượng, từ phòng mua hàng đến sản xuất và kiểm tra đầu vào.\""
 ],
 "a": 2,
 "e": "Root cause viết chuẩn: <b>khuyết điểm của quy trình</b> + <b>hậu quả cụ thể</b>. Nhận trách nhiệm hệ thống của mình khiến Client tin bạn sẽ sửa tận gốc. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Our supplier approval process did not require quality qualification or change-notification controls for safety-critical parts, allowing an unannounced alloy change to reach production.</i></span>",
@@ -5921,10 +5921,10 @@ const LESSONS = [
 {
 "q": "Làm sao kiểm chứng nguyên nhân gốc trước khi triển khai rộng?",
 "o": [
-"Cứ coi là đúng",
+"Cứ coi là đúng vì cả đội đã thống nhất, rồi triển khai rộng và theo dõi phản hồi của khách hàng",
 "Bật/tắt nguyên nhân: cầu chì hợp kim cũ đạt thử nghiệm ngắt, cầu chì hợp kim mới không đạt; và hàng trả về giảm sau khi quay lại hợp kim cũ",
-"Hỏi nhà cung cấp có đồng ý không",
-"Chờ đến kỳ đánh giá sau"
+"Hỏi nhà cung cấp B có đồng ý với kết luận không, nếu họ xác nhận thì coi như đã kiểm chứng",
+"Chờ đến kỳ đánh giá nội bộ sau để chuyên gia đánh giá xem xét lại toàn bộ phân tích"
 ],
 "a": 1,
 "e": "Phép thử \"<b>bật/tắt nguyên nhân</b>\": nếu đưa nguyên nhân vào thì lỗi xuất hiện, bỏ ra thì lỗi biến mất → nhân quả được xác nhận.",
@@ -5938,9 +5938,9 @@ const LESSONS = [
 {
 "q": "5 Whys liên quan thế nào đến công cụ tiếp theo là Pareto?",
 "o": [
-"Không liên quan",
-"5 Whys dùng để xếp hạng vấn đề",
-"Pareto thay thế 5 Whys",
+"Không liên quan, hai công cụ dùng cho hai loại vấn đề hoàn toàn khác nhau",
+"5 Whys dùng để xếp hạng vấn đề, còn Pareto dùng để tìm nguyên nhân gốc",
+"Pareto thay thế 5 Whys khi có nhiều hơn một vấn đề cần phân tích",
 "Khi có nhiều vấn đề cùng cần xử lý, Pareto giúp quyết định nên chạy 5 Whys cho vấn đề nào trước"
 ],
 "a": 3,
@@ -5983,9 +5983,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Nên dừng 5 Whys khi:",
 "o": [
-"Cuộc họp kết thúc",
-"Đã hỏi đúng năm câu",
-"Đã tìm được người để đổ lỗi",
+"Cuộc họp kết thúc hoặc cả đội đã đồng ý",
+"Đã hỏi đúng năm câu \"Vì sao\" theo quy định",
+"Đã tìm được người hoặc bộ phận để đổ lỗi",
 "Đến một nguyên nhân kiểm soát được mà nếu sửa sẽ ngăn tái diễn"
 ],
 "a": 3,
@@ -6000,10 +6000,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Câu \"Người vận hành quên\" nên dẫn đến:",
 "o": [
-"Kết thúc phân tích",
+"Kết thúc phân tích vì đã có nguyên nhân",
 "Hỏi tiếp vì sao quy trình lại để chuyện đó xảy ra",
-"Sa thải người vận hành",
-"Bỏ qua"
+"Sa thải hoặc kỷ luật người vận hành đó",
+"Bỏ qua và chuyển sang nhánh nguyên nhân khác cho nhanh hơn"
 ],
 "a": 1,
 "e": "Hỏi tiếp về <b>hệ thống</b>.",
@@ -6017,7 +6017,7 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Thiết bị chống sai lỗi được gọi là:",
 "o": [
-"Kaizen",
+"Kaizen (cải tiến liên tục)",
 "Kanban",
 "Gemba",
 "Poka-yoke"
@@ -6034,10 +6034,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Hành động khắc phục mạnh nhất thường là:",
 "o": [
-"Một biển cảnh báo",
+"Một biển cảnh báo đặt ngay tại vị trí làm việc",
 "Loại bỏ nguyên nhân bằng thay đổi thiết kế hoặc hệ thống",
-"Đào tạo lại",
-"Một email nhắc nhở"
+"Đào tạo lại toàn bộ công nhân liên quan",
+"Một email nhắc nhở gửi cho các trưởng ca"
 ],
 "a": 1,
 "e": "<b>Loại bỏ nguyên nhân</b> là mạnh nhất.",
@@ -6051,10 +6051,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Đọc chuỗi từ dưới lên bằng \"vì vậy\" giúp:",
 "o": [
-"Thay cho việc thu thập dữ liệu",
-"Làm báo cáo dài hơn",
+"Thay cho việc thu thập dữ liệu ở hiện trường",
+"Làm báo cáo dài và đầy đủ hơn",
 "Kiểm tra chuỗi nhân quả có hợp logic không",
-"Tìm người để đổ lỗi"
+"Tìm ra người cần chịu trách nhiệm"
 ],
 "a": 2,
 "e": "Kiểm tra logic nhân quả.",
@@ -6070,10 +6070,10 @@ const LESSONS = [
 {
 "q": "Xếp theo số khiếu nại, kiểu hỏng nào đứng đầu?",
 "o": [
-"Gãy bản lề nắp",
+"Gãy bản lề nắp (100)",
 "Bong lớp chống dính lòng nồi (140)",
-"E3 không nóng",
-"Màn hình không sáng"
+"E3 không nóng (46)",
+"Màn hình không sáng (60)"
 ],
 "a": 1,
 "e": "Xếp theo tần suất: Coating 140 → Hinge 100 → Display 60 → E3 46 → Cord 30 → Other 24.",
@@ -6104,10 +6104,10 @@ const LESSONS = [
 {
 "q": "Cần bao nhiêu nhóm đứng đầu để vượt 75% số khiếu nại theo tần suất?",
 "o": [
-"1",
+"1 (chỉ lớp chống dính)",
 "3 (lớp chống dính, bản lề, màn hình = 75%)",
-"2",
-"5"
+"2 (lớp chống dính và bản lề)",
+"5 (tất cả trừ nhóm Khác)"
 ],
 "a": 1,
 "e": "(140 + 100 + 60) ÷ 400 = 300 ÷ 400 = <b>75%</b>. 3 trên 6 nhóm (50% số nhóm) chiếm 75%: không đúng chính xác 80/20, nhưng vẫn là sự tập trung rõ rệt.",
@@ -6122,9 +6122,9 @@ const LESSONS = [
 "q": "Nhóm \"Khác\" (Other) nên đặt ở đâu trên biểu đồ Pareto?",
 "o": [
 "Luôn ở cuối, bất kể lớn hay nhỏ",
-"Ở giữa, theo độ lớn của nó",
-"Đầu tiên, vì nó quan trọng",
-"Nên xoá đi"
+"Ở giữa, theo đúng độ lớn của nó trên trục",
+"Đầu tiên, vì nó gom nhiều lỗi",
+"Nên xoá đi cho biểu đồ gọn hơn"
 ],
 "a": 0,
 "e": "Quy ước: \"<b>Other</b>\" ở cuối. Nếu Other quá lớn (ví dụ thành cột cao nhất), cần tách nhỏ thành các loại cụ thể.",
@@ -6172,9 +6172,9 @@ const LESSONS = [
 {
 "q": "So sánh Pareto theo tần suất và theo chi phí cho ta bài học gì?",
 "o": [
-"Tần suất luôn là thước đo đúng",
-"Biểu đồ Pareto không đáng tin",
-"Chi phí luôn là thước đo đúng",
+"Tần suất luôn là thước đo đúng, vì lỗi xảy ra nhiều nhất là lỗi khách hàng gặp nhiều nhất",
+"Biểu đồ Pareto không đáng tin, vì hai cách xếp hạng cho ra kết quả mâu thuẫn",
+"Chi phí luôn là thước đo đúng, vì mọi vấn đề cuối cùng đều quy về tiền",
 "Thứ tự ưu tiên tuỳ vào thước đo; tần suất, chi phí và mức nghiêm trọng (an toàn) có thể xếp hạng vấn đề khác nhau"
 ],
 "a": 3,
@@ -6190,9 +6190,9 @@ const LESSONS = [
 "q": "E3 còn là vấn đề có thể liên quan đến an toàn (bảo vệ nhiệt). Nên ưu tiên nó thế nào?",
 "o": [
 "Ưu tiên cao nhất bất kể tần suất, vì ảnh hưởng về an toàn và chi phí là lớn nhất",
-"Ưu tiên thấp vì chỉ chiếm 11,5% khiếu nại",
-"Ưu tiên trung bình, sau lớp chống dính và bản lề",
-"Bỏ qua cho đến khi khiếu nại vượt 100"
+"Ưu tiên thấp vì chỉ chiếm 11,5% khiếu nại, xử lý sau các lỗi phổ biến hơn trong danh sách",
+"Ưu tiên trung bình, xếp sau lớp chống dính và bản lề theo tần suất",
+"Bỏ qua cho đến khi số khiếu nại vượt 100 thì mới đưa vào danh sách"
 ],
 "a": 0,
 "e": "<b>Safety first</b>: vấn đề an toàn luôn được ưu tiên dù tần suất thấp. Pareto là công cụ hỗ trợ, không thay thế phán đoán rủi ro.",
@@ -6223,10 +6223,10 @@ const LESSONS = [
 {
 "q": "E3 và Màn hình cộng lại chiếm bao nhiêu phần trăm tổng chi phí bảo hành?",
 "o": [
-"21%",
+"Khoảng 21%",
 "Khoảng 59%",
-"38%",
-"80%"
+"Khoảng 38%",
+"Khoảng 80%"
 ],
 "a": 1,
 "e": "(2.760 + 1.500) ÷ 7.240 = 4.260 ÷ 7.240 ≈ <b>59%</b>. 2 trên 6 nhóm chiếm gần 60% chi phí.",
@@ -6240,9 +6240,9 @@ const LESSONS = [
 {
 "q": "Với lỗi bong lớp chống dính (140 khiếu nại), Pareto lồng (nested Pareto) trông thế nào?",
 "o": [
-"Vẽ lại đúng biểu đồ cũ",
-"Biểu đồ tròn của tất cả khiếu nại",
-"Biểu đồ Gantt của ngày sửa chữa",
+"Vẽ lại đúng biểu đồ Pareto cũ nhưng chỉ giữ cột lỗi chống dính",
+"Một biểu đồ tròn của tất cả khiếu nại, tách riêng phần lỗi chống dính để thấy tỉ trọng",
+"Một biểu đồ Gantt của các ngày sửa chữa lỗi chống dính theo từng trung tâm bảo hành",
 "Một biểu đồ Pareto thứ hai bên trong nhóm lỗi chống dính, ví dụ theo nhà cung cấp lòng nồi, lô sản xuất hoặc điều kiện sử dụng"
 ],
 "a": 3,
@@ -6257,10 +6257,10 @@ const LESSONS = [
 {
 "q": "Đường tích luỹ trên biểu đồ Pareto thể hiện gì?",
 "o": [
-"Xu hướng theo thời gian",
+"Xu hướng số khiếu nại theo thời gian trong quý",
 "Tổng phần trăm cộng dồn khi thêm lần lượt các nhóm từ lớn đến nhỏ",
-"Giới hạn kiểm soát",
-"Giá trị trung bình của từng cột"
+"Giới hạn kiểm soát trên của số khiếu nại",
+"Giá trị trung bình của từng cột trong biểu đồ"
 ],
 "a": 1,
 "e": "Đường tích luỹ giúp xác định nhanh <b>\"vital few\"</b>: các nhóm trước điểm 80%.",
@@ -6274,10 +6274,10 @@ const LESSONS = [
 {
 "q": "Sau khi giải quyết triệt để lỗi bong lớp chống dính, biểu đồ Pareto sẽ ra sao?",
 "o": [
-"Giữ nguyên",
-"Mọi vấn đề biến mất",
+"Giữ nguyên thứ hạng, chỉ cột chống dính thấp đi",
+"Mọi vấn đề còn lại cũng biến mất theo",
 "Xuất hiện thứ hạng mới; vấn đề lớn tiếp theo (ví dụ bản lề) trở thành trọng tâm mới",
-"Không dùng Pareto được nữa"
+"Không dùng Pareto được nữa vì đã hết vấn đề chính, cần chuyển sang công cụ khác như FMEA"
 ],
 "a": 2,
 "e": "Pareto là công cụ <b>lặp lại</b>: giải quyết vấn đề lớn nhất, vẽ lại, chọn vấn đề tiếp theo. Đó là cải tiến liên tục.",
@@ -6291,9 +6291,9 @@ const LESSONS = [
 {
 "q": "Làm sao dùng Pareto để xác nhận một cải tiến đã có hiệu quả?",
 "o": [
-"Vẽ một lần lúc bắt đầu",
-"Chỉ đếm cột cao nhất",
-"Đổi nhóm phân loại sau khi cải tiến",
+"Vẽ một lần lúc bắt đầu dự án và lưu làm tài liệu tham khảo",
+"Chỉ đếm chiều cao cột cao nhất trước và sau cải tiến",
+"Đổi nhóm phân loại sau khi cải tiến cho phù hợp với tình hình mới",
 "So sánh biểu đồ Pareto trước và sau, dùng cùng thang đo và cùng độ dài khoảng thời gian"
 ],
 "a": 3,
@@ -6308,10 +6308,10 @@ const LESSONS = [
 {
 "q": "Nhận định nào về quy tắc 80/20 là đúng?",
 "o": [
-"Đó là một định luật toán học chính xác",
+"Đó là một định luật toán học chính xác: luôn đúng 80% hệ quả từ 20% nguyên nhân",
 "Đó là quy tắc kinh nghiệm cho thấy thường chỉ một số ít nguyên nhân tạo ra phần lớn hệ quả",
-"Nghĩa là 80% nhân viên vô dụng",
-"Chỉ áp dụng cho bán hàng"
+"Nghĩa là 80% nhân viên đóng góp rất ít cho kết quả của công ty",
+"Chỉ áp dụng cho bán hàng và doanh thu, không dùng cho chất lượng"
 ],
 "a": 1,
 "e": "80/20 là <b>heuristic</b>. Giá trị thật: buộc ta tập trung nguồn lực vào số ít vấn đề quan trọng.",
@@ -6325,9 +6325,9 @@ const LESSONS = [
 {
 "q": "Đội muốn xử lý cùng lúc cả 6 kiểu hỏng. Lời khuyên của bạn là gì?",
 "o": [
-"Tốt, càng nhiều càng tốt",
-"Chờ sang năm",
-"Chỉ xử lý nhóm \"Khác\"",
+"Tốt, càng xử lý nhiều kiểu hỏng cùng lúc thì khiếu nại càng giảm nhanh, nên chia đều nguồn lực cho cả 6 nhóm",
+"Chờ sang năm khi có thêm ngân sách và nhân sự để xử lý đồng thời cả 6 kiểu hỏng",
+"Chỉ xử lý nhóm \"Khác\" trước, vì đó là nhóm gom nhiều lỗi chưa rõ nguyên nhân nhất",
 "Tập trung vào số ít quan trọng (vital few): E3 vì an toàn/chi phí, rồi lớp chống dính và bản lề vì tần suất, để đạt tác động lớn nhất với nguồn lực có hạn"
 ],
 "a": 3,
@@ -6342,7 +6342,7 @@ const LESSONS = [
 {
 "q": "Nguồn dữ liệu nào KHÔNG phù hợp để làm Pareto đáng tin cậy?",
 "o": [
-"Khiếu nại bảo hành đã mã hoá theo kiểu hỏng được định nghĩa rõ",
+"Khiếu nại bảo hành đã mã hoá theo kiểu hỏng được định nghĩa rõ từ hệ thống bảo hành",
 "Phiếu kiểm tra có cấu trúc",
 "Khiếu nại dạng văn bản tự do chưa phân loại, đếm theo cảm tính",
 "Cơ sở dữ liệu NCR"
@@ -6359,10 +6359,10 @@ const LESSONS = [
 {
 "q": "Câu nào trình bày tốt nhất kết quả Pareto?",
 "o": [
-"\"Lỗi chống dính lớn nhất, nên chúng tôi bỏ qua E3.\"",
-"\"Chúng tôi có nhiều loại khiếu nại.\"",
+"\"Lỗi bong lớp chống dính chiếm nhiều khiếu nại nhất (140), nên chúng tôi sẽ dồn toàn bộ nguồn lực vào lỗi này. E3 chỉ có 46 khiếu nại nên tạm thời chưa ưu tiên.\"",
+"\"Chúng tôi có nhiều loại khiếu nại trong quý 4, gồm lớp chống dính, bản lề, màn hình, E3 và một số lỗi khác. Chúng tôi sẽ cố gắng giảm tất cả các loại khiếu nại trong quý tới.\"",
 "\"Theo tần suất, lớp chống dính, bản lề và màn hình chiếm 75% khiếu nại quý 4. Theo chi phí, riêng E3 chiếm 38% chi phí bảo hành và liên quan đến an toàn, nên đây là ưu tiên số một, tiếp theo là lớp chống dính và bản lề.\"",
-"\"Mọi vấn đề đều quan trọng như nhau.\""
+"\"Mọi vấn đề đều quan trọng như nhau với khách hàng, nên chúng tôi không xếp hạng mà sẽ xử lý tất cả 6 kiểu hỏng cùng lúc, mỗi kiểu một nhóm phụ trách riêng.\""
 ],
 "a": 2,
 "e": "Trình bày cả <b>hai góc nhìn</b> và kết luận ưu tiên rõ ràng. 2.760 ÷ 7.240 ≈ 38%. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>By frequency, coating, hinge and display account for 75% of Q4 claims. By cost, E3 alone is 38% of warranty spend and is safety-related, so it is our first priority, followed by coating and hinge.</i></span>",
@@ -6376,10 +6376,10 @@ const LESSONS = [
 {
 "q": "Pareto và biểu đồ xương cá thường được dùng cùng nhau. Theo thứ tự nào?",
 "o": [
-"Xương cá trước để xếp hạng, rồi Pareto để liệt kê nguyên nhân",
+"Xương cá trước để xếp hạng vấn đề theo tần suất, rồi Pareto để liệt kê nguyên nhân tiềm năng theo 6M",
 "Pareto để chọn vấn đề lớn nhất, rồi xương cá/5 Whys để tìm nguyên nhân, rồi Pareto lần nữa trên các nguyên nhân đã kiểm chứng nếu cần",
-"Không bao giờ được kết hợp",
-"Chỉ dùng một trong hai"
+"Không bao giờ được kết hợp, vì hai công cụ cho ra kết luận khác nhau",
+"Chỉ dùng một trong hai, tuỳ theo dữ liệu có sẵn"
 ],
 "a": 1,
 "e": "Pareto (chọn vấn đề) → Fishbone (liệt kê nguyên nhân) → 5 Whys (đào sâu) → Pareto nguyên nhân (nếu nhiều nguyên nhân cùng góp phần).",
@@ -6394,9 +6394,9 @@ const LESSONS = [
 "q": "So với Pareto, mục đích chính của công cụ tiếp theo là FMEA là gì?",
 "o": [
 "FMEA lường trước các lỗi có thể xảy ra và xếp ưu tiên phòng ngừa theo mức rủi ro",
-"FMEA xếp hạng các lỗi đã xảy ra theo tần suất",
-"FMEA là một loại biểu đồ kiểm soát",
-"FMEA thay thế 8D"
+"FMEA xếp hạng các lỗi đã xảy ra theo tần suất và chi phí bảo hành",
+"FMEA là một loại biểu đồ kiểm soát dùng để theo dõi lỗi theo thời gian",
+"FMEA thay thế 8D khi lỗi đã xảy ra ngoài thị trường"
 ],
 "a": 0,
 "e": "Pareto nhìn <b>quá khứ</b> (lỗi đã xảy ra). FMEA nhìn <b>tương lai</b> (lỗi có thể xảy ra). Kết hợp cả hai là phòng ngừa toàn diện.",
@@ -6525,10 +6525,10 @@ const LESSONS = [
 {
 "q": "Mục tiêu chính của FMEA là gì?",
 "o": [
-"Phân tích các lỗi đã xảy ra",
+"Phân tích các lỗi đã xảy ra ngoài thị trường để tìm nguyên nhân gốc và lập báo cáo cho khách hàng",
 "Nhận diện các lỗi tiềm ẩn và xếp ưu tiên hành động để ngăn ngừa hoặc phát hiện chúng trước khi đến tay khách hàng",
-"Tính chi phí bảo hành",
-"Lập lịch sản xuất"
+"Tính chi phí bảo hành dự kiến cho từng kiểu lỗi để lập ngân sách năm sau",
+"Lập lịch sản xuất và phân bổ nguồn lực cho các chuyền theo mức rủi ro"
 ],
 "a": 1,
 "e": "FMEA là công cụ <b>proactive</b> (chủ động). Lý tưởng là làm từ giai đoạn thiết kế, trước Gate G1–G2.",
@@ -6576,9 +6576,9 @@ const LESSONS = [
 {
 "q": "Tính RPN cho dòng #3 (S4, O5, D5).",
 "o": [
-"45",
-"14",
-"25",
+"45 (S × O + D)",
+"14 (S + O + D)",
+"25 (O × D)",
 "100"
 ],
 "a": 3,
@@ -6594,9 +6594,9 @@ const LESSONS = [
 "q": "Dòng #2 (RPN 80) có RPN thấp hơn dòng #3 (RPN 100). Dòng #3 có nên được ưu tiên hơn không?",
 "o": [
 "Không; dòng #2 có mức nghiêm trọng (Severity) 10 (nguy cơ cháy), nên cần ưu tiên cao dù RPN thấp hơn",
-"Có, luôn làm theo RPN",
-"Bỏ qua cả hai",
-"Chỉ khi khách hàng yêu cầu"
+"Có, luôn làm theo thứ tự RPN từ cao xuống thấp, vì RPN đã tính đủ cả ba yếu tố S, O và D",
+"Bỏ qua cả hai, vì RPN đều dưới 120 là ngưỡng hành động thường dùng",
+"Chỉ khi khách hàng yêu cầu xử lý dòng #2 trước thì mới đổi thứ tự ưu tiên"
 ],
 "a": 0,
 "e": "Đây là hạn chế lớn của <b>RPN</b>. Theo <b>AIAG–VDA Action Priority</b>, Severity 9–10 kết hợp Occurrence/Detection không thấp thường là <b>High</b>. Nguyên tắc: <i>\"Severity first.\"</i>",
@@ -6610,10 +6610,10 @@ const LESSONS = [
 {
 "q": "Điểm phát hiện (Detection) bằng 8 ở dòng #1 nghĩa là gì?",
 "o": [
-"Lỗi rất dễ phát hiện",
+"Lỗi rất dễ phát hiện bằng các biện pháp kiểm tra hiện tại",
 "Các biện pháp kiểm soát hiện tại khó phát hiện lỗi trước khi đến tay khách hàng",
-"Có 8 người kiểm tra cầu chì",
-"Phát hiện không liên quan"
+"Có 8 người kiểm tra cầu chì ở các công đoạn khác nhau",
+"Điểm phát hiện không liên quan đến mức ưu tiên của dòng này"
 ],
 "a": 1,
 "e": "Thang D ngược: <b>10 = gần như không phát hiện</b>. D = 8 phản ánh đúng thực tế: IQC chỉ kiểm ngoại quan fuse.",
@@ -6627,10 +6627,10 @@ const LESSONS = [
 {
 "q": "Hành động nào giúp giảm điểm khả năng xảy ra (Occurrence) của dòng #1?",
 "o": [
-"Thiết kế lại sản phẩm để không cần cầu chì",
-"Bổ sung thử nhiệt độ ngắt tại IQC",
+"Thiết kế lại sản phẩm để không cần dùng cầu chì nhiệt nữa",
+"Bổ sung thử nhiệt độ ngắt theo mẫu tại IQC cho từng lô cầu chì nhận về trước khi đưa vào sản xuất",
 "Thoả thuận chất lượng với nhà cung cấp có yêu cầu PCN, đánh giá nhà cung cấp, và thông số hợp kim được phê duyệt",
-"Ghi cảnh báo trong sách hướng dẫn"
+"Ghi cảnh báo trong sách hướng dẫn để người dùng không nấu quá lâu"
 ],
 "a": 2,
 "e": "<b>Occurrence</b> giảm khi <b>nguyên nhân</b> ít khả năng xảy ra: kiểm soát thay đổi ở nhà cung cấp. Đây chính là corrective action từ 5 Whys.",
@@ -6644,10 +6644,10 @@ const LESSONS = [
 {
 "q": "Hành động nào giúp cải thiện (hạ) điểm phát hiện (Detection) của dòng #1?",
 "o": [
-"Đổi hợp kim của nhà cung cấp",
-"Giảm giá nồi",
+"Yêu cầu nhà cung cấp quay lại hợp kim cũ có điểm nóng chảy cao hơn",
+"Giảm giá bán nồi để bù cho khách hàng gặp lỗi",
 "Bổ sung thử nhiệt độ ngắt theo mẫu tại IQC cho từng lô cầu chì",
-"Đào tạo nhân viên bán hàng"
+"Đào tạo nhân viên bán hàng cách giải thích lỗi E3"
 ],
 "a": 2,
 "e": "Thêm phép thử chức năng tại IQC giúp <b>phát hiện</b> lô fuse sai trước khi lắp ráp → D có thể giảm từ 8 xuống khoảng 3–4.",
@@ -6679,9 +6679,9 @@ const LESSONS = [
 "q": "Làm sao giảm mức nghiêm trọng (Severity) của một kiểu lỗi?",
 "o": [
 "Chỉ bằng cách thay đổi thiết kế để hậu quả bớt nghiêm trọng",
-"Bằng cách kiểm soát nhà cung cấp tốt hơn",
-"Bằng cách kiểm tra nhiều hơn",
-"Có thể thương lượng mức nghiêm trọng với khách hàng"
+"Bằng cách kiểm soát nhà cung cấp linh kiện tốt hơn",
+"Bằng cách kiểm tra nhiều hơn ở mọi công đoạn",
+"Thương lượng với khách hàng để hạ mức nghiêm trọng"
 ],
 "a": 0,
 "e": "<b>Severity</b> gắn với <b>hậu quả</b>. Chỉ thay đổi thiết kế mới đổi được hậu quả, ví dụ thêm lớp bảo vệ thứ hai để tránh cháy nếu fuse không ngắt.",
@@ -6696,9 +6696,9 @@ const LESSONS = [
 "q": "Dòng #1 chưa có trong FMEA trước sự cố E3. Điều này cho thấy gì?",
 "o": [
 "FMEA chưa đầy đủ; lỗi ngoài thị trường và bài học từ 8D phải được đưa ngược vào để cập nhật FMEA",
-"FMEA vô dụng",
-"Sự cố không thể lường trước được",
-"FMEA chỉ nên làm một lần"
+"FMEA vô dụng và nên thay bằng phân tích 8D sau mỗi sự cố",
+"Sự cố này không thể lường trước được, nên FMEA không có lỗi gì và không cần cập nhật",
+"FMEA chỉ nên làm một lần khi phát triển sản phẩm mới"
 ],
 "a": 0,
 "e": "Vòng phản hồi: <b>8D (D7) → cập nhật FMEA</b>. Câu hỏi audit hay gặp: <i>\"Was this failure mode in your FMEA? If not, why not?\"</i>",
@@ -6712,10 +6712,10 @@ const LESSONS = [
 {
 "q": "Giữa dòng #2 và #4, kiểu lỗi nào cần xử lý ngay vì mức nghiêm trọng về an toàn?",
 "o": [
-"Không dòng nào",
+"Không dòng nào, vì RPN đều chưa vượt ngưỡng",
 "Cả #2 (S10, nguy cơ cháy) và #4 (S9, nguy cơ điện giật)",
-"Chỉ dòng #4",
-"Chỉ dòng #2"
+"Chỉ dòng #4 (S9, nguy cơ điện giật)",
+"Chỉ dòng #2 (S10, nguy cơ cháy)"
 ],
 "a": 1,
 "e": "Severity 9–10 = an toàn/pháp lý. Cả hai cần đánh giá kiểm soát hiện có và hành động. #4 có RPN = 9 × 3 × 6 = 162, D6 cho thấy kiểm soát phát hiện yếu.",
@@ -6730,9 +6730,9 @@ const LESSONS = [
 "q": "Với dòng #4 (dây điện bị kẹp, nguyên nhân: đi dây không có dẫn hướng), hành động nào mạnh nhất?",
 "o": [
 "Thêm kẹp/dẫn hướng dây cố định trong thiết kế hoặc đồ gá để dây chỉ có thể đi đúng (poka-yoke), cộng với kiểm tra cao áp (hi-pot) 100%",
-"Thêm bước kiểm tra ngoại quan ở cuối chuyền",
-"Nhắc công nhân đi dây cẩn thận",
-"Hạ mức nghiêm trọng xuống 5"
+"Thêm bước kiểm tra ngoại quan dây điện ở cuối chuyền do nhân viên QC có kinh nghiệm thực hiện",
+"Nhắc công nhân đi dây cẩn thận hơn và dán hình hướng dẫn đi dây ở mỗi vị trí làm việc trên chuyền",
+"Hạ mức nghiêm trọng xuống 5 vì lỗi hiếm khi xảy ra, để dồn nguồn lực cho dòng #2"
 ],
 "a": 0,
 "e": "<b>Poka-yoke</b> giảm Occurrence tận gốc, hi-pot 100% giữ Detection mạnh. Kết hợp phòng ngừa + phát hiện cho đặc tính an toàn.",
@@ -6746,9 +6746,9 @@ const LESSONS = [
 {
 "q": "Dòng #5 (in sai nhãn) có RPN 24. Cách tiếp cận hợp lý là gì?",
 "o": [
-"Khởi động ngay một dự án lớn",
-"Chấm S10 cho chắc",
-"Xoá dòng này",
+"Khởi động ngay một dự án cải tiến lớn với đội riêng để đưa lỗi in nhãn về 0",
+"Chấm lại S10 cho chắc để dòng này được ưu tiên ngang dòng #2",
+"Xoá dòng này khỏi FMEA vì RPN quá thấp để cần quan tâm",
 "Tiếp tục theo dõi; hành động nếu khiếu nại tăng, trong khi dồn nguồn lực vào các dòng ưu tiên cao"
 ],
 "a": 3,
@@ -6764,9 +6764,9 @@ const LESSONS = [
 "q": "Ai nên tham gia một buổi làm FMEA?",
 "o": [
 "Một đội liên phòng ban: thiết kế, kỹ thuật quy trình, sản xuất, chất lượng, và chất lượng nhà cung cấp khi cần",
-"Chỉ Trưởng nhóm Chất lượng",
-"Chỉ khách hàng",
-"Chỉ nhân viên mới"
+"Chỉ Trưởng nhóm Chất lượng, vì đây là tài liệu của phòng chất lượng và chịu trách nhiệm ký duyệt",
+"Chỉ khách hàng, vì họ là người chịu ảnh hưởng của mọi lỗi",
+"Chỉ nhân viên mới, để họ học về sản phẩm"
 ],
 "a": 0,
 "e": "FMEA cần <b>nhiều góc nhìn</b> để không bỏ sót failure mode. Thường mất vài buổi workshop 2–3 giờ.",
@@ -6780,10 +6780,10 @@ const LESSONS = [
 {
 "q": "Khi nào cần cập nhật PFMEA?",
 "o": [
-"Chỉ khi khách hàng yêu cầu",
-"Mỗi 10 năm",
+"Chỉ khi khách hàng yêu cầu hoặc khi chuẩn bị cho kỳ đánh giá của khách hàng",
+"Mỗi 10 năm một lần, hoặc khi ra mắt dòng sản phẩm mới",
 "Mỗi khi quy trình, vật liệu, nhà cung cấp hoặc thiết kế thay đổi, và sau các lỗi ngoài thị trường hoặc sự không phù hợp đáng kể",
-"Không bao giờ sau khi đã duyệt"
+"Không bao giờ sau khi đã duyệt, để giữ nguyên làm hồ sơ gốc cho dự án khi đánh giá"
 ],
 "a": 2,
 "e": "Kích hoạt cập nhật: <b>thay đổi</b> (4M change) và <b>bài học sự cố</b>. Nếu quy trình đổi nhà cung cấp fuse đã kích hoạt cập nhật FMEA, sự cố E3 có thể được ngăn chặn.",
@@ -6797,10 +6797,10 @@ const LESSONS = [
 {
 "q": "Mối quan hệ giữa FMEA và Kế hoạch kiểm soát (Control Plan) là gì?",
 "o": [
-"Control Plan thay thế FMEA",
-"Hai thứ không liên quan",
+"Control Plan thay thế FMEA khi sản phẩm đã vào sản xuất hàng loạt, nên FMEA có thể lưu trữ",
+"Hai tài liệu không liên quan: FMEA do phòng thiết kế giữ, Control Plan do phòng sản xuất tự lập theo kinh nghiệm cho từng công đoạn",
 "FMEA nhận diện rủi ro và biện pháp kiểm soát; Control Plan ghi lại cách các biện pháp đó được thực hiện trong sản xuất (kiểm cái gì, bằng cách nào, tần suất, kế hoạch phản ứng)",
-"FMEA chỉ dành cho nhà cung cấp"
+"FMEA chỉ dành cho nhà cung cấp linh kiện, còn Control Plan dành cho nhà máy lắp ráp"
 ],
 "a": 2,
 "e": "Chuỗi tài liệu chuẩn: <b>Process flow → PFMEA → Control Plan → SOP/WI</b>. FMEA nói \"cần kiểm soát gì\", Control Plan nói \"kiểm soát thế nào trên chuyền\".",
@@ -6814,9 +6814,9 @@ const LESSONS = [
 {
 "q": "Nhận định nào mô tả đúng nhất Mức ưu tiên hành động (Action Priority, AP) trong FMEA theo AIAG–VDA?",
 "o": [
-"Giống hệt RPN",
-"Chỉ dùng cho phần mềm",
-"Bỏ qua mức nghiêm trọng",
+"Giống hệt RPN, chỉ đổi tên gọi: vẫn nhân S × O × D rồi xếp hạng từ cao xuống thấp",
+"Chỉ dùng cho FMEA phần mềm, còn sản xuất phần cứng vẫn bắt buộc dùng RPN",
+"Bỏ qua mức nghiêm trọng, chỉ xét khả năng xảy ra và khả năng phát hiện để chọn hành động",
 "Dùng các bảng ưu tiên mức nghiêm trọng trước, rồi khả năng xảy ra, rồi khả năng phát hiện, để xếp hành động mức Cao/Trung bình/Thấp"
 ],
 "a": 3,
@@ -6831,10 +6831,10 @@ const LESSONS = [
 {
 "q": "Câu nào tóm tắt tốt nhất việc cập nhật FMEA để báo cho khách hàng?",
 "o": [
-"\"Chúng tôi đã cập nhật FMEA.\"",
+"\"Chúng tôi đã cập nhật FMEA sau sự cố E3 và rà soát lại toàn bộ các dòng liên quan đến cầu chì nhiệt. Tài liệu mới đã được ban hành nội bộ và lưu trên hệ thống quản lý tài liệu của nhà máy.\"",
 "\"Chúng tôi đã thêm 'cầu chì nhiệt ngắt sớm' vào PFMEA (S7/O6/D8, RPN 336). Sau khi kiểm soát thay đổi của nhà cung cấp và thử nhiệt độ ngắt tại IQC, dòng này được chấm lại O2/D3 (RPN 42). Các hạng mục an toàn #2 và #4 được xếp ưu tiên Cao với hành động poka-yoke và kiểm tra hi-pot 100%.\"",
-"\"FMEA không hữu ích cho vấn đề này.\"",
-"\"Mọi RPN đều dưới 1.000 nên chúng tôi an toàn.\""
+"\"FMEA không hữu ích cho vấn đề này vì lỗi E3 đến từ nhà cung cấp, nằm ngoài phạm vi kiểm soát của nhà máy. Chúng tôi xử lý bằng 8D và báo cáo khắc phục của nhà cung cấp B là đủ.\"",
+"\"Mọi RPN trong PFMEA hiện đều dưới 1.000, tức là thấp hơn mức tối đa của thang điểm, nên quá trình của chúng tôi được đánh giá là an toàn và không cần thêm hành động nào. Chúng tôi sẽ tiếp tục theo dõi như thường lệ.\""
 ],
 "a": 1,
 "e": "Báo cáo FMEA chuẩn: <b>failure mode mới → rating trước → hành động → rating sau → các mục an toàn</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>We added 'thermal fuse trips early' to the PFMEA (S7/O6/D8, RPN 336). After supplier change control and IQC trip testing, it is re-rated O2/D3 (RPN 42). Safety items #2 and #4 are rated High priority with poka-yoke and 100% hi-pot actions.</i></span>",
@@ -6849,9 +6849,9 @@ const LESSONS = [
 "q": "Tổng kết Mô-đun 3: trình tự nào thể hiện đúng nhất việc phân tích nguyên nhân gốc rễ (RCA) và phòng ngừa rủi ro?",
 "o": [
 "Xác định vấn đề và khoanh vùng (8D D1–D3) → Pareto để xếp ưu tiên → Xương cá + 5 Whys để tìm và kiểm chứng nguyên nhân gốc → hành động khắc phục/phòng ngừa → cập nhật FMEA và Control Plan để ngăn tái diễn",
-"Đổ lỗi → sửa → quên",
-"Chỉ làm FMEA, không bao giờ phân tích lỗi",
-"Chỉ dùng Pareto"
+"Đổ lỗi cho người hoặc nhà cung cấp liên quan → sửa nhanh sản phẩm lỗi → đóng hồ sơ → quên đi cho đến khi lỗi quay lại ở lô sau",
+"Chỉ làm FMEA thật kỹ một lần khi phát triển sản phẩm, không bao giờ phân tích lỗi thực tế ngoài thị trường",
+"Chỉ dùng Pareto để xếp hạng lỗi mỗi tháng rồi giao cho từng bộ phận tự xử lý lỗi lớn nhất của mình"
 ],
 "a": 0,
 "e": "Đây là \"bộ máy học hỏi\" của tổ chức. Mô-đun 4 sẽ đo lường hiệu quả dự án bằng KPI/SLA, quản lý CAPA và lập Action Plan 5W1H với vai trò RACI.",
@@ -6898,7 +6898,7 @@ const LESSONS = [
 {
 "q": "(Ôn bài) RPN được tính bằng:",
 "o": [
-"S + O + D",
+"S + O + D (cộng ba điểm)",
 "O × D",
 "S × O",
 "S × O × D"
@@ -6915,9 +6915,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) So sánh dòng S10, O2, D4 (RPN 80) với dòng S4, O5, D5 (RPN 100):",
 "o": [
-"Không dòng nào cần hành động",
-"Chỉ RPN là quan trọng",
-"Cả hai đều ưu tiên thấp",
+"Không dòng nào cần hành động ngay lúc này",
+"Chỉ RPN là quan trọng, nên làm dòng 100 trước",
+"Cả hai đều ưu tiên thấp vì RPN dưới 120",
 "Dòng S10 cần ưu tiên cao vì mức nghiêm trọng"
 ],
 "a": 3,
@@ -6949,10 +6949,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Điểm phát hiện (Detection) bằng 10 nghĩa là:",
 "o": [
-"Luôn phát hiện được",
-"Có 10 người kiểm tra",
+"Luôn phát hiện được bằng kiểm tra hiện tại",
+"Có 10 người kiểm tra ở các công đoạn",
 "Gần như không thể phát hiện với các biện pháp kiểm soát hiện tại",
-"Không cần phát hiện"
+"Không cần phát hiện vì lỗi không nghiêm trọng"
 ],
 "a": 2,
 "e": "D10 = gần như không phát hiện được.",
@@ -6966,9 +6966,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Sau một lỗi ngoài thị trường, FMEA cần được:",
 "o": [
-"Chỉ đưa cho đánh giá viên xem",
-"Giữ nguyên",
-"Xoá đi",
+"Chỉ đưa cho đánh giá viên xem khi được hỏi trong kỳ đánh giá",
+"Giữ nguyên vì đã được phê duyệt",
+"Xoá đi và lập lại từ đầu",
 "Cập nhật thêm kiểu lỗi mới và bài học kinh nghiệm"
 ],
 "a": 3,
@@ -7002,9 +7002,9 @@ const LESSONS = [
 {
 "q": "Chỉ số nào là chỉ báo sớm (leading indicator) cho khiếu nại trong tương lai?",
 "o": [
-"Số khiếu nại của khách hàng trên 10.000 sản phẩm",
-"Chi phí bảo hành",
-"Doanh thu tháng trước",
+"Số khiếu nại của khách hàng trên 10.000 sản phẩm đã giao trong tháng",
+"Chi phí bảo hành của quý trước theo từng dòng sản phẩm",
+"Doanh thu tháng trước so với kế hoạch kinh doanh",
 "% nhà cung cấp mới được đánh giá trước đơn hàng đầu tiên"
 ],
 "a": 3,
@@ -7019,10 +7019,10 @@ const LESSONS = [
 {
 "q": "Nhìn giai đoạn tháng 9–11, các KPI sớm (leading KPI) đang có xu hướng thế nào?",
 "o": [
-"Tất cả đều cải thiện",
-"Chúng không liên quan",
+"Tất cả đều cải thiện: tỷ lệ đào tạo, FAI lần đầu và đánh giá nhà cung cấp đều tăng đều qua từng tháng, nên chưa có gì đáng lo",
+"Chúng không liên quan đến chất lượng, vì KPI sớm chỉ đo hoạt động nội bộ chứ không đo kết quả mà khách hàng nhận được",
 "Tỷ lệ đào tạo và tỷ lệ đạt FAI lần đầu đang giảm, và tỷ lệ đánh giá nhà cung cấp thấp xa so với mục tiêu, báo hiệu rủi ro chất lượng sắp tới",
-"Chúng khớp chính xác với số khiếu nại"
+"Chúng khớp chính xác với số khiếu nại cùng tháng, nên chỉ cần theo dõi một trong hai loại là đủ"
 ],
 "a": 2,
 "e": "Leading KPIs xấu đi từ tháng 9 → lagging KPIs (complaints, warranty) tăng sau đó. Đây là bằng chứng cho Management thấy <b>nên quản lý từ leading</b> để phòng ngừa.",
@@ -7036,10 +7036,10 @@ const LESSONS = [
 {
 "q": "Tỷ lệ giao hàng đúng hạn (OTD) đi từ 97% → 94% → 96%. Cách hiểu hợp lý nhất là gì?",
 "o": [
-"Giao hàng đang khủng hoảng",
-"OTD hoàn hảo",
+"Giao hàng đang khủng hoảng, cần họp khẩn và thay đổi ngay quy trình lập kế hoạch sản xuất",
+"OTD hoàn hảo, vì trung bình 3 tháng vẫn trên 95%",
 "Tháng 10 không đạt mục tiêu, tháng 11 đã hồi phục; nên theo dõi xu hướng thay vì phản ứng với một tháng đơn lẻ",
-"Nên hạ mục tiêu xuống 90%"
+"Mục tiêu quá cao, nên hạ xuống 90% cho sát với thực tế"
 ],
 "a": 2,
 "e": "Đọc <b>xu hướng + so target</b>. Một tháng trượt rồi phục hồi: ghi nhận nguyên nhân tháng 10, tiếp tục theo dõi, không phản ứng quá mức.",
@@ -7053,10 +7053,10 @@ const LESSONS = [
 {
 "q": "Số khiếu nại trên 10.000 sản phẩm tăng từ 6,1 lên 9,0. Mức tăng tương đối là bao nhiêu?",
 "o": [
-"2,9%",
+"Khoảng 2,9%",
 "Khoảng 48%",
-"32%",
-"148%"
+"Khoảng 32%",
+"Khoảng 148%"
 ],
 "a": 1,
 "e": "(9,0 − 6,1) ÷ 6,1 = 2,9 ÷ 6,1 ≈ <b>48%</b>.",
@@ -7070,10 +7070,10 @@ const LESSONS = [
 {
 "q": "Vì sao định nghĩa KPI cần có công thức, nguồn dữ liệu, tần suất và người phụ trách?",
 "o": [
-"Để dashboard trông phức tạp hơn",
+"Để dashboard trông chuyên nghiệp và đầy đủ thông tin hơn khi trình bày",
 "Để mọi người tính theo cùng một cách, tin vào con số, và biết ai chịu trách nhiệm",
-"Vì ISO yêu cầu đủ 4 trường",
-"Chỉ dành cho đánh giá viên bên ngoài"
+"Vì ISO 9001 yêu cầu mỗi KPI phải có đủ đúng 4 trường thông tin này",
+"Chỉ để phục vụ đánh giá viên bên ngoài khi họ kiểm tra hệ thống KPI"
 ],
 "a": 1,
 "e": "Hai phòng ban tính \"complaint rate\" theo hai cách khác nhau → tranh cãi số liệu thay vì giải quyết vấn đề. <b>KPI definition sheet</b> là bước bắt buộc của dự án đo lường.",
@@ -7087,10 +7087,10 @@ const LESSONS = [
 {
 "q": "Một quản lý đặt KPI \"Số phiếu NCR được mở\" với mục tiêu \"càng thấp càng tốt\". Rủi ro là gì?",
 "o": [
-"Phiếu NCR sẽ trở nên quá chi tiết",
-"Không có, ít NCR luôn nghĩa là chất lượng tốt hơn",
+"Phiếu NCR sẽ trở nên quá chi tiết và tốn thời gian của đội chất lượng",
+"Không có rủi ro, vì ít NCR hơn luôn nghĩa là chất lượng tốt hơn và quá trình ổn định hơn",
 "Nhân viên có thể ngừng báo cáo sự không phù hợp để con số trông đẹp (định luật Goodhart)",
-"Đánh giá viên không thích NCR"
+"Đánh giá viên không thích thấy nhiều NCR, nên dễ bị đánh giá thấp"
 ],
 "a": 2,
 "e": "<b>Goodhart's law</b>: KPI sai khuyến khích hành vi sai. Thay bằng KPI kết quả thật (lỗi tới khách) và KPI quá trình (% NCR đóng đúng hạn).",
@@ -7104,10 +7104,10 @@ const LESSONS = [
 {
 "q": "Cặp KPI nào cân bằng để tránh tối ưu cục bộ?",
 "o": [
-"Chỉ OTD",
+"Chỉ OTD, vì giao đúng hạn là cam kết quan trọng nhất với khách",
 "Giao hàng đúng hạn (OTD) đi cùng chất lượng xuất xưởng (ví dụ tỷ lệ lô bị loại ở OQC)",
-"Chỉ tỷ lệ đạt ngay lần đầu (First Pass Yield)",
-"Số cuộc họp và số email"
+"Chỉ tỷ lệ đạt ngay lần đầu (First Pass Yield) của từng chuyền",
+"Số cuộc họp chất lượng và số email trao đổi với khách hàng"
 ],
 "a": 1,
 "e": "KPI <b>cân bằng</b> giữa tốc độ và chất lượng. Nếu chỉ thưởng OTD, chuyền có thể bỏ qua kiểm tra để kịp giao.",
@@ -7121,9 +7121,9 @@ const LESSONS = [
 {
 "q": "Tổng giám đốc muốn một dashboard có 45 KPI. Lời khuyên của bạn là gì?",
 "o": [
-"Đồng ý, càng nhiều dữ liệu càng tốt",
-"Không dùng dashboard",
-"Chỉ hiển thị một KPI",
+"Đồng ý, càng nhiều KPI càng tốt để không bỏ sót vấn đề nào, chỉ cần sắp xếp theo phòng ban",
+"Không dùng dashboard, gửi báo cáo Excel chi tiết mỗi tuần thay thế",
+"Chỉ hiển thị một KPI tổng hợp duy nhất để lãnh đạo dễ nhớ",
 "Giữ 5–8 KPI chính ở cấp quản lý, các chỉ số hỗ trợ để xem chi tiết khi cần (drill-down)"
 ],
 "a": 3,
@@ -7138,10 +7138,10 @@ const LESSONS = [
 {
 "q": "Đâu là một KPI được định nghĩa tốt?",
 "o": [
-"\"Sớm cải thiện chất lượng\"",
-"\"Ít vấn đề hơn\"",
+"\"Sớm cải thiện chất lượng sản phẩm và dịch vụ hậu mãi, giảm khiếu nại của khách hàng xuống mức thấp nhất có thể trong năm tới; người phụ trách: phòng Chất lượng cùng các bộ phận liên quan.\"",
+"\"Ít vấn đề hơn so với năm ngoái ở tất cả các dòng sản phẩm, được theo dõi thường xuyên bởi các trưởng bộ phận và báo cáo khi có thay đổi lớn.\"",
 "\"Số khiếu nại của khách hàng trên 10.000 sản phẩm đã giao, theo tháng, lấy từ CRM; mức nền 9,0, mục tiêu ≤ 5,0 vào cuối quý 2; người phụ trách: Trưởng nhóm Chất lượng\"",
-"\"Khách hàng vui vẻ\""
+"\"Khách hàng vui vẻ và hài lòng hơn sau mỗi lần mua hàng hoặc bảo hành, thể hiện qua phản hồi tích cực trên các kênh bán hàng và mạng xã hội.\""
 ],
 "a": 2,
 "e": "Đủ thành phần: <b>công thức, chuẩn hoá theo sản lượng, tần suất, nguồn, baseline, target, deadline, owner</b>.",
@@ -7155,10 +7155,10 @@ const LESSONS = [
 {
 "q": "Vì sao quy đổi khiếu nại \"trên 10.000 sản phẩm\" thay vì dùng số đếm thô?",
 "o": [
-"Để con số nhỏ hơn",
-"Khách hàng thích số lớn",
+"Để con số nhỏ hơn, dễ đọc hơn trên dashboard",
+"Vì khách hàng thích nhìn thấy số lớn và chi tiết theo từng ngày giao hàng",
 "Số đếm thô tăng theo sản lượng; tỷ lệ giúp so sánh công bằng giữa các tháng có lượng giao hàng khác nhau",
-"Để che giấu vấn đề"
+"Để che giấu bớt các tháng có nhiều khiếu nại"
 ],
 "a": 2,
 "e": "Tháng bán gấp đôi thì khiếu nại tuyệt đối tăng dù chất lượng không đổi. <b>Normalization</b> là kỹ năng cơ bản khi thiết kế KPI.",
@@ -7172,10 +7172,10 @@ const LESSONS = [
 {
 "q": "Trong cây KPI về Chi phí chất lượng kém (COPQ), khoản nào là chi phí sai hỏng bên ngoài?",
 "o": [
-"Phế phẩm tại chuyền",
+"Phế phẩm và làm lại tại chuyền do lỗi nội bộ",
 "Sửa chữa bảo hành và hàng khách trả về",
-"Chi phí hiệu chuẩn",
-"Chi phí đào tạo"
+"Chi phí hiệu chuẩn thiết bị đo",
+"Chi phí đào tạo công nhân mới"
 ],
 "a": 1,
 "e": "<b>External failure</b> = chi phí khi lỗi tới khách: bảo hành, đổi trả, recall, mất uy tín. Thường đắt nhất.",
@@ -7208,7 +7208,7 @@ const LESSONS = [
 "o": [
 "Xanh ≤ 5,0; Vàng 5,1–6,0; Đỏ &gt; 6,0",
 "Xanh nếu quản lý thấy ổn",
-"Đỏ mỗi khi có bất kỳ khiếu nại nào",
+"Đỏ mỗi khi có bất kỳ khiếu nại nào trong tháng đó",
 "Mỗi tháng chọn màu ngẫu nhiên"
 ],
 "a": 0,
@@ -7223,10 +7223,10 @@ const LESSONS = [
 {
 "q": "Tỷ lệ tuân thủ đào tạo giảm còn 85%. Hành động tốt nhất dựa trên KPI sớm là gì?",
 "o": [
-"Chờ khiếu nại tăng thêm",
-"Bỏ KPI này khỏi dashboard",
+"Chờ xem khiếu nại có tăng thêm không rồi mới quyết định hành động",
+"Bỏ KPI này khỏi dashboard vì nó không ảnh hưởng trực tiếp đến khách hàng và chỉ giữ các chỉ số trễ",
 "Tìm hiểu lý do (người mới, SOP sửa đổi mà chưa đào tạo), lập kế hoạch khôi phục có người phụ trách, và theo dõi hằng tuần cho đến khi về lại 100%",
-"Đổi mục tiêu thành 85%"
+"Đổi mục tiêu thành 85% cho khớp với thực tế hiện tại của nhà máy"
 ],
 "a": 2,
 "e": "Giá trị của leading KPI là <b>hành động sớm</b>. Theo dõi hằng tuần giúp phản ứng nhanh hơn chu kỳ tháng.",
@@ -7240,10 +7240,10 @@ const LESSONS = [
 {
 "q": "Câu nào trình bày dashboard cho ban lãnh đạo tốt nhất?",
 "o": [
-"\"Chất lượng kém là do nhà máy.\"",
-"\"Có số màu đỏ, có số màu xanh.\"",
+"\"Chất lượng kém là do nhà máy chưa làm tốt khâu sản xuất. Chúng tôi đề nghị nhà máy tăng cường kiểm tra cuối chuyền và báo cáo lại số lỗi mỗi tuần.\"",
+"\"Trên dashboard tháng này có số màu đỏ và có số màu xanh. Các phòng ban có chỉ số đỏ sẽ tự xem xét và báo cáo lại trong cuộc họp tháng sau.\"",
 "\"Các chỉ số trễ đang ở mức đỏ: khiếu nại tăng 48% lên 9,0 trên 10.000 sản phẩm và chi phí bảo hành lên tới 7.240 USD. Các chỉ số sớm giải thích lý do: tỷ lệ đánh giá nhà cung cấp chỉ đạt 60% và đào tạo đạt 85%. Chúng tôi đề xuất kế hoạch khôi phục cho cả hai, xem xét hằng tuần.\"",
-"\"Mọi thứ đều ổn trừ khiếu nại.\""
+"\"Mọi thứ đều ổn trừ số khiếu nại tăng nhẹ. Các chỉ số nội bộ như đào tạo hay FAI chỉ là việc của từng bộ phận nên không cần trình bày ở cấp lãnh đạo. Chúng tôi sẽ theo dõi thêm một tháng.\""
 ],
 "a": 2,
 "e": "Cấu trúc kể chuyện bằng KPI: <b>lagging (chuyện gì xảy ra) → leading (vì sao) → hành động</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Lagging indicators are red: complaints rose 48% to 9.0 per 10k and warranty cost hit 7,240 USD. Leading indicators explain why: supplier qualification is at 60% and training at 85%. We propose recovery plans on both, reviewed weekly.</i></span>",
@@ -7257,10 +7257,10 @@ const LESSONS = [
 {
 "q": "Quan hệ thời gian thường thấy giữa KPI sớm và KPI trễ là gì?",
 "o": [
-"KPI trễ thay đổi trước",
+"KPI trễ thay đổi trước, KPI sớm chạy theo sau",
 "Chỉ báo sớm thay đổi trước; chỉ báo trễ phản ánh kết quả sau đó",
-"Chúng luôn thay đổi cùng lúc",
-"Không có quan hệ gì"
+"Chúng luôn thay đổi cùng lúc trong cùng một tháng",
+"Không có quan hệ gì về thời gian giữa hai loại"
 ],
 "a": 1,
 "e": "Đó là lý do chúng được gọi là \"<b>leading</b>\" (đi trước). Chọn leading KPI tốt cần hiểu <b>chuỗi nhân quả</b> (từ RCA ở Mô-đun 3).",
@@ -7274,10 +7274,10 @@ const LESSONS = [
 {
 "q": "Làm sao kiểm chứng một KPI sớm thật sự dự báo được kết quả trễ?",
 "o": [
-"Cứ coi là có",
+"Cứ coi là có, vì về logic thì KPI sớm luôn dự báo được kết quả trong mọi trường hợp",
 "Phân tích dữ liệu lịch sử để xem thay đổi của KPI sớm có kéo theo thay đổi của KPI trễ hay không",
-"Hỏi khách hàng",
-"Chỉ dùng dữ liệu một tháng"
+"Hỏi khách hàng xem họ có thấy hai chỉ số liên quan không",
+"Chỉ cần so sánh dữ liệu của một tháng gần nhất là đủ"
 ],
 "a": 1,
 "e": "Kiểm tra mối quan hệ bằng dữ liệu lịch sử (ví dụ scatter diagram có độ trễ). Leading KPI không có quan hệ thật chỉ là \"activity tracking\" vô ích.",
@@ -7291,10 +7291,10 @@ const LESSONS = [
 {
 "q": "Đâu là KPI sớm cho dịch vụ sửa chữa bảo hành?",
 "o": [
-"Mức hài lòng trung bình của khách hàng quý trước",
+"Mức hài lòng trung bình của khách hàng quý trước sau khi sửa chữa xong",
 "% trong 10 loại linh kiện thay thế dùng nhiều nhất có sẵn trong kho trung tâm sửa chữa mỗi ngày",
-"Số khiếu nại tháng trước",
-"Tổng chi phí bảo hành năm ngoái"
+"Số khiếu nại về sửa chữa của tháng trước",
+"Tổng chi phí bảo hành năm ngoái của trung tâm"
 ],
 "a": 1,
 "e": "Tồn kho linh kiện hôm nay <b>dự báo</b> thời gian sửa chữa tuần tới (bài SIPOC ở Mô-đun 1). Đây là leading KPI cho SLA dịch vụ ở bài tiếp theo.",
@@ -7309,9 +7309,9 @@ const LESSONS = [
 "q": "Tổng kết: điều gì làm hệ thống KPI của Dự án Lotus hiệu quả?",
 "o": [
 "Một bộ nhỏ, cân bằng gồm KPI trễ và KPI sớm được định nghĩa rõ, có người phụ trách, mục tiêu và được xem xét định kỳ để kích hoạt hành động",
-"Thật nhiều KPI, cập nhật mỗi năm một lần",
-"Chỉ báo cáo KPI trễ cho khách hàng",
-"Chỉ dùng KPI sớm"
+"Thật nhiều KPI ở mọi phòng ban, mọi công đoạn, cập nhật mỗi năm một lần vào kỳ đánh giá để không bỏ sót vấn đề",
+"Chỉ báo cáo KPI trễ cho khách hàng và ban lãnh đạo, vì đó là kết quả cuối cùng mà mọi người quan tâm",
+"Chỉ dùng KPI sớm, vì chúng dự báo được mọi thứ nên không cần đo kết quả cuối cùng nữa"
 ],
 "a": 0,
 "e": "Hệ thống KPI tốt = <b>đo kết quả</b> + <b>quản lý nguyên nhân</b> + <b>chu kỳ review dẫn tới hành động</b>.",
@@ -7354,7 +7354,7 @@ const LESSONS = [
 "q": "(Ôn bài) Chi phí bảo hành là:",
 "o": [
 "OLA",
-"KPI sớm (leading)",
+"KPI sớm (leading indicator)",
 "SLA",
 "KPI trễ (lagging)"
 ],
@@ -7370,7 +7370,7 @@ const LESSONS = [
 {
 "q": "(Ôn bài) % nhà cung cấp được đánh giá trước đơn hàng đầu tiên là:",
 "o": [
-"KPI trễ (lagging)",
+"KPI trễ (lagging indicator)",
 "KPI sớm (leading)",
 "Một khoản phạt",
 "Một khoản chi phí"
@@ -7387,10 +7387,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Định luật Goodhart cảnh báo rằng:",
 "o": [
-"Mục tiêu nên được giữ bí mật",
-"Mọi KPI đều vô dụng",
+"Mục tiêu nên được giữ bí mật với nhân viên",
+"Mọi KPI đều vô dụng nếu không đo hằng ngày và công khai",
 "Khi một thước đo trở thành mục tiêu, người ta có thể \"lách\" để đạt số",
-"KPI phải đo hằng ngày"
+"KPI phải đo hằng ngày thì mới đáng tin cậy và so sánh với đối thủ cùng ngành"
 ],
 "a": 2,
 "e": "KPI sai khuyến khích hành vi sai.",
@@ -7404,10 +7404,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Vì sao quy đổi khiếu nại trên 10.000 sản phẩm?",
 "o": [
-"Để che giấu dữ liệu",
-"Để con số lớn hơn",
+"Để che giấu dữ liệu của các tháng xấu",
+"Để con số lớn hơn, dễ thấy hơn",
 "Để so sánh công bằng giữa các mức sản lượng khác nhau",
-"Vì khách hàng yêu cầu"
+"Vì khách hàng yêu cầu trong hợp đồng"
 ],
 "a": 2,
 "e": "Chuẩn hoá theo sản lượng.",
@@ -7440,10 +7440,10 @@ const LESSONS = [
 {
 "q": "Khác biệt chính giữa SLA và KPI là gì?",
 "o": [
-"Hai thứ giống nhau",
+"Hai thứ giống nhau, chỉ khác cách gọi giữa bộ phận kinh doanh và vận hành",
 "SLA là cam kết theo hợp đồng với khách hàng và có hệ quả kèm theo; KPI là thước đo hiệu suất nội bộ",
-"KPI luôn nằm trong hợp đồng",
-"SLA chỉ dùng nội bộ"
+"KPI luôn nằm trong hợp đồng; SLA là mục tiêu nội bộ không ràng buộc",
+"SLA chỉ dùng nội bộ giữa các phòng ban; KPI dùng để báo cáo khách hàng"
 ],
 "a": 1,
 "e": "Mọi SLA có thể được theo dõi như KPI, nhưng không phải KPI nào cũng là SLA. SLA có <b>tính pháp lý</b> và <b>hậu quả tài chính</b>.",
@@ -7458,9 +7458,9 @@ const LESSONS = [
 "q": "SLA phản hồi sự cố P1 có đạt trong tháng 11 không?",
 "o": [
 "Không, cam kết là 100% trong vòng 4 giờ và có một ticket mất 6 giờ",
-"Có, 18 trên 19 là 95%",
-"Có, vì chỉ có một ticket",
-"Không xác định được"
+"Có, 18 trên 19 ticket là khoảng 95%, đạt mức thông thường",
+"Có, vì chỉ có một ticket trễ nên không tính là vi phạm",
+"Không xác định được vì thiếu dữ liệu thời gian xử lý"
 ],
 "a": 0,
 "e": "Với SLA 100%, <b>một</b> ticket trễ là breach. P1 liên quan an toàn nên càng nghiêm trọng.",
@@ -7474,9 +7474,9 @@ const LESSONS = [
 {
 "q": "Hiệu suất xử lý sửa chữa tiêu chuẩn trước khi trừ các trường hợp loại trừ là bao nhiêu?",
 "o": [
-"95%",
-"112%",
-"34%",
+"Đúng 95%",
+"Khoảng 112%",
+"Khoảng 34%",
 "Khoảng 89,5%"
 ],
 "a": 3,
@@ -7491,9 +7491,9 @@ const LESSONS = [
 {
 "q": "22 ticket trễ thuộc diện loại trừ theo hợp đồng. Hiệu suất sau điều chỉnh là bao nhiêu?",
 "o": [
-"89,5%",
-"98%",
-"100%",
+"Khoảng 89,5%, chưa đạt so với cam kết",
+"Khoảng 98%, đạt",
+"100%, đạt tuyệt đối",
 "Khoảng 94,9%, vẫn dưới 95%"
 ],
 "a": 3,
@@ -7525,10 +7525,10 @@ const LESSONS = [
 {
 "q": "Vấn đề nội bộ nào là nguyên nhân chính gây vi phạm SLA xử lý sửa chữa?",
 "o": [
-"Tỷ lệ giải quyết ngay lần đầu (FCR) của tổng đài",
+"Tỷ lệ giải quyết ngay lần đầu (FCR) của tổng đài thấp",
 "OLA của kho: linh kiện giao mất 3,5 ngày so với cam kết 1 ngày",
-"Khiếu nại của khách hàng",
-"Thời gian phản hồi P1"
+"Khách hàng khiếu nại quá nhiều trong tháng",
+"Thời gian phản hồi sự cố P1 quá chậm"
 ],
 "a": 1,
 "e": "Không đạt <b>OLA</b> nội bộ (kho → kỹ thuật) làm vỡ <b>SLA</b> bên ngoài. Đây là lý do OLA phải được thiết kế để \"nâng đỡ\" SLA.",
@@ -7542,10 +7542,10 @@ const LESSONS = [
 {
 "q": "OLA là gì?",
 "o": [
-"Thoả thuận với khách hàng cuối",
-"Một quy định của nhà nước",
+"Thoả thuận dịch vụ với khách hàng cuối, có điều khoản bồi hoàn",
+"Một quy định của nhà nước về chất lượng dịch vụ bảo hành",
 "Thoả thuận nội bộ giữa các phòng ban nhằm hỗ trợ đáp ứng SLA với bên ngoài",
-"Một loại đánh giá (audit)"
+"Một loại đánh giá (audit) định kỳ của khách hàng"
 ],
 "a": 2,
 "e": "<b>OLA</b> biến SLA thành cam kết nội bộ cho từng bộ phận. Ví dụ: SLA 7 ngày = tiếp nhận 0,5 + chẩn đoán 1 + linh kiện 1 + sửa &amp; test 1 + trả hàng 2 + đệm 1,5.",
@@ -7559,10 +7559,10 @@ const LESSONS = [
 {
 "q": "Vì sao mục tiêu nội bộ (SLO) nên chặt hơn SLA (ví dụ 97% so với 95%)?",
 "o": [
-"Để phạt nhân viên",
+"Để có cơ sở phạt nhân viên khi không đạt mục tiêu hoặc cắt thưởng",
 "Để tạo vùng đệm, tránh việc biến động bình thường dẫn tới vi phạm hợp đồng",
-"Vì khách hàng yêu cầu",
-"Nó nên lỏng hơn"
+"Vì khách hàng yêu cầu trong hợp đồng dịch vụ",
+"Ngược lại, SLO nên lỏng hơn SLA để đội đỡ áp lực"
 ],
 "a": 1,
 "e": "<b>SLO</b> là \"vạch cảnh báo\" bên trong. Khi SLI rơi dưới SLO, đội có thời gian phản ứng trước khi chạm SLA.",
@@ -7576,10 +7576,10 @@ const LESSONS = [
 {
 "q": "Đâu là chỉ báo sớm cho SLA xử lý sửa chữa?",
 "o": [
-"Tổng tiền bồi hoàn đã trả trong năm",
-"Kết quả SLA tháng trước",
+"Tổng tiền bồi hoàn đã trả cho khách trong năm",
+"Kết quả SLA xử lý sửa chữa của tháng trước",
 "Số ticket đang mở quá 5 ngày (độ tồn đọng) tính đến hôm nay",
-"Điểm hài lòng của khách hàng quý trước"
+"Điểm hài lòng của khách hàng trong quý trước"
 ],
 "a": 2,
 "e": "<b>Ticket aging</b> cho biết ticket nào sắp vi phạm để ưu tiên xử lý. Đây là cách quản lý SLA chủ động.",
@@ -7593,10 +7593,10 @@ const LESSONS = [
 {
 "q": "Quy tắc báo lên cấp trên (escalation) nào hữu ích nhất?",
 "o": [
-"Báo lên cấp trên sau khi SLA đã bị vi phạm",
+"Báo lên trưởng nhóm và quản lý dịch vụ sau khi SLA đã bị vi phạm, kèm báo cáo nguyên nhân",
 "Báo trưởng nhóm khi đã hết 75% thời gian SLA mà chưa xử lý xong, và báo quản lý dịch vụ khi hết 90%",
-"Không bao giờ báo lên cấp trên",
-"Báo lên cấp trên mọi ticket ngay lập tức"
+"Không bao giờ báo lên cấp trên, để mỗi kỹ thuật viên tự chịu trách nhiệm ticket của mình",
+"Báo lên cấp trên mọi ticket ngay lập tức khi vừa nhận, để quản lý nắm được toàn bộ"
 ],
 "a": 1,
 "e": "<b>Time-based escalation</b> trước khi vi phạm cho phép can thiệp kịp thời: ưu tiên linh kiện, điều thêm người.",
@@ -7611,9 +7611,9 @@ const LESSONS = [
 "q": "Ticket P1 mất 6 giờ. Ngoài việc trả tiền bồi hoàn, cần làm gì thêm?",
 "o": [
 "Phân tích nguyên nhân gốc (vì sao mất 6 giờ?), thực hiện hành động khắc phục, rồi báo cáo cho khách hàng",
-"Không cần gì, trả tiền là xong",
-"Xoá ticket",
-"Phân loại lại thành P2 sau khi đã xảy ra"
+"Không cần làm gì thêm, vì trả tiền bồi hoàn đúng hợp đồng là đã hoàn thành nghĩa vụ với khách",
+"Xoá ticket đó khỏi hệ thống để không ảnh hưởng đến kết quả SLA tháng này",
+"Phân loại lại ticket đó thành P2 sau khi đã xảy ra, vì sự cố thực tế không nghiêm trọng"
 ],
 "a": 0,
 "e": "Mỗi vi phạm SLA nghiêm trọng là một <b>nonconformity</b> → RCA → CAPA (bài tiếp theo). Client đánh giá cao nhà cung cấp tự phân tích và minh bạch.",
@@ -7628,9 +7628,9 @@ const LESSONS = [
 "q": "Đội đề xuất phân loại lại một số ticket P1 thành P2 để tránh vi phạm. Vấn đề là gì?",
 "o": [
 "Đó là \"lách\" chỉ số, che giấu rủi ro an toàn và làm mất lòng tin của khách hàng; việc phân loại phải theo tiêu chí đã thống nhất",
-"Không sao, số liệu sẽ đẹp hơn",
-"P2 lúc nào cũng tốt hơn",
-"Khách hàng sẽ không nhận ra"
+"Không sao cả, số liệu SLA sẽ đẹp hơn và khách hàng cũng không bị ảnh hưởng gì nhiều, vì P1 và P2 đều được xử lý",
+"Không có vấn đề, vì P2 lúc nào cũng là cách phân loại an toàn hơn cho đội",
+"Không có vấn đề lớn, vì khách hàng sẽ không nhận ra sự khác biệt"
 ],
 "a": 0,
 "e": "Đây là ví dụ <b>Goodhart's law</b> trong SLA. Phân loại ưu tiên phải theo <b>tiêu chí định nghĩa sẵn</b> và có kiểm tra (audit) định kỳ.",
@@ -7644,10 +7644,10 @@ const LESSONS = [
 {
 "q": "Định nghĩa SLA nào chính xác nhất?",
 "o": [
-"\"Sửa chữa sẽ được thực hiện nhanh chóng.\"",
-"\"Chúng tôi sẽ cố gắng hết sức.\"",
+"\"Sửa chữa sẽ được thực hiện nhanh chóng, chuyên nghiệp và đúng quy trình của hãng, bảo đảm khách hàng hài lòng sau mỗi lần bảo hành.\"",
+"\"Chúng tôi sẽ cố gắng hết sức để xử lý mọi yêu cầu sửa chữa trong thời gian sớm nhất, ưu tiên các trường hợp khẩn cấp.\"",
 "\"95% ticket sửa chữa tiêu chuẩn được xử lý xong trong 7 ngày làm việc kể từ khi nhận đủ hồ sơ bảo hành, đo theo tháng; các trường hợp loại trừ theo Phụ lục B.\"",
-"\"Sửa trong vòng một tuần.\""
+"\"Mọi ticket sửa chữa sẽ được xử lý xong trong vòng một tuần, trừ các trường hợp đặc biệt do hai bên thống nhất.\""
 ],
 "a": 2,
 "e": "SLA rõ ràng cần: <b>phạm vi, ngưỡng %, thời gian, điểm bắt đầu/kết thúc, chu kỳ đo, exclusions</b>. Thiếu \"điểm bắt đầu\" là nguyên nhân tranh chấp phổ biến nhất.",
@@ -7662,9 +7662,9 @@ const LESSONS = [
 "q": "Tỷ lệ giải quyết ngay lần đầu (FCR) đo điều gì?",
 "o": [
 "Tỷ lệ yêu cầu được giải quyết ngay trong lần liên hệ đầu tiên, không cần liên hệ lại",
-"Tốc độ gửi phản hồi đầu tiên",
-"Số lần liên hệ mỗi ngày",
-"Mức hài lòng của khách hàng"
+"Tốc độ gửi phản hồi đầu tiên cho khách sau khi nhận yêu cầu",
+"Số lần khách liên hệ tổng đài trung bình mỗi ngày",
+"Mức hài lòng của khách hàng sau lần liên hệ đầu tiên"
 ],
 "a": 0,
 "e": "FCR cao giảm tải cho kỹ thuật và tăng hài lòng. 74% nghĩa là 3/4 cuộc gọi được giải quyết ngay.",
@@ -7678,10 +7678,10 @@ const LESSONS = [
 {
 "q": "Khách hàng muốn siết SLA xử lý xuống 5 ngày. Bạn nên làm gì trước khi đồng ý?",
 "o": [
-"Đồng ý ngay",
+"Đồng ý ngay để giữ quan hệ tốt, rồi nội bộ tự tìm cách đáp ứng",
 "Phân tích năng lực: hiệu suất hiện tại, thời gian OLA và nguồn lực cần có; đề xuất một SLA khả thi kèm điều kiện hoặc tác động về giá nếu có",
-"Từ chối mà không phân tích",
-"Đồng ý rồi cầu may"
+"Từ chối mà không cần phân tích, vì 7 ngày đã là mức tốt nhất có thể và đội đang quá tải",
+"Đồng ý rồi cầu may, nếu vi phạm thì trả tiền bồi hoàn"
 ],
 "a": 1,
 "e": "Chỉ cam kết những gì quá trình <b>có năng lực</b> đạt được (tương tự Cpk ở Mô-đun 2). Đề xuất có điều kiện: ví dụ 5 ngày khi kho đạt OLA 1 ngày, triển khai từ quý sau.",
@@ -7695,9 +7695,9 @@ const LESSONS = [
 {
 "q": "Cấu trúc báo cáo nào tốt nhất cho buổi rà soát SLA hằng tháng với khách hàng?",
 "o": [
-"Chỉ tiền bồi hoàn dịch vụ",
-"Chỉ các kết quả màu xanh",
-"Danh sách toàn bộ ticket",
+"Chỉ tổng tiền bồi hoàn dịch vụ đã trả trong tháng và dự kiến cho tháng tới",
+"Chỉ các kết quả màu xanh, để buổi rà soát tập trung vào điểm mạnh và giữ quan hệ tốt với khách hàng",
+"Danh sách toàn bộ ticket trong tháng kèm thời gian xử lý của từng ticket để khách tự xem",
 "Kết quả từng SLA so với mục tiêu, các vi phạm kèm nguyên nhân gốc và hành động, xu hướng 3–6 tháng, và rủi ro cho tháng tới"
 ],
 "a": 3,
@@ -7712,10 +7712,10 @@ const LESSONS = [
 {
 "q": "Câu nào báo cáo tốt nhất tình trạng SLA tháng 11?",
 "o": [
-"\"Chúng tôi có vài lần chậm trễ.\"",
-"\"Vấn đề nằm ở kho, không phải ở chúng tôi.\"",
+"\"Trong tháng 11 chúng tôi có vài lần chậm trễ nhỏ ở cả phản hồi P1 lẫn sửa chữa tiêu chuẩn, nhưng nhìn chung dịch vụ vẫn ổn định. Đội đang cố gắng cải thiện trong tháng 12.\"",
+"\"Hai SLA bị vi phạm trong tháng 11, nhưng nguyên nhân nằm ở kho linh kiện giao chậm, không phải ở đội dịch vụ của chúng tôi. Chúng tôi đã yêu cầu kho cải thiện thời gian giao. Mong quý khách thông cảm vì đây là yếu tố ngoài tầm kiểm soát của đội.\"",
 "\"Hai SLA bị vi phạm trong tháng 11: phản hồi P1 (18/19 trong 4 giờ) và sửa chữa tiêu chuẩn (94,97% sau loại trừ so với 95%). Nguyên nhân là thời gian giao linh kiện 3,5 ngày so với OLA nội bộ 1 ngày. Áp dụng bồi hoàn dịch vụ 2.000 USD; CAPA về tồn kho đệm linh kiện đang được triển khai.\"",
-"\"Về cơ bản mọi SLA đều đạt.\""
+"\"Về cơ bản mọi SLA đều đạt trong tháng 11: phản hồi P1 đạt 95% và sửa chữa tiêu chuẩn đạt gần 95%. Chỉ có một vài ticket lẻ bị trễ do yếu tố khách quan.\""
 ],
 "a": 2,
 "e": "Minh bạch, số liệu chính xác, chỉ ra nguyên nhân và hành động. Nhận trách nhiệm thay vì đổ cho bộ phận nội bộ. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Two SLAs were breached in November: P1 response (18/19 within 4h) and standard repair (94.97% after exclusions vs 95%). The driver is parts lead time of 3.5 days vs a 1-day internal OLA. Service credit of 2,000 USD applies; a parts-buffer CAPA is in progress.</i></span>",
@@ -7729,9 +7729,9 @@ const LESSONS = [
 {
 "q": "Hành động nào xử lý tốt nhất nguyên nhân gốc của vi phạm SLA sửa chữa?",
 "o": [
-"Tuyển thêm nhân viên tổng đài",
-"Đơn phương kéo SLA lên 14 ngày",
-"Tháng nào cũng trả tiền bồi hoàn",
+"Tuyển thêm nhân viên tổng đài để tiếp nhận và phân loại ticket nhanh hơn ngay từ đầu",
+"Đơn phương kéo SLA lên 14 ngày cho phù hợp với thời gian giao linh kiện thực tế",
+"Tháng nào cũng trả tiền bồi hoàn đầy đủ và đúng hạn để giữ uy tín với khách hàng",
 "Lập tồn kho đệm cho các linh kiện thay thế xoay vòng nhanh nhất và biến OLA 1 ngày của kho thành KPI được theo dõi"
 ],
 "a": 3,
@@ -7747,9 +7747,9 @@ const LESSONS = [
 "q": "Vì sao các trường hợp loại trừ được định nghĩa rõ lại quan trọng trong SLA?",
 "o": [
 "Để loại trừ công bằng các trường hợp ngoài tầm kiểm soát của bên cung cấp và tránh tranh chấp",
-"Để tránh mọi khoản phạt",
-"Để hợp đồng dài hơn",
-"Không được phép có loại trừ"
+"Để tránh được mọi khoản phạt khi không đạt cam kết dù nguyên nhân do bên mình",
+"Để hợp đồng dài và đầy đủ điều khoản hơn",
+"Không quan trọng, vì SLA không được phép có loại trừ"
 ],
 "a": 0,
 "e": "Exclusion rõ ràng (khách gửi thiếu thông tin, bất khả kháng) giúp đo <b>công bằng</b>. Nhưng phải có bằng chứng cho từng trường hợp loại trừ.",
@@ -7763,9 +7763,9 @@ const LESSONS = [
 {
 "q": "Tổng kết: điều gì giúp quản lý SLA chủ động thay vì bị động?",
 "o": [
-"Đếm số vi phạm vào cuối tháng",
-"Tránh bàn về SLA với khách hàng",
-"Trả tiền bồi hoàn đúng hạn",
+"Đếm số vi phạm vào cuối tháng rồi phân tích nguyên nhân cho từng ticket trễ để báo cáo khách hàng",
+"Tránh bàn về SLA với khách hàng trừ khi họ hỏi trực tiếp",
+"Trả tiền bồi hoàn đúng hạn mỗi khi có vi phạm để giữ uy tín",
 "SLO nội bộ có vùng đệm, OLA hỗ trợ SLA, chỉ báo sớm như độ tồn đọng ticket, và báo lên cấp trên theo mốc thời gian trước khi vi phạm"
 ],
 "a": 3,
@@ -7809,9 +7809,9 @@ const LESSONS = [
 "q": "(Ôn bài) SLA là:",
 "o": [
 "Cam kết dịch vụ theo hợp đồng với khách hàng, có hệ quả kèm theo",
-"Chỉ là một KPI nội bộ",
-"Thoả thuận nội bộ giữa các phòng ban",
-"Một loại đánh giá (audit)"
+"Chỉ là một KPI nội bộ để đo hiệu suất đội dịch vụ",
+"Thoả thuận nội bộ giữa các phòng ban trong công ty",
+"Một loại đánh giá (audit) định kỳ của khách hàng"
 ],
 "a": 0,
 "e": "<b>SLA</b> = cam kết với khách.",
@@ -7827,7 +7827,7 @@ const LESSONS = [
 "o": [
 "OLA",
 "SLO",
-"SLI",
+"SLI (chỉ số đo dịch vụ)",
 "NCR"
 ],
 "a": 0,
@@ -7842,10 +7842,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Mục tiêu nội bộ (SLO) nên:",
 "o": [
-"Lỏng hơn SLA",
-"Bằng 0",
+"Lỏng hơn SLA cho đỡ áp lực",
+"Bằng 0, không cần đặt riêng cho dịch vụ nội bộ",
 "Chặt hơn SLA để tạo vùng đệm",
-"Giữ bí mật với đội"
+"Giữ bí mật với đội vận hành"
 ],
 "a": 2,
 "e": "SLO chặt hơn SLA.",
@@ -7859,10 +7859,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) 340 ticket xử lý đúng hạn trên 358 ticket đủ điều kiện là khoảng:",
 "o": [
-"89,5%",
-"100%",
+"89,5% (chưa loại trừ)",
+"100% (đạt tuyệt đối)",
 "95,0% (94,97%)",
-"85%"
+"85% (dưới mức yêu cầu)"
 ],
 "a": 2,
 "e": "340 ÷ 358 ≈ 94,97%.",
@@ -7895,9 +7895,9 @@ const LESSONS = [
 {
 "q": "Khác biệt chính giữa hành động khắc phục và hành động phòng ngừa là gì?",
 "o": [
-"Hai thứ giống hệt nhau",
-"Khắc phục rẻ hơn",
-"Phòng ngừa được làm sau khi vấn đề xảy ra",
+"Hai thứ giống hệt nhau, chỉ khác cách gọi trong các tiêu chuẩn khác nhau",
+"Hành động khắc phục rẻ hơn và làm nhanh hơn hành động phòng ngừa",
+"Phòng ngừa được làm sau khi vấn đề xảy ra; khắc phục được làm trước để tránh lỗi",
 "Khắc phục xử lý nguyên nhân của vấn đề đã xảy ra; phòng ngừa xử lý nguyên nhân của vấn đề có thể xảy ra"
 ],
 "a": 3,
@@ -7912,9 +7912,9 @@ const LESSONS = [
 {
 "q": "Phiếu C-027 ghi nguyên nhân gốc là \"Lỗi người vận hành\" và hành động là \"Đào tạo lại công nhân\"; vết xước vẫn tái diễn. Sai ở đâu?",
 "o": [
-"Công nhân không tham gia đào tạo",
-"CAPA được đóng quá muộn",
-"Vết xước không thể ngăn được",
+"Công nhân không tham gia đầy đủ buổi đào tạo lại, nên kỹ năng thao tác với nắp vẫn chưa được cải thiện như kỳ vọng",
+"CAPA được đóng quá muộn so với hạn chót, khiến hành động đào tạo không còn tác dụng khi được thực hiện",
+"Vết xước là đặc điểm không thể ngăn được hoàn toàn của dòng nắp này, nên CAPA cần chấp nhận một tỉ lệ tái diễn",
 "Phân tích nguyên nhân gốc dừng lại ở lỗi con người; đào tạo là hành động yếu, không xử lý được nguyên nhân hệ thống (ví dụ điểm tiếp xúc của đồ gá)"
 ],
 "a": 3,
@@ -7929,10 +7929,10 @@ const LESSONS = [
 {
 "q": "Bây giờ nên xử lý C-027 thế nào?",
 "o": [
-"Để nguyên trạng thái đã đóng, mở CAPA mới với số khác",
-"Đào tạo lại công nhân lần nữa",
+"Để nguyên trạng thái đã đóng của C-027, mở một CAPA mới với số khác và không cần liên kết hai phiếu",
+"Đào tạo lại công nhân lần nữa với thời lượng dài hơn và có bài kiểm tra cuối khoá",
 "Mở lại (hoặc liên kết một CAPA mới với nó), làm lại phân tích nguyên nhân gốc và ghi nhận là không hiệu quả trong các KPI về CAPA",
-"Xoá nó đi"
+"Xoá phiếu C-027 khỏi hệ thống vì hành động đã không hiệu quả"
 ],
 "a": 2,
 "e": "Ghi nhận <b>tái diễn</b> là dữ liệu quý cho reopen rate. Minh bạch giúp cải thiện hệ thống CAPA chứ không chỉ một vấn đề.",
@@ -7946,10 +7946,10 @@ const LESSONS = [
 {
 "q": "C-031 đã thực hiện xong ngày 30/11. Hôm nay (15/12) đóng được chưa?",
 "o": [
-"Được, hành động đã làm xong",
+"Được, vì hành động đã thực hiện xong đúng hạn 30/11 và có biên bản hoàn thành của người phụ trách, kèm ảnh chụp hiện trường",
 "Chưa; phải xác nhận hiệu quả bằng dữ liệu trong khoảng thời gian đã thống nhất (ví dụ 3 lô cầu chì đạt thử nhiệt độ ngắt và tỷ lệ trả về E3 ngoài thị trường giảm về mức nền)",
-"Được, nếu nhà cung cấp đồng ý",
-"Không, CAPA không bao giờ được đóng"
+"Được, nếu nhà cung cấp B xác nhận bằng văn bản rằng hợp kim đã được đổi lại như cũ",
+"Không, CAPA liên quan đến an toàn không bao giờ được đóng, phải để mở vĩnh viễn để theo dõi"
 ],
 "a": 1,
 "e": "Quy tắc vàng: <b>\"Implemented\" ≠ \"Effective\"</b>. Xác định trước tiêu chí và thời gian kiểm chứng ngay khi lập CAPA.",
@@ -7963,10 +7963,10 @@ const LESSONS = [
 {
 "q": "Đâu là tiêu chí hiệu quả tốt cho C-031?",
 "o": [
-"\"Thủ tục đã được cập nhật.\"",
-"\"Ban lãnh đạo hài lòng.\"",
+"\"Thủ tục phê duyệt nhà cung cấp đã được cập nhật và ban hành; toàn bộ nhân viên mua hàng đã được đào tạo về thủ tục mới và ký xác nhận.\"",
+"\"Ban lãnh đạo và khách hàng hài lòng với các hành động đã thực hiện, không còn ý kiến phản đối nào trong buổi họp rà soát tháng 12.\"",
 "\"Tất cả nhà cung cấp linh kiện an toàn đã được đánh giá; 3 lô cầu chì tiếp theo đạt thử nhiệt độ ngắt; tỷ lệ E3 ngoài thị trường ≤ 0,1% trong 3 tháng liên tiếp\"",
-"\"Tuần này không ai phàn nàn.\""
+"\"Tuần này không ai phàn nàn về lỗi E3, và nhà cung cấp B đã gửi thư cam kết chất lượng cho các lô hàng tiếp theo.\""
 ],
 "a": 2,
 "e": "Tiêu chí hiệu quả cần <b>đo được, có thời hạn, gắn với vấn đề gốc</b>.",
@@ -7980,9 +7980,9 @@ const LESSONS = [
 {
 "q": "C-020 đã quá hạn 45 ngày. Vì sao đây là điều đáng lo khi đánh giá ISO 9001?",
 "o": [
-"Không đáng lo, CAPA quá hạn là chuyện bình thường",
-"Đánh giá viên chỉ kiểm tra CAPA đã đóng",
-"Hiệu chuẩn không thuộc phạm vi ISO",
+"Không đáng lo, CAPA quá hạn là chuyện bình thường ở mọi nhà máy, đánh giá viên chỉ ghi nhận như một cơ hội cải tiến",
+"Không đáng lo, vì đánh giá viên chỉ kiểm tra các CAPA đã đóng, không xem các CAPA còn mở",
+"Không đáng lo, vì C-020 liên quan đến hiệu chuẩn, mà hiệu chuẩn không thuộc phạm vi ISO 9001",
 "CAPA quá hạn cho thấy hệ thống cải tiến không hiệu quả và sự không phù hợp ban đầu có thể bị nâng thành điểm không phù hợp nặng (major) ở kỳ đánh giá sau"
 ],
 "a": 3,
@@ -7997,9 +7997,9 @@ const LESSONS = [
 {
 "q": "Mọi lỗi nhỏ có nên kích hoạt một CAPA chính thức không?",
 "o": [
-"Có, luôn luôn",
-"Chỉ khi khách hàng yêu cầu",
-"Không, CAPA chỉ dành cho đánh giá",
+"Có, luôn luôn; mọi lỗi dù nhỏ đều phải có CAPA chính thức để bảo đảm không bỏ sót bất kỳ vấn đề nào trong hệ thống",
+"Chỉ khi khách hàng yêu cầu bằng văn bản, còn lỗi nội bộ thì để từng bộ phận tự xử lý",
+"Không, CAPA chỉ dành cho các điểm không phù hợp phát hiện trong đánh giá nội bộ hoặc bên ngoài",
 "Không; dùng tiêu chí dựa trên rủi ro (mức nghiêm trọng, khả năng tái diễn, ảnh hưởng đến khách hàng) để quyết định, còn lỗi nhỏ đơn lẻ thì khắc phục tức thời đơn giản"
 ],
 "a": 3,
@@ -8015,9 +8015,9 @@ const LESSONS = [
 "q": "KPI nào về CAPA sẽ phát hiện được kiểu vấn đề như C-027?",
 "o": [
 "Tỷ lệ hiệu quả / tỷ lệ mở lại (% CAPA mà vấn đề tái diễn)",
-"Số CAPA được mở",
-"Độ dài trung bình của báo cáo CAPA",
-"Số cuộc họp"
+"Số CAPA được mở mỗi tháng",
+"Độ dài trung bình của báo cáo CAPA (số trang, số phụ lục)",
+"Số cuộc họp rà soát CAPA mỗi quý"
 ],
 "a": 0,
 "e": "<b>Reopen/recurrence rate</b> đo chất lượng phân tích nguyên nhân. Đội có tỉ lệ đóng đúng hạn cao nhưng tái diễn nhiều là đang \"đóng cho đẹp\".",
@@ -8031,10 +8031,10 @@ const LESSONS = [
 {
 "q": "Dashboard CAPA cho thấy 92% đóng đúng hạn nhưng tỷ lệ mở lại là 30%. Điều này cho thấy gì?",
 "o": [
-"Hệ thống CAPA rất tốt",
-"Tỷ lệ mở lại không quan trọng",
+"Hệ thống CAPA rất tốt, vì 92% đóng đúng hạn là cao hơn mức trung bình và gần đạt mục tiêu 95%",
+"Tỷ lệ mở lại không quan trọng bằng tỷ lệ đóng đúng hạn",
 "CAPA được đóng đúng hạn nhưng nhiều cái không hiệu quả; cần tăng độ sâu phân tích nguyên nhân gốc và kiểm tra hiệu quả",
-"Người phụ trách làm quá chậm"
+"Người phụ trách làm quá chậm nên vấn đề kịp tái diễn"
 ],
 "a": 2,
 "e": "Hai KPI phải đọc <b>cùng nhau</b>: on-time closure đo tốc độ, reopen rate đo chất lượng. 30% tái diễn nghĩa là gần 1/3 CAPA \"đóng cho kịp\" mà chưa giải quyết tận gốc. Giống bài học Goodhart's law ở bài KPI.",
@@ -8048,10 +8048,10 @@ const LESSONS = [
 {
 "q": "Nguồn kích hoạt nào dẫn đến hành động phòng ngừa chứ không phải hành động khắc phục?",
 "o": [
-"Khiếu nại của khách hàng về lỗi E3",
+"Khiếu nại của khách hàng về lỗi E3 không nóng ở thị trường châu Âu, phát sinh từ lô 2411",
 "Một dòng FMEA ưu tiên Cao nhưng chưa xảy ra lỗi, hoặc một xu hướng xấu trên biểu đồ kiểm soát dù vẫn trong thông số",
-"Một điểm không phù hợp khi đánh giá",
-"Một lần vi phạm SLA"
+"Một điểm không phù hợp phát hiện trong kỳ đánh giá nội bộ",
+"Một lần vi phạm SLA phản hồi P1 trong tháng 11"
 ],
 "a": 1,
 "e": "<b>Preventive</b> xuất phát từ dữ liệu rủi ro/xu hướng <b>trước khi</b> lỗi xảy ra: FMEA, SPC trend, bài học từ sản phẩm khác.",
@@ -8065,10 +8065,10 @@ const LESSONS = [
 {
 "q": "Ai nên phụ trách một CAPA?",
 "o": [
-"Luôn là phòng Chất lượng",
+"Luôn là phòng Chất lượng, vì CAPA là thủ tục của hệ thống chất lượng và chịu trách nhiệm toàn bộ hành động",
 "Người phụ trách quy trình (process owner) có thẩm quyền thực hiện thay đổi, với sự hỗ trợ của Chất lượng",
-"Khách hàng",
-"Không cần ai cụ thể"
+"Khách hàng đã khiếu nại hoặc phát hiện vấn đề",
+"Không cần ai cụ thể, cả đội cùng chịu trách nhiệm chung"
 ],
 "a": 1,
 "e": "Owner phải có <b>quyền thay đổi quá trình</b>. Ví dụ C-031 thuộc Purchasing Manager; C-032 thuộc Service Manager. Quality điều phối, hướng dẫn phương pháp và xác minh.",
@@ -8082,9 +8082,9 @@ const LESSONS = [
 {
 "q": "Thứ tự đúng của quy trình CAPA là gì?",
 "o": [
-"Đóng → thực hiện → điều tra",
-"Điều tra → đóng → khoanh vùng",
-"Thực hiện → nhận diện → đóng",
+"Đóng → thực hiện → điều tra nguyên nhân → nhận diện → xác nhận hiệu quả → khoanh vùng → lập kế hoạch",
+"Điều tra nguyên nhân → đóng → khoanh vùng → thực hiện → nhận diện",
+"Thực hiện ngay → nhận diện vấn đề → lập kế hoạch → đóng → khoanh vùng",
 "Nhận diện → khoanh vùng/khắc phục tức thời → điều tra nguyên nhân gốc → lập kế hoạch → thực hiện → xác nhận hiệu quả → đóng"
 ],
 "a": 3,
@@ -8099,10 +8099,10 @@ const LESSONS = [
 {
 "q": "C-032 (tồn kho đệm) có hạn 20/12. Cách theo dõi tốt nhất là gì?",
 "o": [
-"Chờ đến 20/12 rồi hỏi",
-"Bỏ hạn chót",
+"Chờ đến ngày 20/12 rồi hỏi người phụ trách xem đã xong chưa, nếu chưa thì gia hạn thêm một tháng",
+"Bỏ hạn chót để người phụ trách linh hoạt sắp xếp theo khối lượng công việc thực tế",
 "Chia thành các mốc (danh sách linh kiện, đơn đặt hàng, hàng đã vào kho, bắt đầu theo dõi OLA) có người phụ trách và kiểm tra tiến độ hằng tuần",
-"Cứ cho là sẽ đúng hạn"
+"Cứ cho là sẽ đúng hạn vì người phụ trách có kinh nghiệm và đã cam kết trong cuộc họp"
 ],
 "a": 2,
 "e": "CAPA lớn nên được chia thành <b>milestones</b>. Đây là cầu nối sang Action Plan 5W1H ở bài tiếp theo.",
@@ -8116,10 +8116,10 @@ const LESSONS = [
 {
 "q": "CAPA liên quan đến PDCA như thế nào?",
 "o": [
-"Không liên quan",
+"Không liên quan, CAPA là thủ tục ISO còn PDCA là phương pháp cải tiến riêng và không dùng chung",
 "CAPA chính là một vòng PDCA: Plan (nguyên nhân gốc, hành động), Do (thực hiện), Check (xác nhận hiệu quả), Act (chuẩn hoá và đóng, hoặc làm lại)",
-"CAPA thay thế PDCA",
-"PDCA chỉ dùng cho sản xuất"
+"CAPA thay thế PDCA trong hệ thống chất lượng hiện đại",
+"PDCA chỉ dùng cho sản xuất, còn CAPA dùng cho mọi quá trình"
 ],
 "a": 1,
 "e": "Mọi công cụ cải tiến đều là biến thể của <b>PDCA</b>. Bước Check (verify effectiveness) là \"linh hồn\" của CAPA.",
@@ -8134,9 +8134,9 @@ const LESSONS = [
 "q": "Một CAPA đã đóng cần kèm hồ sơ gì?",
 "o": [
 "Mô tả vấn đề, khoanh vùng, bằng chứng nguyên nhân gốc, các hành động, tài liệu đã cập nhật (SOP/FMEA), dữ liệu hiệu quả, và phê duyệt",
-"Chỉ ngày đóng",
-"Chỉ chữ ký người phụ trách",
-"Không cần gì, đã đóng rồi"
+"Chỉ cần ngày đóng và mã CAPA để tra cứu, các chi tiết khác đã nằm trong email trao đổi giữa các bộ phận",
+"Chữ ký của người phụ trách CAPA và của trưởng bộ phận là đủ, vì chữ ký đã thể hiện việc xác nhận hoàn tất",
+"Không cần lưu gì thêm, vì CAPA đã đóng nghĩa là vấn đề đã được giải quyết xong và không cần xem lại nữa"
 ],
 "a": 0,
 "e": "Hồ sơ CAPA đầy đủ là <b>bằng chứng</b> cho auditor và Client, và là <b>kho bài học</b> cho dự án sau.",
@@ -8151,9 +8151,9 @@ const LESSONS = [
 "q": "Số CAPA tồn đọng đang tăng. Hành động quản lý nào hiệu quả nhất?",
 "o": [
 "Rà soát CAPA trong cuộc họp quản lý định kỳ, xếp ưu tiên theo rủi ro, báo lên cấp trên các mục quá hạn và phân bổ nguồn lực",
-"Đóng các CAPA cũ mà không cần xác nhận",
-"Ngừng mở CAPA mới",
-"Phê bình công khai người phụ trách CAPA"
+"Đóng hàng loạt các CAPA đã mở quá 90 ngày mà không cần xác nhận hiệu quả, để số tồn đọng về mức chấp nhận được",
+"Tạm ngừng mở CAPA mới trong một quý để đội tập trung giải quyết hết các CAPA đang tồn, sau đó mới mở lại",
+"Công bố danh sách người phụ trách có CAPA quá hạn trong cuộc họp toàn nhà máy để tạo áp lực hoàn thành nhanh"
 ],
 "a": 0,
 "e": "ISO 9001 Management review (Clause 9.3) yêu cầu xem xét tình trạng hành động khắc phục. Lãnh đạo tham gia giúp CAPA có nguồn lực.",
@@ -8167,10 +8167,10 @@ const LESSONS = [
 {
 "q": "Câu nào báo cáo tình trạng CAPA cho khách hàng tốt nhất?",
 "o": [
-"\"Mọi CAPA đều đang tiến triển tốt.\"",
+"\"Mọi CAPA đều đang tiến triển tốt và đúng kế hoạch. Chúng tôi sẽ gửi báo cáo chi tiết khi tất cả các CAPA được đóng, dự kiến trong quý tới, để quý khách có bức tranh đầy đủ nhất.\"",
 "\"Trong 4 CAPA đang mở, C-031 (E3) đã thực hiện và đang trong giai đoạn kiểm tra hiệu quả 3 tháng; C-032 (tồn kho đệm linh kiện) đúng tiến độ cho hạn 20/12; C-027 đã được mở lại sau khi lỗi tái diễn, kèm phân tích nguyên nhân gốc mới; C-020 quá hạn và đã được báo lên Giám đốc nhà máy.\"",
-"\"Chúng tôi đã đóng gần hết.\"",
-"\"CAPA là việc nội bộ.\""
+"\"Chúng tôi đã đóng gần hết các CAPA liên quan đến quý khách. Phần còn lại đang được các bộ phận xử lý tích cực và sẽ hoàn tất sớm, nên quý khách không cần lo lắng về tình trạng hiện tại.\"",
+"\"CAPA là quy trình nội bộ của nhà máy. Chúng tôi cam kết xử lý đầy đủ theo hệ thống quản lý chất lượng, và sẽ chỉ báo cáo cho quý khách những thay đổi ảnh hưởng trực tiếp đến sản phẩm giao.\""
 ],
 "a": 1,
 "e": "Báo cáo CAPA chuẩn: <b>tình trạng từng CAPA + bước tiếp theo + vấn đề cần lãnh đạo hỗ trợ</b>. <br><span class=\"small muted\">🇬🇧 Mẫu câu tiếng Anh tương ứng: <i>Of 4 active CAPAs, C-031 (E3) is implemented and under a 3-month effectiveness check; C-032 (parts buffer) is on track for 20 Dec; C-027 has been reopened after recurrence with a new root cause analysis; C-020 is overdue and escalated to the plant manager.</i></span>",
@@ -8185,9 +8185,9 @@ const LESSONS = [
 "q": "CAPA cho vấn đề hiệu chuẩn máy hi-pot (Mô-đun 2) có hành động \"xác minh hằng ngày bằng mẫu chuẩn (golden sample)\". Hành động này chủ yếu cải thiện:",
 "o": [
 "Khả năng phát hiện trôi lệch, thu hẹp khoảng thời gian sản phẩm bị nghi ngờ",
-"Khả năng xảy ra trôi lệch",
-"Mức nghiêm trọng",
-"Giá bán"
+"Khả năng xảy ra trôi lệch, vì máy được kiểm tra hằng ngày sẽ ít bị lệch chuẩn hơn",
+"Mức nghiêm trọng của lỗi cách điện, vì sản phẩm bị lỗi sẽ ít nguy hiểm hơn cho người dùng",
+"Giá bán sản phẩm, vì khách hàng sẵn sàng trả thêm cho quy trình kiểm tra chặt hơn"
 ],
 "a": 0,
 "e": "Kiểm tra hằng ngày là <b>detection control</b>. Kết hợp với FMEA: hành động này giảm D-rating của failure mode \"hi-pot tester drift\".",
@@ -8202,9 +8202,9 @@ const LESSONS = [
 "q": "Vì sao tiêu chí \"kiểm tra hiệu quả\" nên được xác định ngay khi mở CAPA, chứ không phải lúc đóng?",
 "o": [
 "Để tránh \"dời cột gôn\" và bảo đảm việc kiểm tra là khách quan",
-"Để tiết kiệm giấy",
-"Vì khách hàng yêu cầu",
-"Lúc nào cũng được"
+"Để tiết kiệm giấy tờ và thời gian, vì chỉ phải điền biểu mẫu CAPA một lần duy nhất",
+"Vì khách hàng luôn yêu cầu nộp tiêu chí ngay trong báo cáo CAPA ban đầu",
+"Thời điểm nào cũng được, miễn là tiêu chí được ghi trước khi CAPA đóng lại"
 ],
 "a": 0,
 "e": "Định nghĩa tiêu chí từ đầu tránh tình trạng \"<b>vẽ bia sau khi bắn</b>\", giống nguyên tắc acceptance criteria ở Mô-đun 1.",
@@ -8219,9 +8219,9 @@ const LESSONS = [
 "q": "Tổng kết: điều gì làm nên một hệ thống CAPA mạnh?",
 "o": [
 "Kích hoạt dựa trên rủi ro, nguyên nhân gốc được kiểm chứng, hành động mạnh ở cấp hệ thống, xác nhận hiệu quả trước khi đóng, và ban lãnh đạo rà soát độ tồn đọng và tái diễn",
-"Thật nhiều CAPA được đóng nhanh",
-"Chỉ có hành động khoanh vùng",
-"Mặc định hành động là đào tạo"
+"Đóng được thật nhiều CAPA trong thời gian ngắn, với tỷ lệ đóng đúng hạn cao, vì đó là chỉ số được ban lãnh đạo theo dõi sát nhất",
+"Tập trung vào hành động khoanh vùng thật nhanh và chặt để chặn lỗi đến khách hàng, vì đó là phần khách hàng quan tâm nhất trong CAPA",
+"Mặc định đào tạo lại người vận hành cho mọi CAPA và ký xác nhận đầy đủ, vì con người là yếu tố gây ra phần lớn lỗi trong sản xuất"
 ],
 "a": 0,
 "e": "CAPA mạnh = <b>phân tích đúng + hành động mạnh + xác minh hiệu quả + lãnh đạo theo dõi</b>. Tiếp theo: biến hành động thành kế hoạch rõ ràng với 5W1H.",
@@ -8263,10 +8263,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Một CAPA được đóng khi:",
 "o": [
-"Hành động đã thực hiện xong",
-"Người phụ trách bận",
+"Mọi hành động trong CAPA đã thực hiện xong",
+"Người phụ trách bận việc khác cần ưu tiên",
 "Hiệu quả đã được xác nhận bằng dữ liệu",
-"Khách hàng thôi hỏi"
+"Khách hàng không còn hỏi về vấn đề đó nữa"
 ],
 "a": 2,
 "e": "<b>Implemented ≠ Effective</b>.",
@@ -8280,10 +8280,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) \"Lỗi người vận hành → đào tạo lại\" thường cho thấy:",
 "o": [
-"Một CAPA mạnh",
+"Một CAPA mạnh, vì đã xác định rõ người gây lỗi",
 "Nguyên nhân gốc còn nông và hành động yếu",
-"Một hành động phòng ngừa",
-"Một bước kiểm tra hiệu quả tốt"
+"Một hành động phòng ngừa đúng nghĩa cho tương lai",
+"Một bước kiểm tra hiệu quả tốt sau khi khắc phục"
 ],
 "a": 1,
 "e": "Phải đào sâu tới nguyên nhân hệ thống.",
@@ -8297,9 +8297,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Ai nên phụ trách một CAPA?",
 "o": [
-"Luôn là QA",
-"Không ai cả",
-"Khách hàng",
+"Luôn là bộ phận QA, vì QA quản lý toàn bộ hệ thống CAPA",
+"Không cần ai cụ thể, cả nhóm cùng chịu trách nhiệm chung",
+"Khách hàng đã khiếu nại, vì họ là bên phát hiện ra vấn đề đầu tiên",
 "Người phụ trách quy trình có thẩm quyền thay đổi quy trình"
 ],
 "a": 3,
@@ -8314,9 +8314,9 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Đâu là nguồn kích hoạt hành động phòng ngừa?",
 "o": [
-"Khiếu nại của khách hàng",
+"Một khiếu nại của khách hàng về lỗi đã giao",
 "Một điểm không phù hợp khi đánh giá",
-"Một lần vi phạm SLA",
+"Một lần vi phạm SLA giao hàng trong tháng trước với khách hàng lớn",
 "Một rủi ro FMEA ưu tiên cao nhưng chưa xảy ra lỗi"
 ],
 "a": 3,
@@ -8350,10 +8350,10 @@ const LESSONS = [
 {
 "q": "Dòng #1 \"Cải thiện chất lượng nhà cung cấp / Đội mua hàng / Càng sớm càng tốt\" sai ở đâu?",
 "o": [
-"Không sai, đã rõ ràng",
+"Không sai gì, dòng này đã nêu rõ việc cần làm, đội phụ trách và mong muốn làm nhanh",
 "\"What\" mơ hồ, không có sản phẩm đầu ra; \"Who\" là một đội chứ không phải một người; \"When\" không phải một ngày cụ thể",
-"Chỉ thiếu trạng thái",
-"Nên giao cho khách hàng"
+"Chỉ thiếu cột trạng thái, còn nội dung, người phụ trách và thời hạn đều đã đủ dùng",
+"Không nên giao cho đội mua hàng mà nên giao cho khách hàng tự cải thiện nhà cung cấp"
 ],
 "a": 1,
 "e": "Ba lỗi kinh điển: <b>What mơ hồ</b>, <b>Who tập thể</b> (\"ai cũng chịu trách nhiệm = không ai chịu\"), <b>When không cụ thể</b>.",
@@ -8368,9 +8368,9 @@ const LESSONS = [
 "q": "Viết lại dòng #1. Cách nào tốt nhất?",
 "o": [
 "\"Bổ sung điều khoản PCN và yêu cầu chất lượng vào hợp đồng của cả 8 nhà cung cấp linh kiện an toàn – Phụ trách: anh Tuấn (Trưởng phòng Mua hàng) – Hạn 31/01 – Kết quả mong đợi: 100% hợp đồng được ký\"",
-"\"Cải thiện nhà cung cấp thật nhiều – Mua hàng – Sớm\"",
-"\"Nhà cung cấp phải tốt hơn – Mọi người – Quý 1\"",
-"\"Nói chuyện với nhà cung cấp – Đội – Chưa xác định\""
+"\"Cải thiện chất lượng của tất cả nhà cung cấp linh kiện thật nhiều và thật toàn diện – Phụ trách: Phòng Mua hàng – Hạn: càng sớm càng tốt – Kết quả: nhà cung cấp tốt hơn\"",
+"\"Nhà cung cấp phải tốt hơn về chất lượng, giao hàng và giá cả – Phụ trách: mọi người trong nhà máy cùng tham gia – Hạn: trong Quý 1 – Kết quả: ít khiếu nại hơn\"",
+"\"Nói chuyện với 8 nhà cung cấp về các vấn đề chất lượng gần đây – Phụ trách: Đội Mua hàng và Đội Chất lượng – Hạn: chưa xác định, tuỳ lịch nhà cung cấp\""
 ],
 "a": 0,
 "e": "Hành động tốt có <b>động từ + đối tượng + phạm vi</b>, owner cá nhân, ngày cụ thể và kết quả kỳ vọng đo được.",
@@ -8384,10 +8384,10 @@ const LESSONS = [
 {
 "q": "Dòng #5 \"Cẩn thận hơn với chất lượng / Mọi người / Luôn luôn\" nên được:",
 "o": [
-"Giữ lại như lời nhắc truyền động lực",
-"Giao cho Tổng giám đốc",
+"Giữ lại như một lời nhắc truyền động lực, vì nó nhắc mọi người luôn đặt chất lượng lên hàng đầu",
+"Giao cho Tổng giám đốc phụ trách để dòng này có người chịu trách nhiệm cao nhất trong nhà máy",
 "Bỏ đi hoặc thay bằng một hành động cụ thể, vì đây là khẩu hiệu, không có sản phẩm đầu ra, người phụ trách hay ngày hạn",
-"Đánh dấu Hoàn thành"
+"Đánh dấu Hoàn thành ngay, vì mọi người đã được nhắc nhở cẩn thận trong buổi họp đầu tuần"
 ],
 "a": 2,
 "e": "Khẩu hiệu không thuộc về action plan. Nếu muốn tăng nhận thức, viết thành hành động: \"Run 15-minute quality huddles at shift start on Lines 1–6 – Owner: Line leaders' supervisor – from 06/01\".",
@@ -8402,9 +8402,9 @@ const LESSONS = [
 "q": "Trong 5W1H, \"Why\" bổ sung điều gì cho mỗi hành động?",
 "o": [
 "Mối liên kết với nguyên nhân gốc, KPI hoặc rủi ro mà hành động xử lý",
-"Chi phí",
-"Địa điểm",
-"Người phụ trách"
+"Chi phí và ngân sách cần để thực hiện hành động",
+"Địa điểm, chuyền hoặc khu vực áp dụng hành động",
+"Người phụ trách thực hiện và báo cáo hành động"
 ],
 "a": 0,
 "e": "\"<b>Why</b>\" giúp ưu tiên và tránh hành động thừa. Nếu không trả lời được \"why\", hành động có thể không cần thiết.",
@@ -8418,10 +8418,10 @@ const LESSONS = [
 {
 "q": "Dòng #3 đang Đỏ vì nhà cung cấp đệm cao su giao trễ. Cách phản hồi đúng là gì?",
 "o": [
-"Lặng lẽ đổi ngày thành 15/02",
+"Lặng lẽ đổi hạn thành 15/02 trên bảng theo dõi để dòng này chuyển lại sang Xanh, rồi giải thích sau nếu khách hàng hỏi",
 "Ghi lại lý do, thống nhất kế hoạch khôi phục (nhà cung cấp thay thế hoặc triển khai từng phần), đề xuất ngày mới để phê duyệt, và nêu rõ ảnh hưởng đến KPI khiếu nại",
-"Đánh dấu Hoàn thành để kế hoạch vẫn xanh",
-"Huỷ hành động"
+"Đánh dấu Hoàn thành vì phần việc của nhà máy đã xong, chỉ còn chờ nhà cung cấp giao đệm, để kế hoạch vẫn xanh",
+"Huỷ hành động lắp đệm cao su và tìm một giải pháp khác không phụ thuộc vào nhà cung cấp, để tránh trễ thêm"
 ],
 "a": 1,
 "e": "Quản lý kế hoạch chuyên nghiệp: <b>minh bạch trễ hạn + kế hoạch khôi phục + re-baseline có phê duyệt</b>. \"Watermelon reporting\" (xanh ngoài đỏ trong) là điều Management ghét nhất.",
@@ -8435,9 +8435,9 @@ const LESSONS = [
 {
 "q": "Dòng #4 đang ở trạng thái \"Hoàn thành\". Thêm trạng thái nào sẽ có giá trị?",
 "o": [
-"Không cần thêm gì",
-"\"Đã lưu trữ\"",
-"\"Đã quên\"",
+"Không cần thêm gì, vì \"Hoàn thành\" đã nghĩa là mọi người đã được đào tạo đầy đủ và đã ký danh sách",
+"\"Đã lưu trữ\": chuyển hồ sơ đào tạo vào kho tài liệu ngay",
+"\"Đã quên\": đánh dấu những người chưa nhớ nội dung đào tạo",
 "\"Đã xác nhận\": đã kiểm tra hiệu quả đào tạo (ví dụ kết quả bài kiểm tra, quan sát việc tuân thủ, KPI đào tạo về lại 100%)"
 ],
 "a": 3,
@@ -8470,9 +8470,9 @@ const LESSONS = [
 "q": "Phân tích chi phí trả lời cho yếu tố nào trong 5W2H?",
 "o": [
 "How much (Bao nhiêu)",
-"Where (Ở đâu)",
-"Why (Vì sao)",
-"Who (Ai)"
+"Where (Ở đâu làm)",
+"Why (Vì sao làm)",
+"Who (Ai chịu trách nhiệm)"
 ],
 "a": 0,
 "e": "<b>How much</b> giúp Management phê duyệt nguồn lực và so sánh với lợi ích (ví dụ warranty cost giảm).",
@@ -8503,10 +8503,10 @@ const LESSONS = [
 {
 "q": "Cách ghi \"When\" nào tốt nhất cho kế hoạch hành động?",
 "o": [
-"\"Càng sớm càng tốt\"",
+"\"Càng sớm càng tốt, ưu tiên cao nhất\"",
 "\"Bắt đầu 06/01, hoàn thành 31/01\"",
-"\"Quý 1\"",
-"\"Khi có thể\""
+"\"Trong Quý 1, khi có nguồn lực\"",
+"\"Khi có thể, sau khi họp xong\""
 ],
 "a": 1,
 "e": "Ngày cụ thể giúp theo dõi và phát hiện trễ hạn. Với hành động dài, thêm milestone giữa chừng.",
@@ -8520,10 +8520,10 @@ const LESSONS = [
 {
 "q": "Vì sao mỗi hành động nên có đúng một người chịu trách nhiệm?",
 "o": [
-"Để giảm nhân sự",
+"Để giảm số nhân sự cần cho dự án, vì càng ít người tham gia thì chi phí càng thấp",
 "Trách nhiệm chung làm mờ trách nhiệm giải trình; một người được nêu tên bảo đảm có người thúc đẩy và báo cáo tiến độ",
-"Vì người khác không được phép giúp",
-"Đó là yêu cầu pháp lý"
+"Vì theo quy tắc, những người khác không được phép giúp đỡ hay tham gia vào hành động đó",
+"Vì đó là yêu cầu pháp lý bắt buộc của ISO 9001 với mọi kế hoạch hành động"
 ],
 "a": 1,
 "e": "Một owner (Accountable) + nhiều người hỗ trợ (Responsible/Consulted). Bài tiếp theo RACI sẽ làm rõ.",
@@ -8538,9 +8538,9 @@ const LESSONS = [
 "q": "Với chương trình cải tiến 6 tháng, nên rà soát kế hoạch hành động bao lâu một lần?",
 "o": [
 "Hằng tuần ở cấp thực hiện và hằng tháng với ban lãnh đạo/khách hàng",
-"Một lần vào cuối",
-"Mỗi ngày với khách hàng",
-"Không bao giờ"
+"Một lần duy nhất vào cuối chương trình để tổng kết",
+"Mỗi ngày cùng khách hàng, kể cả những việc nhỏ nhất",
+"Không cần rà soát nếu người phụ trách đã nhận việc"
 ],
 "a": 0,
 "e": "Nhịp <b>weekly</b> (team) + <b>monthly</b> (steering) là thông lệ phổ biến cho dự án cải tiến.",
@@ -8554,10 +8554,10 @@ const LESSONS = [
 {
 "q": "Cột nào giúp xác nhận kế hoạch hành động đạt mục tiêu (≤ 5 khiếu nại trên 10.000 sản phẩm)?",
 "o": [
-"Số điện thoại người phụ trách",
-"Màu chữ",
+"Số điện thoại và email của người phụ trách hành động",
+"Màu chữ và định dạng của từng dòng trong bảng",
 "Kết quả mong đợi / KPI liên kết có mục tiêu, theo dõi so với thực tế",
-"Số tệp đính kèm"
+"Số tệp đính kèm và ngày tạo của mỗi hành động"
 ],
 "a": 2,
 "e": "Hành động xong mà KPI không cải thiện → cần xem lại root cause. Cột <b>Expected result</b> giữ kế hoạch gắn với mục tiêu.",
@@ -8571,10 +8571,10 @@ const LESSONS = [
 {
 "q": "Dòng #2 cho thấy đến giữa tháng 12 đã đánh giá \"3/8\" nhà cung cấp, hạn là 28/02. Nên nhận định thế nào?",
 "o": [
-"Đỏ, vì mới làm được 38%",
-"Hoàn thành",
+"Đỏ, vì mới hoàn thành 3/8 (khoảng 38%) nên chắc chắn sẽ trễ hạn; cần báo ngay lên cấp trên",
+"Có thể coi là Hoàn thành, vì 3 nhà cung cấp quan trọng nhất đã được đánh giá xong",
 "Nhiều khả năng đúng tiến độ nếu lịch đánh giá cho thấy 5 nhà cung cấp còn lại được lên lịch trước 28/02; cần đối chiếu với lịch",
-"Đã huỷ"
+"Nên huỷ hành động này và thay bằng việc yêu cầu nhà cung cấp tự đánh giá"
 ],
 "a": 2,
 "e": "Đánh giá RAG dựa trên <b>tiến độ so với kế hoạch</b>, không chỉ % hoàn thành. Có lịch audit cụ thể cho 5 nhà cung cấp còn lại thì Green.",
@@ -8588,10 +8588,10 @@ const LESSONS = [
 {
 "q": "Đâu là cách ghi \"How\" tốt nhất cho dòng #3 (triển khai đệm cao su)?",
 "o": [
-"\"Làm cho tốt\"",
-"\"Hỏi nhà cung cấp\"",
+"\"Làm cho tốt việc lắp đệm cao su trên tất cả các chuyền, bảo đảm sản phẩm không còn bị trầy xước khi đóng gói\"",
+"\"Hỏi nhà cung cấp đệm cao su cách lắp phù hợp nhất rồi làm theo hướng dẫn của họ trên các chuyền\"",
 "\"Lắp đệm theo bản vẽ D-PAD-02 lần lượt từng chuyền (L1–L6), kiểm tra tỷ lệ trầy xước 1 tuần cho mỗi chuyền, cập nhật WI-L2-05 bản sửa 03 và đào tạo công nhân\"",
-"\"Như trước đây\""
+"\"Lắp đệm như cách đã làm trước đây với các dự án tương tự, công nhân đã quen nên không cần hướng dẫn\""
 ],
 "a": 2,
 "e": "\"<b>How</b>\" nêu phương pháp, thứ tự triển khai và cách kiểm chứng, giúp người khác hiểu và tiếp quản nếu cần.",
@@ -8605,9 +8605,9 @@ const LESSONS = [
 {
 "q": "Khách hàng yêu cầu kế hoạch hành động trong 2 ngày. Hình thức nào phù hợp nhất?",
 "o": [
-"Một email nói \"chúng tôi đang xử lý\"",
-"Một báo cáo 40 trang",
-"Một lời hứa miệng qua điện thoại",
+"Một email ngắn báo \"chúng tôi đang xử lý và sẽ cập nhật sớm\" để giữ liên lạc với khách hàng",
+"Một báo cáo 40 trang trình bày toàn bộ dữ liệu, phân tích nguyên nhân và mọi phương án đã cân nhắc",
+"Một cuộc gọi điện thoại hứa với khách hàng rằng mọi việc sẽ được xử lý đúng hạn",
 "Một bảng một trang: hành động, lý do (nguyên nhân gốc/KPI), người phụ trách, hạn, trạng thái, kết quả mong đợi, kèm tóm tắt mục tiêu và ngân sách"
 ],
 "a": 3,
@@ -8624,8 +8624,8 @@ const LESSONS = [
 "o": [
 "Giao ngay cho một người cụ thể, bàn giao bối cảnh, và xác nhận lại hạn",
 "Hành động tiếp tục mà không có người phụ trách",
-"Đóng hành động",
-"Chờ tuyển người thay thế"
+"Đóng hành động đó lại, vì không còn người thực hiện",
+"Tạm dừng hành động và chờ tuyển được người thay thế vào vị trí đó trong công ty"
 ],
 "a": 0,
 "e": "Action plan là tài liệu sống: <b>owner thay đổi → cập nhật ngay</b>. Review hằng tuần giúp phát hiện sớm.",
@@ -8639,9 +8639,9 @@ const LESSONS = [
 {
 "q": "Câu nào tóm tắt kế hoạch hành động cho khách hàng tốt nhất?",
 "o": [
-"\"Chúng tôi có một kế hoạch.\"",
-"\"Chúng tôi sẽ cố gắng hết sức.\"",
-"\"Mọi thứ đều xanh.\"",
+"\"Chúng tôi đã có một kế hoạch hành động đầy đủ để giảm khiếu nại. Kế hoạch gồm nhiều hành động do các phòng ban liên quan thực hiện và đang được triển khai tích cực trên toàn nhà máy.\"",
+"\"Chúng tôi sẽ cố gắng hết sức để giảm khiếu nại xuống mức thấp nhất có thể. Toàn bộ đội ngũ đều cam kết với chất lượng và sẽ báo cáo kết quả cho quý khách khi dự án kết thúc.\"",
+"\"Mọi hành động trong kế hoạch đều đang ở trạng thái Xanh. Đào tạo đã xong, đánh giá nhà cung cấp đang tiến hành, lắp đệm cũng sắp hoàn tất. Chúng tôi tin chắc sẽ đạt mục tiêu trước thời hạn. Báo cáo chi tiết sẽ gửi khi dự án kết thúc.\"",
 "\"Kế hoạch giảm khiếu nại từ 9,0 xuống ≤ 5,0 trên 10.000 sản phẩm trước 30/6 gồm 6 hành động có người phụ trách cụ thể. Đào tạo đã hoàn thành và được xác nhận; đánh giá nhà cung cấp đúng tiến độ (3/8); việc lắp đệm đang Đỏ do nhà cung cấp chậm, có kế hoạch khôi phục đến 31/01. Ngân sách: 13.500 trên 15.000 USD.\""
 ],
 "a": 3,
@@ -8656,10 +8656,10 @@ const LESSONS = [
 {
 "q": "Kế hoạch hành động 5W1H liên kết với CAPA thế nào?",
 "o": [
-"Không liên kết",
+"Không liên kết gì, vì CAPA là quy trình chất lượng còn 5W1H là công cụ quản lý dự án riêng biệt",
 "Các hành động CAPA được viết và theo dõi bằng 5W1H để mỗi hành động khắc phục/phòng ngừa đều cụ thể, có người phụ trách và có ngày hạn",
-"CAPA thay thế kế hoạch hành động",
-"5W1H chỉ dùng cho marketing"
+"CAPA thay thế hoàn toàn kế hoạch hành động, nên khi đã có CAPA thì không cần lập bảng 5W1H nữa",
+"5W1H chỉ dùng cho marketing và truyền thông, không phù hợp để theo dõi hành động khắc phục"
 ],
 "a": 1,
 "e": "5W1H là \"ngôn ngữ chung\" của mọi kế hoạch hành động: CAPA, 8D D5–D7, kế hoạch sau audit, kế hoạch khôi phục SLA.",
@@ -8673,10 +8673,10 @@ const LESSONS = [
 {
 "q": "Tổng kết: nhận định nào mô tả đúng nhất một kế hoạch hành động hiệu quả?",
 "o": [
-"Một kế hoạch không bao giờ thay đổi",
-"Một danh sách dài ý tưởng không có người phụ trách",
+"Một kế hoạch được duyệt một lần và giữ nguyên đến cuối, không bao giờ thay đổi ngày hay hành động, để thể hiện tính kỷ luật và cam kết của đội",
+"Một danh sách dài nhiều ý tưởng cải tiến từ mọi phòng ban, càng nhiều càng tốt, để ai rảnh thì làm, không cần gán người phụ trách hay hạn cụ thể",
 "Hành động cụ thể có sản phẩm đầu ra, một người phụ trách, ngày hạn chắc chắn, cách làm và chi phí rõ ràng, gắn với KPI, được rà soát định kỳ với trạng thái RAG trung thực",
-"Kế hoạch chỉ chia sẻ khi đã xong"
+"Một kế hoạch chi tiết được giữ nội bộ và chỉ chia sẻ với lãnh đạo, khách hàng khi tất cả hành động đã xong, để tránh bị hỏi về các mục còn dang dở"
 ],
 "a": 2,
 "e": "Kế hoạch tốt = <b>cụ thể + có chủ + có hạn + đo được + minh bạch</b>. Bài cuối: phân vai RACI và tổng hợp toàn bộ dự án.",
@@ -8736,9 +8736,9 @@ const LESSONS = [
 "q": "(Ôn bài) \"How much\" trong 5W2H nói về:",
 "o": [
 "Chi phí hoặc nguồn lực",
-"Địa điểm",
-"Lý do",
-"Hạn chót"
+"Địa điểm thực hiện",
+"Lý do cần làm việc đó ngay bây giờ",
+"Hạn chót phải xong"
 ],
 "a": 0,
 "e": "<b>How much</b> = chi phí.",
@@ -8752,10 +8752,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) Khi một hành động bị trễ, bạn nên:",
 "o": [
-"Lặng lẽ đổi ngày",
+"Lặng lẽ đổi sang ngày mới trên bảng theo dõi",
 "Báo cáo lý do, kế hoạch khôi phục và ngày mới được phê duyệt",
-"Đánh dấu Hoàn thành",
-"Xoá đi"
+"Đánh dấu Hoàn thành để giữ trạng thái xanh",
+"Xoá hành động đó khỏi kế hoạch cho gọn"
 ],
 "a": 1,
 "e": "Minh bạch + khôi phục + re-baseline.",
@@ -8786,10 +8786,10 @@ const LESSONS = [
 {
 "q": "(Ôn bài) \"Hoàn thành\" (Done) khác \"Đã xác nhận\" (Verified) ở chỗ:",
 "o": [
-"Hai thứ giống nhau",
+"Hai trạng thái giống nhau, chỉ khác cách gọi tuỳ từng công ty",
 "Hoàn thành = đã làm xong hành động; Đã xác nhận = đã chứng minh được hiệu quả",
-"Đã xác nhận đến trước Hoàn thành",
-"Hoàn thành cần khách hàng phê duyệt"
+"Đã xác nhận là bước làm trước, sau đó mới đến Hoàn thành",
+"Hoàn thành cần khách hàng phê duyệt, còn Đã xác nhận do QA tự ký"
 ],
 "a": 1,
 "e": "Hoàn thành ≠ hiệu quả.",
@@ -8806,9 +8806,9 @@ const LESSONS = [
 "q": "Trong RACI, \"A – Accountable\" nghĩa là gì?",
 "o": [
 "Người duy nhất chịu trách nhiệm cuối cùng về kết quả, là người phê duyệt hoặc ký duyệt",
-"Người trực tiếp làm việc",
-"Bất kỳ ai cần được thông báo",
-"Người đưa ra lời khuyên"
+"Người trực tiếp thực hiện công việc hằng ngày và báo cáo tiến độ",
+"Bất kỳ ai cần được thông báo về kết quả sau khi công việc xong",
+"Người chuyên môn được hỏi ý kiến và đưa ra lời khuyên trước khi làm"
 ],
 "a": 0,
 "e": "<b>Accountable</b> = \"the buck stops here\". Mỗi hoạt động chỉ có <b>một A</b> để tránh đùn đẩy.",
@@ -8823,9 +8823,9 @@ const LESSONS = [
 "q": "Dòng \"Phê duyệt thay đổi\" sai ở đâu?",
 "o": [
 "Có ba chữ A (Trưởng phòng Mua hàng, Trưởng nhóm Chất lượng, Giám đốc nhà máy); phải có đúng một người Accountable",
-"Không có R",
-"Khách hàng nên là Accountable",
-"Không sai gì"
+"Không có ai là R, nên không có người thực hiện việc phê duyệt thay đổi",
+"Khách hàng nên là Accountable vì thay đổi ảnh hưởng đến sản phẩm của họ và có quyền ký duyệt cuối cùng",
+"Không sai gì, nhiều người phê duyệt thì quyết định càng chắc chắn"
 ],
 "a": 0,
 "e": "Ba người cùng A → không ai thực sự chịu trách nhiệm, hoặc quyết định bị kẹt. Chọn một A (ví dụ Quality Lead cho linh kiện an toàn), những người khác là C.",
@@ -8839,10 +8839,10 @@ const LESSONS = [
 {
 "q": "Dòng \"Cập nhật FMEA &amp; Control Plan\" sai ở đâu?",
 "o": [
-"Có quá nhiều chữ A",
-"Khách hàng phải là R",
+"Có quá nhiều chữ A nên không rõ ai quyết định cuối cùng",
+"Khách hàng phải là R vì họ nắm rõ yêu cầu sản phẩm nhất",
 "Không có R cũng không có A, nên không ai làm và không ai chịu trách nhiệm",
-"FMEA không cần cập nhật"
+"Không cần cập nhật FMEA và Control Plan cho thay đổi này"
 ],
 "a": 2,
 "e": "Dòng thiếu R và A = <b>việc mồ côi</b>. Chính lỗ hổng này từng khiến FMEA không có failure mode \"fuse trips early\". Gán: SQE = R, Quality Lead = A, Process Eng = C.",
@@ -8856,8 +8856,8 @@ const LESSONS = [
 {
 "q": "Consulted (được hỏi ý kiến) khác Informed (được thông báo) thế nào?",
 "o": [
-"Không khác gì",
-"Consulted chỉ dành cho bên ngoài",
+"Không khác gì nhau, cả hai đều chỉ cần nhận email về kết quả cuối cùng",
+"Consulted chỉ dành cho chuyên gia bên ngoài, còn Informed dành cho người trong công ty",
 "Người Informed phê duyệt; người Consulted làm việc",
 "Consulted góp ý trước khi ra quyết định (hai chiều); Informed được báo sau khi đã quyết định (một chiều)"
 ],
@@ -8874,9 +8874,9 @@ const LESSONS = [
 "q": "Ở dòng \"Thông báo thay đổi cho khách hàng\", Trưởng nhóm Chất lượng là \"R/A\". Như vậy có được không?",
 "o": [
 "Được; một người có thể vừa là Responsible vừa là Accountable cho cùng một việc",
-"Không, R và A luôn phải là hai người khác nhau",
-"Không, khách hàng phải là A",
-"Không, RACI cấm ghi R/A"
+"Không được; R và A luôn phải là hai người khác nhau để kiểm soát chéo",
+"Không được; ở dòng thông báo cho khách hàng thì khách hàng phải là A",
+"Không được; quy tắc RACI cấm ghi hai chữ trong cùng một ô"
 ],
 "a": 0,
 "e": "Một người vừa làm vừa chịu trách nhiệm cuối là bình thường với hoạt động nhỏ. Điều cần tránh là <b>nhiều A</b>.",
@@ -8890,10 +8890,10 @@ const LESSONS = [
 {
 "q": "Vì sao khách hàng được ghi là \"C\" ở dòng \"Phê duyệt thay đổi\"?",
 "o": [
-"Vì khách hàng phê duyệt mọi thay đổi nội bộ",
+"Vì theo nguyên tắc, khách hàng phải phê duyệt mọi thay đổi nội bộ của nhà máy, kể cả thay đổi không liên quan sản phẩm của khách",
 "Vì thay đổi linh kiện liên quan an toàn thường phải hỏi ý kiến hoặc thông báo cho khách hàng theo thoả thuận chất lượng",
-"Vì khách hàng là người Responsible",
-"Đó là một sai sót"
+"Vì khách hàng là người Responsible trực tiếp thực hiện việc đánh giá và phê duyệt linh kiện thay thế",
+"Đó là một sai sót khi lập bảng, vì khách hàng là bên ngoài nên không nên xuất hiện trong RACI nội bộ"
 ],
 "a": 1,
 "e": "Nhiều Client quốc tế yêu cầu <b>PCN</b> và quyền góp ý với thay đổi ảnh hưởng an toàn/hình thức/chức năng. Ghi rõ trong RACI giúp không quên bước này.",
@@ -8907,9 +8907,9 @@ const LESSONS = [
 {
 "q": "Một người là R ở 14 trên 20 công việc. Rủi ro là gì?",
 "o": [
-"Không có, người đó làm việc năng suất",
-"Nên loại người đó ra",
-"Người đó nên là A cho tất cả",
+"Không có rủi ro gì, vì điều đó cho thấy người đó làm việc năng suất và nắm việc tốt",
+"Nên loại người đó ra khỏi dự án để những người khác buộc phải nhận thêm việc",
+"Nên giao luôn vai trò A cho người đó ở tất cả 20 việc để thống nhất đầu mối",
 "Quá tải và trở thành điểm nghẽn duy nhất; cần phân bổ lại công việc"
 ],
 "a": 3,
@@ -8924,9 +8924,9 @@ const LESSONS = [
 {
 "q": "Những bước kiểm tra RACI nào là chuẩn? (Chọn bộ tốt nhất)",
 "o": [
-"Mỗi dòng có nhiều A; không cần R",
-"Điền chữ vào mọi ô",
-"Chỉ kiểm tra Tổng giám đốc có mặt ở mọi dòng",
+"Mỗi dòng nên có nhiều A để chia sẻ trách nhiệm; không cần R vì A sẽ tự giao việc",
+"Điền một chữ R, A, C hoặc I vào mọi ô để bảng không còn ô trống nào",
+"Chỉ cần kiểm tra Tổng giám đốc có mặt ở mọi dòng với vai trò A hoặc I là đủ chuẩn",
 "Mỗi dòng có đúng một A, ít nhất một R; tránh quá nhiều C; rà theo cột để phát hiện quá tải hoặc thiếu vai trò"
 ],
 "a": 3,
@@ -8976,9 +8976,9 @@ const LESSONS = [
 "q": "Cặp KPI trễ và KPI sớm nào cùng nhau chứng minh tốt nhất sự cải tiến bền vững?",
 "o": [
 "Trễ: khiếu nại 4,6/10.000, chi phí bảo hành giảm; Sớm: đánh giá nhà cung cấp và đào tạo đạt 100%, tỷ lệ mở lại CAPA 5%",
-"Chỉ số khiếu nại tháng này",
-"Chỉ số cuộc họp đã tổ chức",
-"Chỉ KPI sớm"
+"Chỉ số khiếu nại của tháng này so với mục tiêu ≤ 5",
+"Số cuộc họp đã tổ chức và số người tham dự mỗi buổi",
+"Chỉ dùng KPI sớm: đánh giá nhà cung cấp và đào tạo đạt 100%, không cần số khiếu nại"
 ],
 "a": 0,
 "e": "Bền vững = <b>kết quả tốt</b> + <b>các chỉ số sớm được duy trì</b>. Nếu leading KPI tụt, kết quả sẽ xấu lại vài tháng sau.",
@@ -8992,9 +8992,9 @@ const LESSONS = [
 {
 "q": "Mục đích của buổi rút kinh nghiệm (lessons learned) cuối dự án là gì?",
 "o": [
-"Tìm người để đổ lỗi cho thất bại",
-"Để đóng vĩnh viễn mọi tài liệu",
-"Chỉ để ăn mừng",
+"Tìm ra người hoặc bộ phận đã gây ra các lỗi trong dự án để rút kinh nghiệm và xử lý trách nhiệm",
+"Để tổng hợp và đóng vĩnh viễn mọi tài liệu của dự án, vì dự án đã kết thúc và không cần dùng lại nữa",
+"Chủ yếu để ăn mừng thành công, ghi nhận đóng góp của đội và kết thúc dự án trong không khí tích cực",
 "Ghi lại điều gì hiệu quả, điều gì không, và chuẩn hoá các cải tiến vào thủ tục, FMEA và biểu mẫu cho các dự án sau"
 ],
 "a": 3,
@@ -9010,9 +9010,9 @@ const LESSONS = [
 "q": "Bài học nào từ Dự án Lotus đáng chuẩn hoá nhất?",
 "o": [
 "Mọi thay đổi nhà cung cấp hoặc vật liệu với linh kiện an toàn trọng yếu phải kích hoạt PCN, đánh giá rủi ro, cập nhật FMEA và thử nghiệm phê duyệt trước khi sử dụng",
-"\"Cầu chì thì rủi ro.\"",
-"\"Nhà cung cấp B kém.\"",
-"\"Lần sau làm chăm chỉ hơn.\""
+"\"Cầu chì nhiệt là linh kiện rủi ro cao, nên mọi dự án sau cần đặc biệt cẩn thận khi làm việc với loại linh kiện này.\"",
+"\"Nhà cung cấp B có chất lượng kém, nên ngừng hợp tác và đưa họ vào danh sách hạn chế cho các dự án sau.\"",
+"\"Lần sau cả đội cần làm việc chăm chỉ và cẩn thận hơn ngay từ đầu để không phải xử lý khủng hoảng như lần này.\""
 ],
 "a": 0,
 "e": "Bài học tốt là <b>quy tắc hệ thống</b>, áp dụng được cho mọi dự án và linh kiện. Đây chính là preventive action ở cấp tổ chức.",
@@ -9043,9 +9043,9 @@ const LESSONS = [
 {
 "q": "Cpk của Chuyền 2 tăng từ 0,8 lên 1,9. Hành động nào nhiều khả năng đã tạo ra kết quả này (từ Mô-đun 2)?",
 "o": [
-"Nới rộng thông số kỹ thuật",
-"Đổi độ rộng cột của biểu đồ tần suất",
-"Kiểm tra 100%",
+"Nới rộng giới hạn thông số kỹ thuật cho phù hợp với biến động thực tế của chuyền",
+"Đổi độ rộng cột của biểu đồ tần suất để phân bố trông hẹp hơn",
+"Kiểm tra 100% sản phẩm đầu ra và loại bỏ hết hàng ngoài thông số",
 "Đưa giá trị trung bình của quy trình về gần giá trị danh định"
 ],
 "a": 3,
@@ -9060,9 +9060,9 @@ const LESSONS = [
 {
 "q": "Cấu trúc nào tốt nhất cho bộ slide Đánh giá hiệu suất dự án cuối cùng?",
 "o": [
-"60 slide dữ liệu thô",
-"Chỉ nêu vấn đề, không có kết quả",
-"Chỉ ảnh chụp cả đội",
+"60 slide dữ liệu thô gồm toàn bộ bảng số liệu hằng ngày của 6 tháng, để khách hàng tự xem và đánh giá",
+"Liệt kê mọi vấn đề đã gặp trong dự án theo thứ tự thời gian, không cần đưa kết quả KPI hay so với mục tiêu hay rủi ro",
+"Chủ yếu là ảnh chụp cả đội, các buổi đào tạo và hoạt động tại chuyền, kèm lời cảm ơn khách hàng",
 "Tóm tắt điều hành → kết quả KPI so với mục tiêu → giao hàng &amp; SLA → chất lượng &amp; CAPA → rủi ro → kế hoạch hành động giai đoạn sau kèm RACI → bài học kinh nghiệm"
 ],
 "a": 3,
@@ -9077,9 +9077,9 @@ const LESSONS = [
 {
 "q": "Câu tóm tắt điều hành nào là tốt nhất?",
 "o": [
-"\"Vấn đề đã được giải quyết mãi mãi.\"",
-"\"Dự án diễn ra tốt đẹp.\"",
-"\"Chúng tôi đã làm việc rất chăm chỉ.\"",
+"\"Dự án Lotus đã giải quyết dứt điểm vấn đề khiếu nại. Với các hành động đã triển khai, chúng tôi cam kết lỗi E3 sẽ không bao giờ tái diễn, nên quý khách có thể yên tâm và không cần theo dõi thêm chỉ số này.\"",
+"\"Dự án Lotus đã diễn ra tốt đẹp. Đội dự án phối hợp chặt chẽ với khách hàng và nhà cung cấp, triển khai đầy đủ các hoạt động như kế hoạch. Chúng tôi rất hài lòng với kết quả và mong tiếp tục hợp tác ở giai đoạn sau.\"",
+"\"Trong 6 tháng qua, toàn bộ đội ngũ đã làm việc rất chăm chỉ, nhiều tuần làm thêm giờ để xử lý khiếu nại, đánh giá nhà cung cấp và đào tạo công nhân. Sự tận tâm này là yếu tố then chốt giúp dự án đi đến ngày hôm nay. Chúng tôi xin cảm ơn quý khách đã tin tưởng đồng hành cùng đội.\"",
 "\"Dự án Lotus đạt mọi mục tiêu chất lượng: khiếu nại giảm 49% xuống 4,6 trên 10.000 sản phẩm, chi phí bảo hành giảm còn 3.900 USD/tháng, OTD đạt 97% và mọi SLA đều đạt trong 6 tháng. Yếu tố then chốt là kiểm soát thay đổi nhà cung cấp và tuân thủ đào tạo. Giai đoạn tiếp theo: duy trì bằng rà soát KPI hằng tháng và mở rộng kiểm soát thay đổi cho mọi dòng sản phẩm.\""
 ],
 "a": 3,
@@ -9094,9 +9094,9 @@ const LESSONS = [
 {
 "q": "Sau khi dự án kết thúc, làm sao ngăn hiệu suất tụt trở lại?",
 "o": [
-"Ngừng đo để đỡ tốn công",
-"Năm sau chạy lại đúng dự án đó",
-"Dựa vào trí nhớ của đội dự án",
+"Ngừng đo các KPI chất lượng sau khi dự án đóng để đỡ tốn công, vì kết quả đã đạt và quy trình đã ổn định",
+"Lên kế hoạch chạy lại đúng dự án đó vào năm sau để rà soát và cải thiện lại các chỉ số nếu chúng tụt xuống",
+"Dựa vào kinh nghiệm và trí nhớ của đội dự án, vì họ đã hiểu rõ nguyên nhân và cách xử lý các vấn đề cũ",
 "Giữ các KPI trong buổi xem xét của lãnh đạo định kỳ, duy trì SOP và kế hoạch kiểm soát (SDCA), và tiếp tục vận hành CAPA và đánh giá nội bộ"
 ],
 "a": 3,
@@ -9112,9 +9112,9 @@ const LESSONS = [
 "q": "Trình tự nào thể hiện đúng nhất toàn bộ vòng đời dự án trong khoá học này?",
 "o": [
 "Thiết kế quy trình &amp; tiêu chuẩn (ISO 9001, SIPOC, SOP, cổng chất lượng) → kiểm soát vận hành (IQC/IPQC/OQC, SPC) → phân tích &amp; phòng ngừa (8D, Xương cá, 5 Whys, Pareto, FMEA) → đo lường &amp; hành động (KPI, SLA, CAPA, 5W1H, RACI)",
-"Kiểm tra → hy vọng → đổ lỗi → lặp lại",
-"Chỉ đo KPI vào cuối",
-"Chỉ viết SOP"
+"Kiểm tra thật kỹ sản phẩm cuối → hy vọng không có lỗi lọt ra → khi có khiếu nại thì tìm người đổ lỗi → sửa nhanh rồi lặp lại vòng đó cho dự án sau",
+"Chỉ đo KPI vào cuối dự án (khiếu nại, OTD, chi phí bảo hành) → so với mục tiêu → báo cáo cho khách hàng, không cần thiết kế quy trình hay kiểm soát vận hành",
+"Chỉ viết SOP và hướng dẫn công việc thật đầy đủ cho mọi công đoạn → đào tạo công nhân → tin rằng làm đúng SOP thì không cần đo lường hay cải tiến"
 ],
 "a": 0,
 "e": "Đây là toàn bộ \"bản đồ\" của kỹ năng <b>Quality &amp; Process Management</b>: từ khởi tạo dự án, vận hành, tới ra sản phẩm và lập Action Plan.",
@@ -9128,9 +9128,9 @@ const LESSONS = [
 {
 "q": "Tư duy quan trọng nhất của một Quản lý Quy trình &amp; Chất lượng là gì?",
 "o": [
-"Nhanh chóng tìm người để đổ lỗi",
-"Tránh làm tài liệu",
-"Luôn nói có với khách hàng",
+"Nhanh chóng tìm ra người gây lỗi và xử lý nghiêm, để mọi người hiểu rằng sai sót sẽ bị truy cứu trách nhiệm",
+"Hạn chế làm tài liệu và biểu mẫu tối đa, tập trung xử lý vấn đề trực tiếp tại chuyền cho nhanh",
+"Luôn nói có với mọi yêu cầu của khách hàng, kể cả khi chưa chắc làm được, để giữ quan hệ và đơn hàng",
 "Quản lý bằng dữ kiện và hệ thống: phòng ngừa thay vì kiểm tra, sửa nguyên nhân gốc ở cấp quy trình, và cải tiến liên tục"
 ],
 "a": 3,
