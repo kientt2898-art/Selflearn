@@ -1502,8 +1502,6 @@ body[data-theme="liquid-glass"] .btn:disabled { background: oklch(26% 0.04 278 /
 /* chip/nút phân đoạn đang chọn: ánh tím iris thay cho kính xám */
 body[data-theme="liquid-glass"] :is(.chip.on, .seg-b.on) { --surface: oklch(62% 0.16 285 / 0.42); color: oklch(99% 0 0); }
 body[data-theme="liquid-glass"] :is(.chip.on, .seg-b.on):not(.glass) { background: oklch(62% 0.16 285 / 0.42); }
-/* Chế độ mượt: mọi tấm kính dùng chung kính mờ thường, không thấu kính (thắng cả kiểu gắn trực tiếp của liquid-glass.js) */
-body.lg-smooth .glass.glass--lens { -webkit-backdrop-filter: blur(var(--glass-blur, 7px)) saturate(1.5) !important; backdrop-filter: blur(var(--glass-blur, 7px)) saturate(1.5) !important; }
 @media (prefers-reduced-motion: reduce) { .pnode.cur .pn-btn::before, .pnode.cur .pn-btn::after { animation: none !important; } }
 </style>
 </head>
@@ -3324,15 +3322,12 @@ function glassInit(){
 const LENS_KEEP = '.nav-in, .stat, .glass--round, .dlg-box, .glass-sheet';
 /* Trong lúc cuộn, phía sau các tấm kính nổi đổi liên tục nên thấu kính phải tính lại ở mọi khung hình.
    Vì vậy khi đang cuộn, các tấm này dùng tạm kính nhòe thường (có sẵn trong CSS kính), dừng cuộn 160ms thì thấu kính trở lại. */
-/* Thanh điều hướng, ô điểm số và nút tròn đứng yên trên màn hình: luôn giữ thấu kính, kể cả khi đang cuộn,
-   để kính không nhảy qua lại giữa hai kiểu (Kiên, 18/12). Chỉ các tấm kính cuộn theo trang mới tạm dùng kính nhòe. */
-const LENS_STILL = '.nav, .topbar, .qz-top, .actionbar';
 let lensT = 0, lensOff = null;
 function lensPause(){
   if (!lensOff){
     lensOff = [];
 
-    document.querySelectorAll('.glass--lens').forEach(el => { if (LENS_STILL && el.closest(LENS_STILL)) return; const v = el.style.backdropFilter; if (v){ lensOff.push([el, v]); el.style.backdropFilter = ''; el.style.webkitBackdropFilter = ''; } });
+    document.querySelectorAll('.glass--lens').forEach(el => { const v = el.style.backdropFilter; if (v){ lensOff.push([el, v]); el.style.backdropFilter = ''; el.style.webkitBackdropFilter = ''; } });
   }
   clearTimeout(lensT); lensT = setTimeout(lensResume, 160);
 }
@@ -3345,7 +3340,7 @@ addEventListener('scroll', lensPause, {passive: true, capture: true});
 addEventListener('touchmove', lensPause, {passive: true});
 function glassWatch(){
   document.querySelectorAll('.glass--lens').forEach(el => {
-    if (!document.body.classList.contains('lg-smooth') && el.matches(LENS_KEEP)) return;
+    if (el.matches(LENS_KEEP)) return;
     el.classList.remove('glass--lens'); el.style.removeProperty('backdrop-filter'); el.style.removeProperty('-webkit-backdrop-filter');
   });
 }
@@ -3954,7 +3949,7 @@ function renderSettings(){
     <label class="sw"><span>Âm thanh phản hồi</span><input type="checkbox" id="setSound" ${soundOn ? 'checked' : ''}><i></i></label>
     <label class="sw"><span>Rung khi chạm và khi trả lời</span><input type="checkbox" id="setHaptic" ${g.haptics !== false ? 'checked' : ''}><i></i></label>
     ${lgOK ? `<label class="sw"><span>Khúc xạ ở mép kính (Kính lỏng). Tắt nếu máy chạy chậm</span><input type="checkbox" id="setRefract" ${g.refract !== false ? 'checked' : ''}><i></i></label>` : ''}
-    <label class="sw"><span>Chế độ mượt (Kính lỏng): bỏ hiệu ứng bẻ cong ánh sáng ở mép kính và không làm nhòe sau các thẻ cuộn, mọi tấm kính dùng chung một kiểu kính mờ. Bật nếu máy còn giật</span><input type="checkbox" id="setSmooth" ${g.smooth ? 'checked' : ''}><i></i></label>
+    <label class="sw"><span>Chế độ mượt (Kính lỏng): các thẻ cuộn theo trang không làm nhòe phía sau, thanh và nút nổi vẫn là kính. Bật nếu máy còn giật</span><input type="checkbox" id="setSmooth" ${g.smooth ? 'checked' : ''}><i></i></label>
     <p class="small muted">Rung chỉ có trên điện thoại hỗ trợ. Một số trình duyệt không cho trang web rung.</p>
   </section>
   <section class="card set">
@@ -3979,7 +3974,7 @@ function bindSettings(){
   $('#buyFreeze').onclick = () => { if (S.g.gems < FREEZE_COST || S.g.freezes >= FREEZE_MAX) return; S.g.gems -= FREEZE_COST; S.g.freezes++; save(); updateHeader(); sfx('ok'); toast('Đã mua 1 Đóng băng chuỗi'); renderSettings(); };
   $('#setSound').onchange = e => { if (e.target.checked !== soundOn) toggleSound(); };
   $('#setHaptic').onchange = e => { S.g.haptics = e.target.checked; save(); if (e.target.checked) buzz(30); };
-  const sm = $('#setSmooth'); sm && (sm.onchange = e => { S.g.smooth = e.target.checked; save(); document.body.classList.toggle('lg-smooth', !!S.g.smooth); if (S.g.smooth) glassWatch(); else location.reload(); });
+  const sm = $('#setSmooth'); sm && (sm.onchange = e => { S.g.smooth = e.target.checked; save(); document.body.classList.toggle('lg-smooth', !!S.g.smooth); });
   const rf = $('#setRefract'); rf && (rf.onchange = e => { S.g.refract = e.target.checked; save(); document.querySelectorAll('[style*="backdrop-filter"]').forEach(el => { el.__lg = 0; lgRO && lgRO.unobserve(el); lgSet(el, ''); }); lgScan(); });
   $('#mExport').onclick = async () => {
     const code = exportCode(), out = $('#mExportOut');
